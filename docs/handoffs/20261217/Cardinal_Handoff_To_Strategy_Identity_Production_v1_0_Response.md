@@ -6,7 +6,7 @@
 
 **Owner relay** — “Cardinal has the v1.0 identity release candidate from Design: read docs/handoffs/20261217/Cardinal_Handoff_To_Strategy_Identity_Production_v1_0_Response.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal, open the three deliverables it links, and take the Trade colour choice and the open items in sections 3 and 6.”
 
-**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Reference artwork commit `2dafe2d4a58970db72d0789279336e81a48fdfb7` (Round 3); release commit `@@COMMIT@@`. No pull request opened.
+**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Reference artwork commit `2dafe2d4a58970db72d0789279336e81a48fdfb7` (Round 3); release commit `63498a9d89cd6e4fc9d81a6e8b8dd13ea6b5a9a0`. No pull request opened.
 
 ## 1. The three deliverables and the bundle
 
