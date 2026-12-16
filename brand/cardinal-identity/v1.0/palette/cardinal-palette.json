@@ -1,0 +1,665 @@
+{
+  "_meta": {
+    "name": "Cardinal palette",
+    "version": "1.0.0-rc1",
+    "release": "Release candidate, pending review",
+    "generated": "2026-12-17",
+    "note": "Three separate groups: corporate identity, product accents, operational status. Do not mix them. CMYK values are naive conversions to be replaced by the printer\u2019s proof; no physical proof has been checked."
+  },
+  "corporate_identity": {
+    "midnight_navy": {
+      "hex": "#0B1628",
+      "rgb": [
+        11,
+        22,
+        40
+      ],
+      "hsl": [
+        217,
+        57,
+        10
+      ],
+      "cmyk_starting_point": [
+        73,
+        45,
+        0,
+        84
+      ],
+      "role": "Primary. Wordmark letters, compact A tile, ordinary actions, selection and chart emphasis."
+    },
+    "signature_crimson": {
+      "hex": "#B51232",
+      "rgb": [
+        181,
+        18,
+        50
+      ],
+      "hsl": [
+        348,
+        82,
+        39
+      ],
+      "cmyk_starting_point": [
+        0,
+        90,
+        72,
+        29
+      ],
+      "role": "Sparse. The first A of the wordmark and the crimson A on white. Never a website panel, hero or button, and never an error colour.",
+      "contrast_on_white": 6.78
+    },
+    "crimson_on_midnight": {
+      "hex": "#BE2E4B",
+      "rgb": [
+        190,
+        46,
+        75
+      ],
+      "hsl": [
+        348,
+        61,
+        46
+      ],
+      "cmyk_starting_point": [
+        0,
+        76,
+        61,
+        25
+      ],
+      "role": "Reversed wordmark and compact A on Midnight (3:1 against Midnight).",
+      "contrast_on_midnight": 3.17
+    },
+    "crimson_on_midnight_small": {
+      "hex": "#CD5E74",
+      "rgb": [
+        205,
+        94,
+        116
+      ],
+      "hsl": [
+        348,
+        53,
+        59
+      ],
+      "cmyk_starting_point": [
+        0,
+        54,
+        43,
+        20
+      ],
+      "role": "Use instead of crimson_on_midnight when the wordmark cap height is under 20 px (4.5:1).",
+      "contrast_on_midnight": 4.7
+    },
+    "mist": {
+      "hex": "#F3F6FA",
+      "rgb": [
+        243,
+        246,
+        250
+      ],
+      "hsl": [
+        214,
+        41,
+        97
+      ],
+      "cmyk_starting_point": [
+        3,
+        2,
+        0,
+        2
+      ],
+      "role": "Light panel background."
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hsl": [
+        0,
+        0,
+        100
+      ],
+      "cmyk_starting_point": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "role": "Light background; the A on Midnight."
+    }
+  },
+  "product_accents": {
+    "people": {
+      "name": "People",
+      "descriptor": "PEOPLE",
+      "category_line": "Workforce",
+      "on_light": {
+        "hex": "#0B7285",
+        "rgb": [
+          11,
+          114,
+          133
+        ],
+        "hsl": [
+          189,
+          85,
+          28
+        ],
+        "cmyk_starting_point": [
+          92,
+          14,
+          0,
+          48
+        ],
+        "contrast_on_white": 5.59,
+        "contrast_on_mist": 5.15
+      },
+      "on_midnight": {
+        "hex": "#3C8E9D",
+        "rgb": [
+          60,
+          142,
+          157
+        ],
+        "hsl": [
+          189,
+          45,
+          43
+        ],
+        "cmyk_starting_point": [
+          62,
+          10,
+          0,
+          38
+        ],
+        "contrast_on_midnight": 4.78
+      },
+      "status": "approved",
+      "provisional_reason": null
+    },
+    "accord": {
+      "name": "Accord",
+      "descriptor": "ACCORD",
+      "category_line": "Membership",
+      "on_light": {
+        "hex": "#8E2B70",
+        "rgb": [
+          142,
+          43,
+          112
+        ],
+        "hsl": [
+          318,
+          54,
+          36
+        ],
+        "cmyk_starting_point": [
+          0,
+          70,
+          21,
+          44
+        ],
+        "contrast_on_white": 7.69,
+        "contrast_on_mist": 7.1
+      },
+      "on_midnight": {
+        "hex": "#B26F9E",
+        "rgb": [
+          178,
+          111,
+          158
+        ],
+        "hsl": [
+          318,
+          30,
+          57
+        ],
+        "cmyk_starting_point": [
+          0,
+          38,
+          11,
+          30
+        ],
+        "contrast_on_midnight": 4.88
+      },
+      "status": "approved",
+      "provisional_reason": null
+    },
+    "connect": {
+      "name": "Connect",
+      "descriptor": "CONNECT",
+      "category_line": "Payments",
+      "on_light": {
+        "hex": "#4F3FC9",
+        "rgb": [
+          79,
+          63,
+          201
+        ],
+        "hsl": [
+          247,
+          56,
+          52
+        ],
+        "cmyk_starting_point": [
+          61,
+          69,
+          0,
+          21
+        ],
+        "contrast_on_white": 7.27,
+        "contrast_on_mist": 6.71
+      },
+      "on_midnight": {
+        "hex": "#8075D8",
+        "rgb": [
+          128,
+          117,
+          216
+        ],
+        "hsl": [
+          247,
+          56,
+          65
+        ],
+        "cmyk_starting_point": [
+          41,
+          46,
+          0,
+          15
+        ],
+        "contrast_on_midnight": 4.7
+      },
+      "status": "approved",
+      "provisional_reason": null
+    },
+    "trade": {
+      "name": "Trade",
+      "descriptor": "TRADE",
+      "category_line": "Commerce",
+      "on_light": {
+        "hex": "#68760F",
+        "rgb": [
+          104,
+          118,
+          15
+        ],
+        "hsl": [
+          68,
+          77,
+          26
+        ],
+        "cmyk_starting_point": [
+          12,
+          0,
+          87,
+          54
+        ],
+        "contrast_on_white": 5.02,
+        "contrast_on_mist": 4.63
+      },
+      "on_midnight": {
+        "hex": "#7A862C",
+        "rgb": [
+          122,
+          134,
+          44
+        ],
+        "hsl": [
+          68,
+          51,
+          35
+        ],
+        "cmyk_starting_point": [
+          9,
+          0,
+          67,
+          47
+        ],
+        "contrast_on_midnight": 4.55
+      },
+      "status": "provisional",
+      "provisional_reason": "Hue open: olive retained as reference; ochre #8B6A00 recommended (see trade-colour-comparison)."
+    },
+    "procurement": {
+      "name": "Procurement",
+      "descriptor": "PROCUREMENT",
+      "category_line": "Tendering",
+      "on_light": {
+        "hex": "#3C7A2A",
+        "rgb": [
+          60,
+          122,
+          42
+        ],
+        "hsl": [
+          107,
+          49,
+          32
+        ],
+        "cmyk_starting_point": [
+          51,
+          0,
+          66,
+          52
+        ],
+        "contrast_on_white": 5.24,
+        "contrast_on_mist": 4.83
+      },
+      "on_midnight": {
+        "hex": "#5B8F4C",
+        "rgb": [
+          91,
+          143,
+          76
+        ],
+        "hsl": [
+          107,
+          31,
+          43
+        ],
+        "cmyk_starting_point": [
+          36,
+          0,
+          47,
+          44
+        ],
+        "contrast_on_midnight": 4.72
+      },
+      "status": "provisional",
+      "provisional_reason": "Name provisional; the colour is approved."
+    }
+  },
+  "operational_status": {
+    "error": {
+      "icon": {
+        "hex": "#D92D20",
+        "rgb": [
+          217,
+          45,
+          32
+        ],
+        "hsl": [
+          4,
+          74,
+          49
+        ],
+        "cmyk_starting_point": [
+          0,
+          79,
+          85,
+          15
+        ]
+      },
+      "background": {
+        "hex": "#FEF3F2",
+        "rgb": [
+          254,
+          243,
+          242
+        ],
+        "hsl": [
+          5,
+          86,
+          97
+        ],
+        "cmyk_starting_point": [
+          0,
+          4,
+          5,
+          0
+        ]
+      },
+      "text": {
+        "hex": "#B42318",
+        "rgb": [
+          180,
+          35,
+          24
+        ],
+        "hsl": [
+          4,
+          76,
+          40
+        ],
+        "cmyk_starting_point": [
+          0,
+          81,
+          87,
+          29
+        ]
+      },
+      "sample_label": "Failed",
+      "rule": "Always paired with an icon and text. Operational red is for errors and destructive actions only."
+    },
+    "warning": {
+      "icon": {
+        "hex": "#DC6803",
+        "rgb": [
+          220,
+          104,
+          3
+        ],
+        "hsl": [
+          28,
+          97,
+          44
+        ],
+        "cmyk_starting_point": [
+          0,
+          53,
+          99,
+          14
+        ]
+      },
+      "background": {
+        "hex": "#FFFAEB",
+        "rgb": [
+          255,
+          250,
+          235
+        ],
+        "hsl": [
+          45,
+          100,
+          96
+        ],
+        "cmyk_starting_point": [
+          0,
+          2,
+          8,
+          0
+        ]
+      },
+      "text": {
+        "hex": "#93370D",
+        "rgb": [
+          147,
+          55,
+          13
+        ],
+        "hsl": [
+          19,
+          84,
+          31
+        ],
+        "cmyk_starting_point": [
+          0,
+          63,
+          91,
+          42
+        ]
+      },
+      "sample_label": "Needs review",
+      "rule": "Always paired with an icon and text. Operational red is for errors and destructive actions only."
+    },
+    "success": {
+      "icon": {
+        "hex": "#079455",
+        "rgb": [
+          7,
+          148,
+          85
+        ],
+        "hsl": [
+          153,
+          91,
+          30
+        ],
+        "cmyk_starting_point": [
+          95,
+          0,
+          43,
+          42
+        ]
+      },
+      "background": {
+        "hex": "#ECFDF3",
+        "rgb": [
+          236,
+          253,
+          243
+        ],
+        "hsl": [
+          145,
+          81,
+          96
+        ],
+        "cmyk_starting_point": [
+          7,
+          0,
+          4,
+          1
+        ]
+      },
+      "text": {
+        "hex": "#067647",
+        "rgb": [
+          6,
+          118,
+          71
+        ],
+        "hsl": [
+          155,
+          90,
+          24
+        ],
+        "cmyk_starting_point": [
+          95,
+          0,
+          40,
+          54
+        ]
+      },
+      "sample_label": "Matched",
+      "rule": "Always paired with an icon and text. Operational red is for errors and destructive actions only."
+    },
+    "info": {
+      "icon": {
+        "hex": "#1570EF",
+        "rgb": [
+          21,
+          112,
+          239
+        ],
+        "hsl": [
+          215,
+          87,
+          51
+        ],
+        "cmyk_starting_point": [
+          91,
+          53,
+          0,
+          6
+        ]
+      },
+      "background": {
+        "hex": "#EFF8FF",
+        "rgb": [
+          239,
+          248,
+          255
+        ],
+        "hsl": [
+          206,
+          100,
+          97
+        ],
+        "cmyk_starting_point": [
+          6,
+          3,
+          0,
+          0
+        ]
+      },
+      "text": {
+        "hex": "#175CD3",
+        "rgb": [
+          23,
+          92,
+          211
+        ],
+        "hsl": [
+          218,
+          80,
+          46
+        ],
+        "cmyk_starting_point": [
+          89,
+          56,
+          0,
+          17
+        ]
+      },
+      "sample_label": "Pending",
+      "rule": "Always paired with an icon and text. Operational red is for errors and destructive actions only."
+    }
+  },
+  "supporting_neutrals": {
+    "_note": "Provisional working neutrals used by the templates and proofs. The application design system will define the final neutral scale.",
+    "muted_text": {
+      "hex": "#475467",
+      "rgb": [
+        71,
+        84,
+        103
+      ],
+      "hsl": [
+        216,
+        18,
+        34
+      ],
+      "cmyk_starting_point": [
+        31,
+        18,
+        0,
+        60
+      ],
+      "role": "Secondary text"
+    },
+    "hairline": {
+      "hex": "#D0D5DD",
+      "rgb": [
+        208,
+        213,
+        221
+      ],
+      "hsl": [
+        217,
+        16,
+        84
+      ],
+      "cmyk_starting_point": [
+        6,
+        4,
+        0,
+        13
+      ],
+      "role": "Rules and borders"
+    }
+  }
+}

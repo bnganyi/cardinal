@@ -1,0 +1,152 @@
+[
+  {
+    "area": "Inventory",
+    "check": "Every registered file exists",
+    "result": "pass",
+    "detail": "428 registered"
+  },
+  {
+    "area": "Inventory",
+    "check": "Every file on disk is in the manifest",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "SVG",
+    "check": "All 106 SVG files parse",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "SVG",
+    "check": "No external references or embedded rasters",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "SVG",
+    "check": "Artwork is outlined (no live text; the construction aid is exempt)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "PNG",
+    "check": "244 PNG files open and match their documented pixel size",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "PNG",
+    "check": "Transparent files have transparent pixels; opaque files (iOS, Play, avatars, maskable, touch icon) have none",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Fidelity",
+    "check": "19 released vector files carry the same path geometry as the approved Round 3 artwork (commit 2dafe2d)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Fidelity",
+    "check": "Corporate app icon geometry matches Round 3",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Favicons",
+    "check": "favicon.ico holds 16, 32 and 48 px images",
+    "result": "pass",
+    "detail": "[16, 32, 48]"
+  },
+  {
+    "area": "Favicons",
+    "check": "16 px favicon uses the small cut",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Palette",
+    "check": "Corporate values match the approved brief (#0B1628, #B51232, #BE2E4B, #CD5E74)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Palette",
+    "check": "Every dark-surface product accent is at least 4.5:1 on Midnight",
+    "result": "pass",
+    "detail": "people 4.78; accord 4.88; connect 4.7; trade 4.55; procurement 4.72"
+  },
+  {
+    "area": "Palette",
+    "check": "Every product accent is at least 4.5:1 as text on white",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Palette",
+    "check": "Three separate groups present: corporate identity, product accents, operational status",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Palette",
+    "check": "CSS tokens contain every JSON colour",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "PDF",
+    "check": "12 PDFs open, and every font in them is embedded",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Print",
+    "check": "Business card is two pages at 91 \u00d7 61 mm (85 \u00d7 55 trim plus 3 mm bleed)",
+    "result": "pass",
+    "detail": "258 x 173.04 pts"
+  },
+  {
+    "area": "Print",
+    "check": "Letterhead is one A4 page",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Templates",
+    "check": "Word templates open (python-docx) and convert in LibreOffice; deck opens (python-pptx) with 6 slides and 6 layouts",
+    "result": "pass",
+    "detail": "6 slides, 6 layouts"
+  },
+  {
+    "area": "Email",
+    "check": "Signature is table-based with inline styles only (no <style>, <script>, web fonts or remote images)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Email",
+    "check": "Plain-text fallback present",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Placeholders",
+    "check": "No sample person, domain, phone or address from the Round 3 proofs in templates, print or email files",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Confidentiality",
+    "check": "No financial, personnel or internal-discussion terms from the strategy document in text files (keyword scan; not a substitute for review)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Confidentiality",
+    "check": "Same keyword scan over the visible text of the HTML files",
+    "result": "pass",
+    "detail": ""
+  }
+]

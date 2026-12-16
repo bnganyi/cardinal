@@ -1,0 +1,37 @@
+/* Cardinal identity tokens 1.0.0-rc1 (release candidate). Generated from palette/cardinal-palette.json. */
+:root {
+  /* corporate identity */
+  --cardinal-midnight-navy: #0B1628;
+  --cardinal-signature-crimson: #B51232;
+  --cardinal-crimson-on-midnight: #BE2E4B;
+  --cardinal-crimson-on-midnight-small: #CD5E74;
+  --cardinal-mist: #F3F6FA;
+  --cardinal-white: #FFFFFF;
+  /* product accents: on light surfaces, then lifted for Midnight */
+  --cardinal-people: #0B7285;
+  --cardinal-people-on-midnight: #3C8E9D;
+  --cardinal-accord: #8E2B70;
+  --cardinal-accord-on-midnight: #B26F9E;
+  --cardinal-connect: #4F3FC9;
+  --cardinal-connect-on-midnight: #8075D8;
+  --cardinal-trade: #68760F;
+  --cardinal-trade-on-midnight: #7A862C;
+  --cardinal-procurement: #3C7A2A;
+  --cardinal-procurement-on-midnight: #5B8F4C;
+  /* operational status: icon, background, text */
+  --status-error: #D92D20;
+  --status-error-bg: #FEF3F2;
+  --status-error-text: #B42318;
+  --status-warning: #DC6803;
+  --status-warning-bg: #FFFAEB;
+  --status-warning-text: #93370D;
+  --status-success: #079455;
+  --status-success-bg: #ECFDF3;
+  --status-success-text: #067647;
+  --status-info: #1570EF;
+  --status-info-bg: #EFF8FF;
+  --status-info-text: #175CD3;
+  /* supporting neutrals (provisional) */
+  --cardinal-muted-text: #475467;
+  --cardinal-hairline: #D0D5DD;
+}

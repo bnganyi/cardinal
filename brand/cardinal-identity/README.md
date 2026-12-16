@@ -48,3 +48,7 @@ Rebuild (from `source/`):
 pip install fonttools brotli uharfbuzz pillow numpy
 mkdir -p out && python3 round3/r3_build.py out
 ```
+
+## v1.0 release candidate (17 December 2026)
+
+The approved identity (Route 2, Open A, treatment A1) is released as a versioned production set in [`v1.0/`](v1.0/README.md): brand guidelines (PDF and editable HTML), the asset library with a manifest, templates, palette tokens and the Trade colour comparison. A single download is in [`downloads/`](downloads/). The shared adoption guide for the five products is in `docs/handoffs/20261217/`. Rebuild everything with `source/release/make_release.py` (see the v1.0 README). The studies in `round-2/` and `round-3/` are preserved unchanged.

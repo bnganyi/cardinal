@@ -1,0 +1,85 @@
+{
+  "recommended": "ochre",
+  "reference": "olive",
+  "method": "CIELAB dE76; CVD simulation Machado et al. 2009 severity 1.0 (a calculation, not user testing)",
+  "candidates": [
+    {
+      "key": "olive",
+      "name": "Olive",
+      "hex": "#68760F",
+      "role": "Round 3 reference (provisional)",
+      "on_midnight": "#7A862C",
+      "hue": 68,
+      "white": 5.02,
+      "mist": 4.63,
+      "midnight_lifted": 4.55,
+      "hue_gap_warning": 40,
+      "dE_warning_icon": 62,
+      "dE_warning_text": 57,
+      "hue_gap_nearest_product": [
+        38,
+        "procurement"
+      ],
+      "dE_nearest_product": [
+        21,
+        "procurement"
+      ],
+      "deuteranopia_dE_procurement": 13,
+      "protanopia_dE_procurement": 9,
+      "deuteranopia_dE_warning": 23,
+      "protanopia_dE_warning": 5
+    },
+    {
+      "key": "amber",
+      "name": "Richer amber",
+      "hex": "#B45309",
+      "role": "Candidate",
+      "on_midnight": "#C06F30",
+      "hue": 26,
+      "white": 5.02,
+      "mist": 4.63,
+      "midnight_lifted": 4.79,
+      "hue_gap_warning": 2,
+      "dE_warning_icon": 16,
+      "dE_warning_text": 16,
+      "hue_gap_nearest_product": [
+        68,
+        "accord"
+      ],
+      "dE_nearest_product": [
+        74,
+        "accord"
+      ],
+      "deuteranopia_dE_procurement": 23,
+      "protanopia_dE_procurement": 7,
+      "deuteranopia_dE_warning": 15,
+      "protanopia_dE_warning": 13
+    },
+    {
+      "key": "ochre",
+      "name": "Ochre",
+      "hex": "#8B6A00",
+      "role": "Candidate and recommendation",
+      "on_midnight": "#997C1F",
+      "hue": 46,
+      "white": 5.05,
+      "mist": 4.66,
+      "midnight_lifted": 4.53,
+      "hue_gap_warning": 18,
+      "dE_warning_icon": 40,
+      "dE_warning_text": 36,
+      "hue_gap_nearest_product": [
+        61,
+        "procurement"
+      ],
+      "dE_nearest_product": [
+        44,
+        "procurement"
+      ],
+      "deuteranopia_dE_procurement": 19,
+      "protanopia_dE_procurement": 8,
+      "deuteranopia_dE_warning": 18,
+      "protanopia_dE_warning": 8
+    }
+  ]
+}

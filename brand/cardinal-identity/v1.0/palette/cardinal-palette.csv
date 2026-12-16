@@ -1,0 +1,21 @@
+group,name,hex,rgb,cmyk_starting_point,note
+corporate_identity,midnight_navy,#0B1628,"[11, 22, 40]","[73, 45, 0, 84]","Primary. Wordmark letters, compact A tile, ordinary actions, selection and chart emphasis."
+corporate_identity,signature_crimson,#B51232,"[181, 18, 50]","[0, 90, 72, 29]","Sparse. The first A of the wordmark and the crimson A on white. Never a website panel, hero or button, and never an error colour."
+corporate_identity,crimson_on_midnight,#BE2E4B,"[190, 46, 75]","[0, 76, 61, 25]",Reversed wordmark and compact A on Midnight (3:1 against Midnight).
+corporate_identity,crimson_on_midnight_small,#CD5E74,"[205, 94, 116]","[0, 54, 43, 20]",Use instead of crimson_on_midnight when the wordmark cap height is under 20 px (4.5:1).
+corporate_identity,mist,#F3F6FA,"[243, 246, 250]","[3, 2, 0, 2]",Light panel background.
+corporate_identity,white,#FFFFFF,"[255, 255, 255]","[0, 0, 0, 0]",Light background; the A on Midnight.
+product_accent,people,#0B7285,"[11, 114, 133]","[92, 14, 0, 48]",approved
+product_accent_on_midnight,people,#3C8E9D,"[60, 142, 157]","[62, 10, 0, 38]",approved
+product_accent,accord,#8E2B70,"[142, 43, 112]","[0, 70, 21, 44]",approved
+product_accent_on_midnight,accord,#B26F9E,"[178, 111, 158]","[0, 38, 11, 30]",approved
+product_accent,connect,#4F3FC9,"[79, 63, 201]","[61, 69, 0, 21]",approved
+product_accent_on_midnight,connect,#8075D8,"[128, 117, 216]","[41, 46, 0, 15]",approved
+product_accent,trade,#68760F,"[104, 118, 15]","[12, 0, 87, 54]",provisional
+product_accent_on_midnight,trade,#7A862C,"[122, 134, 44]","[9, 0, 67, 47]",provisional
+product_accent,procurement,#3C7A2A,"[60, 122, 42]","[51, 0, 66, 52]",provisional
+product_accent_on_midnight,procurement,#5B8F4C,"[91, 143, 76]","[36, 0, 47, 44]",provisional
+operational_status,error,#D92D20,"[217, 45, 32]","[0, 79, 85, 15]","icon; text #B42318, background #FEF3F2"
+operational_status,warning,#DC6803,"[220, 104, 3]","[0, 53, 99, 14]","icon; text #93370D, background #FFFAEB"
+operational_status,success,#079455,"[7, 148, 85]","[95, 0, 43, 42]","icon; text #067647, background #ECFDF3"
+operational_status,info,#1570EF,"[21, 112, 239]","[91, 53, 0, 6]","icon; text #175CD3, background #EFF8FF"

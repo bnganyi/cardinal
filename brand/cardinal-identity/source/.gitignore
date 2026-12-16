@@ -3,3 +3,5 @@ build/inst/
 build/fonts.css
 __pycache__/
 out/
+release/_stage/
+release/_*.json
