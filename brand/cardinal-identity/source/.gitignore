@@ -1,0 +1,5 @@
+fonts/
+build/inst/
+build/fonts.css
+__pycache__/
+out/
