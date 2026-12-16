@@ -1,0 +1,129 @@
+{
+  "recommended": {
+    "pri": "#0B1628",
+    "sig": "#B51232",
+    "sec": "#435670",
+    "surf": "#F3F6FA",
+    "sig_dark": "#BE2E4B"
+  },
+  "families": [
+    {
+      "n": 1,
+      "name": "Midnight and Crimson",
+      "pri": "#0B1628",
+      "sig": "#BC1538",
+      "sec": "#435670",
+      "surf": "#F3F6FA",
+      "note": "Evolves B. Restrained crimson detail.",
+      "sig_dark": "#C12848",
+      "neu": "#FFFFFF"
+    },
+    {
+      "n": 2,
+      "name": "Graphite and Carmine",
+      "pri": "#202124",
+      "sig": "#A6192E",
+      "sec": "#62666D",
+      "surf": "#F7F7F5",
+      "note": "Precision engineering, maturity.",
+      "sig_dark": "#B84758",
+      "neu": "#FFFFFF"
+    },
+    {
+      "n": 3,
+      "name": "Midnight and Cobalt",
+      "pri": "#09162B",
+      "sig": "#2454E6",
+      "sec": "#799CF5",
+      "surf": "#F1F5FC",
+      "note": "Contemporary technology.",
+      "sig_dark": "#2454E6",
+      "neu": "#FFFFFF"
+    },
+    {
+      "n": 4,
+      "name": "Deep Teal and Jade",
+      "pri": "#073C3C",
+      "sig": "#009B83",
+      "sec": "#78B8A8",
+      "surf": "#F0F7F5",
+      "note": "Calm, progressive, human.",
+      "sig_dark": "#009B83",
+      "neu": "#FFFFFF"
+    },
+    {
+      "n": 5,
+      "name": "Obsidian and Burgundy",
+      "pri": "#151518",
+      "sig": "#801D37",
+      "sec": "#817D7B",
+      "surf": "#F8F6F2",
+      "note": "Premium, discreet, authoritative.",
+      "sig_dark": "#994A5F",
+      "neu": "#FFFFFF"
+    },
+    {
+      "n": 6,
+      "name": "Ink and Jacaranda",
+      "pri": "#0F1224",
+      "sig": "#6246B5",
+      "sec": "#6B6F8C",
+      "surf": "#F4F3FA",
+      "note": "Design\u2019s independent proposal.",
+      "sig_dark": "#6F55BB",
+      "neu": "#FFFFFF"
+    }
+  ],
+  "status": {
+    "error": {
+      "c": "#D92D20",
+      "bg": "#FEF3F2",
+      "tx": "#B42318",
+      "label": "Failed"
+    },
+    "warning": {
+      "c": "#DC6803",
+      "bg": "#FFFAEB",
+      "tx": "#93370D",
+      "label": "Needs review"
+    },
+    "success": {
+      "c": "#079455",
+      "bg": "#ECFDF3",
+      "tx": "#067647",
+      "label": "Matched"
+    },
+    "info": {
+      "c": "#1570EF",
+      "bg": "#EFF8FF",
+      "tx": "#175CD3",
+      "label": "Pending"
+    }
+  },
+  "reds": [
+    {
+      "name": "Cardinal Red",
+      "hex": "#C41E3A"
+    },
+    {
+      "name": "Crimson",
+      "hex": "#B51232"
+    },
+    {
+      "name": "Carmine",
+      "hex": "#A6192E"
+    },
+    {
+      "name": "Oxblood",
+      "hex": "#70192B"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#C81048"
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#E34234"
+    }
+  ]
+}

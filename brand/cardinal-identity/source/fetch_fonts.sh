@@ -12,6 +12,7 @@ get inter          "Inter[opsz,wght].ttf"                      Inter.ttf
 get manrope        "Manrope[wght].ttf"                         Manrope.ttf
 get plusjakartasans "PlusJakartaSans[wght].ttf"                PlusJakartaSans.ttf
 get sora           "Sora[wght].ttf"                            Sora.ttf
+get hankengrotesk "HankenGrotesk[wght].ttf" HankenGrotesk.ttf
 get outfit         "Outfit[wght].ttf"                          Outfit.ttf
 get fraunces       "Fraunces[SOFT,WONK,opsz,wght].ttf"         Fraunces.ttf
 get ibmplexmono    "IBMPlexMono-Regular.ttf"                   IBMPlexMono-Regular.ttf

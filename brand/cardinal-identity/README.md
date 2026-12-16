@@ -26,3 +26,15 @@ The newest upstream Inter may differ slightly from the one used for the committe
 - No trademark, domain or social-handle clearance has been done, and there has been no user testing.
 - The confidential strategy document supplied no figures, customer, financial or capability content to any design or copy.
 - Product names other than Cardinal Connect are working names. Books, CRM and Insights are illustrative only.
+
+## Round 2 (16 December 2026)
+`round-2/Cardinal_Corporate_Identity_Round_2_Review.html` is the single-file review of 17 monochrome studies, six palettes, red and operational status, and the portfolio system. `round-2/assets/` holds 72 SVG drawings and `palettes.json`. The written response is in `docs/handoffs/20261216/`. These are studies for founder review, not an approved identity.
+
+Rebuild (from `source/`):
+```bash
+./fetch_fonts.sh                 # now also fetches Hanken Grotesk
+pip install fonttools brotli uharfbuzz
+python3 build/fonts_build.py
+mkdir -p out && python3 round2/r2_build.py out
+```
+Round 1's recommendation of Direction C is withdrawn.
