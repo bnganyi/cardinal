@@ -6,7 +6,7 @@
 
 **Owner relay** — “Cardinal has a Round 2 identity response from Design. Read docs/handoffs/20261216/Cardinal_Handoff_To_Strategy_Corporate_Identity_Round_2_Response.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal, then take the five decisions in section 8 to the founder.”
 
-**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `@@COMMIT@@`.
+**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `63ee7bf541381a8e3e1d0e05e5f84933be694b15`.
 
 - Full visual review (one self-contained HTML file, open in any browser): [`brand/cardinal-identity/round-2/Cardinal_Corporate_Identity_Round_2_Review.html`](../../../brand/cardinal-identity/round-2/Cardinal_Corporate_Identity_Round_2_Review.html)
 - 72 SVG drawings and `palettes.json`: [`brand/cardinal-identity/round-2/assets/`](../../../brand/cardinal-identity/round-2/assets/)
