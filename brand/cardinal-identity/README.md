@@ -38,3 +38,13 @@ python3 build/fonts_build.py
 mkdir -p out && python3 round2/r2_build.py out
 ```
 Round 1's recommendation of Direction C is withdrawn.
+
+## Round 3 (16 December 2026)
+`round-3/Cardinal_Corporate_Identity_Round_3_Review.html` develops Route 2 (the open A): refined A and spacing, accent placement, compact A, product family, Connect screen and eight finished applications. `round-3/artwork/` holds 55 editable outlined SVGs, an email-signature PNG and `palette.json`. The written response is `docs/handoffs/20261216/Cardinal_Handoff_To_Strategy_Corporate_Identity_Round_3_Response.md`. Studies for founder review, not final artwork.
+
+Rebuild (from `source/`):
+```bash
+./fetch_fonts.sh && python3 build/fonts_build.py
+pip install fonttools brotli uharfbuzz pillow numpy
+mkdir -p out && python3 round3/r3_build.py out
+```
