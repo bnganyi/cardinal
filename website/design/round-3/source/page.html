@@ -83,7 +83,7 @@ body.phone .frame{width:390px;max-width:100%;margin:0 auto;background:#fff;borde
 .phead .lead{font-size:1.125rem;max-width:38rem;margin-top:1.25rem}
 .facts{display:grid;gap:.75rem 2.5rem;margin:2rem 0 0;padding:1.25rem 0 0;border-top:1px solid var(--line)}
 .facts dt{font:600 .6875rem/1.2 var(--sora);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:.2rem}.facts dd{margin:0}
-@container site (min-width:760px){.facts{grid-template-columns:repeat(3,auto);justify-content:start}}
+@container site (min-width:760px){.facts{grid-template-columns:repeat(2,auto);justify-content:start}}
 .phead .btn{margin-top:1.75rem}
 .cover{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
 .cover h2{font-size:clamp(1.375rem,3.6cqw,1.75rem);margin-bottom:1.75rem}
@@ -202,8 +202,8 @@ body.review .ribbon{display:block}.ribbon{display:none;background:#B54708;color:
 .pitem .scope{max-width:none}
 /* product pages: facts, direction, closing */
 .facts{grid-template-columns:1fr}
-@container site (min-width:760px){.facts{grid-template-columns:minmax(0,1.1fr) minmax(0,.7fr) minmax(0,1.3fr);gap:.75rem 2.5rem}}
-.facts .stt{font-weight:600}
+@container site (min-width:760px){.facts{grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr);gap:.75rem 2.5rem}}
+
 body[data-rl="off"] .f-rule{display:none}
 .dir{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
 .dir h2{font-size:clamp(1.375rem,3.6cqw,1.75rem);margin-bottom:1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
@@ -308,7 +308,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Make the investment in your workforce count.</h1>
   <p class="lead" data-claim="PE1">A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. We&rsquo;re building Cardinal People to help employers improve productivity, control the cost of employment and spend less time on administration.</p>
   <a class="btn" href="#contact-people">Ask about People</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PE2">Employers, with their HR, finance and line managers</dd></div><div><dt>Status</dt><dd class="stt" data-claim="ST1">In development</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PE4">A change in payroll cost is explained by approved inputs, and reviewed before the run is approved.</dd></div></dl>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PE2">Employers, with their HR, finance and line managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PE4">A change in payroll cost is explained by approved inputs, and reviewed before the run is approved.</dd></div></dl>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What People covers</h2>
@@ -332,7 +332,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">From pooled savings to shared financial infrastructure.</h1>
   <p class="lead" data-claim="AC1">We&rsquo;re building Accord for organisations that manage money on behalf of members and customers. Our first focus is the Kenyan chama. Our longer-term ambition is to bring shared financial infrastructure to savings groups, credit unions and microfinance institutions.</p>
   <a class="btn" href="#contact-accord">Ask about Accord</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="AC2">Chamas and investment groups first, with credit unions and microfinance institutions as the longer-term direction</dd></div><div><dt>Status</dt><dd class="stt" data-claim="ST1">In development</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="AC4">A payment that cannot be identified is never applied to a member&rsquo;s balance.</dd></div></dl>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="AC2">Chamas and investment groups first, with credit unions and microfinance institutions as the longer-term direction</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="AC4">A payment that cannot be identified is never applied to a member&rsquo;s balance.</dd></div></dl>
  </div>
  <div class="cover"><div class="wrap">
   <h2><span class="sub">Where we&rsquo;re starting</span>Chamas and investment groups</h2>
@@ -378,7 +378,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">One place to manage the work behind every payment.</h1>
   <p class="lead" data-claim="CN1">Every new payment channel can add another integration, another statement and another queue of exceptions. We&rsquo;re building Connect so finance teams can oversee payments across providers and software teams can connect new applications without starting over each time.</p>
   <a class="btn" href="#contact-connect">Ask about Connect</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="CN2">Finance and operations teams, and teams building business applications</dd></div><div><dt>Status</dt><dd class="stt" data-claim="ST1">In development</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="CN4">A repeated notification never produces a second receipt.</dd></div></dl>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="CN2">Finance and operations teams, and teams building business applications</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="CN4">A repeated notification never produces a second receipt.</dd></div></dl>
  </div>
  <div class="cover"><div class="wrap">
   <h2><span class="sub">Where we&rsquo;re starting</span>M-Pesa collections</h2>
@@ -407,7 +407,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Know what you can promise. Deliver what you&rsquo;ve sold.</h1>
   <p class="lead" data-claim="TR1">When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. We&rsquo;re building Cardinal Trade to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.</p>
   <a class="btn" href="#contact-trade">Ask about Trade</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="TR2">Retailers and distributors: owners, branch managers, sales, stores and finance</dd></div><div><dt>Status</dt><dd class="stt" data-claim="ST1">In development</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="TR4">Stock committed to an order is not offered to another customer.</dd></div></dl>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="TR2">Retailers and distributors: owners, branch managers, sales, stores and finance</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="TR4">Stock committed to an order is not offered to another customer.</dd></div></dl>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What Trade covers</h2>
@@ -450,7 +450,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Keep the award decision connected to what the supplier delivers.</h1>
   <p class="lead" data-claim="PR1">A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. We&rsquo;re building Cardinal Procurement to carry that knowledge from the original request through tendering, evaluation and award into contract management.</p>
   <a class="btn" href="#contact-procurement">Ask about Procurement</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PR2">Procurement teams and committees, requesting departments and contract managers</dd></div><div><dt>Status</dt><dd class="stt" data-claim="ST1">In development</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PR4">An award is recorded against the published criteria, with the evidence considered and who approved it.</dd></div></dl>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PR2">Procurement teams and committees, requesting departments and contract managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PR4">An award is recorded against the published criteria, with the evidence considered and who approved it.</dd></div></dl>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What Procurement covers</h2>
@@ -523,7 +523,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
            U no approved evidence read yet; P placeholder. Sources are documents in the product repositories. */
 var ST={A:'Approved requirement',S:'Simulated',D:'Direction',U:'Needs evidence',P:'Placeholder'};
 var CL=[];function C(id,page,st,text,src,need,fb){CL.push({id:id,page:page,st:st,text:text,src:src,need:need,fb:fb})}
-var DEV='In development wording needs the WEB-09 record for the product: evidence link, reviewer, date, approved wording, staffed destination.';
+
 C('H01','home','D','Opening: Cardinal is building enterprise software for Africa; size of organisation should not limit the quality of systems.','CRD-MSG-001 v0.3 section 2 (vision, category, first market). Founder-approved wording.','Founder confirms origin and "for Africa" as ambition. First market is Kenya; geography follows verified localisation.','"Cardinal is building enterprise software in Kenya."');
 C('H02','home','A','People card: onboarding, manager performance, employment cost in view, HR and payroll together, payroll also prepares tax and statutory reporting.','HOR 001 v0.2 (onboarding); PMR 001 v0.1 (goals, review); KPR 001 v0.2 (KPR-021 review and explain, KPR-027/028 statutory outputs). All approved. "Sooner", "improve" and "keep in view" are intended outcomes, not measured results (CRD-MSG-002 value test).','People owner confirms release scope. SCP 001 v0.2 says payroll release scope and country coverage remain a separate decision.','Drop the outcome verbs; describe the capabilities only.');
 C('H03','home','A','Accord card, first part: Kenyan chamas managing savings, welfare and collective investments.','CHM BRSD 001 v1.16, approved 15 Dec 2026 (section 1 purpose; INV 07/10; welfare and savings models).','None for the first sentence beyond release status.','Keep the first sentence only.');
@@ -536,7 +536,7 @@ C('H07','home','D','About Cardinal: two narrative examples, a belief, "we design
 C('H08','all','P','Footer: registered name, address and contact details are placeholders.','None. CRD-WEB-002 publication controls: do not invent an address or privacy notice.','Strategy verifies legal identity, location and contact route.','Show nothing rather than a guess.');
 C('PE1','people','D','Lede: costs of a vacancy, a delayed start and a payroll mistake; building People to improve productivity, control the cost of employment, spend less time on administration.','CRD-MSG-002 v0.3 section 1 (business case). Qualitative. The value test says never publish a target as an achieved result.','Pilot measures if outcomes are ever stated as results.','"We\u2019re building Cardinal People for employers."');
 C('PE2','people','D','Audience: employers, with HR, finance and line managers.','CRD-MSG-002 section 1 (buyer and participants).','People owner confirms.','"For employers."');
-C('ST1','all','U','Status "In development" on every product page.',DEV,'WEB-09 record per product, and a staffed "Ask about" destination.','Show no status; keep the contact option.');
+
 C('PE4','people','A','Rule: a change in payroll cost is explained by approved inputs and reviewed before the run is approved.','KPR 001 v0.2 KPR-021 (review and explain changes, with variance reasons and drill-down) and KPR-022 (approve and post).','Show the screen if an example is built.','"Payroll changes can be reviewed before approval."');
 C('PE5','people','A','Get people ready to work: accepted offer through onboarding, clear responsibility for tasks.','HOR 001 v0.2 (offer, create employee, complete onboarding; LIF-003 assign, complete and follow tasks, HOR-026/027/030).','None beyond release status.','Keep.');
 C('PE6','people','A','Improve performance throughout the year: agree goals, follow progress, act on development needs.','PMR 001 v0.1 (goals, feedback, improvement as a supported process, 36 requirements). PMR keeps performance separate from pay: it changes no pay.','"Improve results" is an outcome to measure in a pilot, not a verified result.','"Agree goals, follow progress and act on development needs."');
