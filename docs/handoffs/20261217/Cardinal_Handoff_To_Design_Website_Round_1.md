@@ -1,23 +1,24 @@
-# Cardinal website · Round 1 handoff to Design
+# Cardinal website · Revised Round 1 handoff to Design
 
-**17 December 2026 · Strategy → Claude Design · Proposed website direction**
+**17 December 2026 · Strategy → Claude Design · Revision 2**
 
-Read [CRD-WEB-001 v0.1](../../proposed/CRD-WEB-001_Corporate_Website_Requirements.md) at b9b69db. The brand is approved. Website positioning, offers and public wording are open for review. The separate identity RC2 corrections can proceed independently.
+**Owner relay** — “Use the revised Round 1 website handoff and CRD-WEB-001 v0.2 on the Cardinal default branch. The tagline is settled. Show the portfolio first and keep demonstrations optional.”
 
-**Owner relay** — “Read the 17 December website handoff and CRD-WEB-001 in bnganyi/cardinal. Return the first clickable website study and a dated handoff.”
+This replaces the original question-led assignment at 28ea48b. Read [CRD-WEB-001 v0.2](../../proposed/CRD-WEB-001_Corporate_Website_Requirements.md). The founder has selected **Run with confidence.** Keep the final full stop. Do not compare taglines or reopen brand work.
 
-## Decision to support
+## What the first study must establish
 
-Which opening makes Cardinal credible to both an employer and a chama official while helping each find the right product quickly? Compare two first screens in the same identity. One names the audiences directly. The other leads with a concrete business question and a product example. Recommend one. Avoid a fresh brand exploration.
+Can someone understand the breadth of Cardinal and choose the right product in a short visit? A single customer question risks making a whole product look like a solution to one exception. Make the essential information visible without requiring interaction. Use brevity, hierarchy and specific language to keep the presentation restrained.
 
-## First study
+## Deliver one coherent direction
 
-1. Show both openings on mobile and desktop. Develop one into a polished clickable journey, with a clear People entry showing the proposed gross payroll explanation. Show visitors the product in use early. Avoid generic feature grids, stock office scenes and decoration that displaces the work.
-2. Let a treasurer enter Accord from the homepage or a direct shared link. Demonstrate the KES 5,000 due, KES 3,000 allocated and KES 2,000 outstanding. Let the reviewer inspect the unmatched state separately. Explain Connect’s role and the provider’s custody in ordinary language. Preserve the distinction between the treasurer’s and member’s views.
-3. Carry Accord into the enquiry. Show how to switch to People or General, fix invalid input, retry after a failed submission and recognise uncertain delivery. Simulate success locally. Do not send, store or track real details. Clearly mark the prototype and its sample data.
-4. Use the approved first-A signature, neutral surfaces, Midnight controls and the relevant product accents. Provide readable mobile content with keyboard navigation and visible focus. Keep secondary pages out of scope for now. Omit inactive controls or explicitly identify them as outside the study.
-5. Supply a short content table identifying each proposed claim, evidence needed and fallback if unverified. Include status and CTA assumptions. No live offer, testimonial, partner badge or launch claim.
+1. **Homepage** — Show the approved line, a concise category sentence and one path to the products. Present People, Accord and Connect together, each with its category and scope. Finish with a brief company introduction and contact invitation. Products and Company are anchors. Keep the footer useful and short. No extra catalogue or company page for this study.
+2. **Accord** — Design one complete page with its audience, purpose, breadth, availability and enquiry. Cover group governance, membership, contributions, savings, welfare, investments and reporting in a few coherent groups. Show both a direct mobile entry and the route from Home. Include an optional contribution walkthrough lower down. The page must communicate the product equally well with the walkthrough removed.
+3. **People and Connect** — Provide concise content outlines using the same structure. Clearly mark unbuilt destinations in the review. Keep the People story broader than payroll and explain Connect without implying custody of funds.
+4. **Contact** — Preserve product context and the simulated form states in WEB-10 through WEB-12. No real data collection or analytics.
+5. **Presentation** — Show phone and desktop layouts. Use the approved A1 artwork, Midnight actions and restrained product accents. No red website panels, large decorative mark, scrolling feature catalogue or generic cards for every benefit. One carefully chosen visual should convey useful information.
+6. **Evidence** — Mark unverified product scope and availability in the review notes. Use fictional records for the optional demonstration. Provide a short claims list with required evidence and fallback wording. No public release.
 
 ## Return
 
-Commit a self-contained review under `website/design/round-1/` and a response under `docs/handoffs/YYYYMMDD/`. Include links, commit, a one-sentence owner relay, representative mobile and desktop views, interaction instructions, tests actually run against AC01–AC05 and AC07, limitations and decisions requested. Distinguish a designer walkthrough from customer testing. No deployment, real form, indexing or analytics. Return for founder review before extending the page set.
+Commit a self-contained clickable study under `website/design/round-1/` and a dated Design-to-Strategy handoff under `docs/handoffs/YYYYMMDD/`. Include links, commit, mobile and desktop views, test results and the decisions needed. Check AC01–AC05 and AC07 to the extent supported. First assess what visitors can explain without the demonstration. State what was tested with people and what was reviewed internally. Do not start deployment or expand the page set before review.
