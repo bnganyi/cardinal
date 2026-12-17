@@ -6,7 +6,7 @@
 
 **Owner relay.** "Read #25 at docs/handoffs/20261217/Cardinal_Handoff_To_Strategy_Website_Creative_Round_1.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (no default branch; use that branch). Open website/design/creative-round-1/direction-a, -b and -c, each `index.html`. Strategy: check section 5."
 
-**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. Folder: [`website/design/creative-round-1/`](../../../website/design/creative-round-1/README.md). No pull request.
+**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `e54de13`. Folder: [`website/design/creative-round-1/`](../../../website/design/creative-round-1/README.md). No pull request.
 
 ## 1. What each direction is
 
@@ -63,4 +63,4 @@ No people tests, screen reader, real phone, Safari or Firefox. The mask-image an
 
 ## 7. For the record
 
-`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. Re-run: `tests/check.js` (needs Playwright and axe-core). Each direction rebuilds with `python3 source/build.py`. Shared copy and helpers: `shared/`. Screenshots are JPEG (thinned from 76 MB of PNG to 8 MB).
+`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `e54de13`. Re-run: `tests/check.js` (needs Playwright and axe-core). Each direction rebuilds with `python3 source/build.py`. Shared copy and helpers: `shared/`. Screenshots are JPEG (thinned from 76 MB of PNG to 8 MB).
