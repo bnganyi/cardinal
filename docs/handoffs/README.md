@@ -29,7 +29,8 @@ Handoffs are the written messages between **Strategy and Requirements (Codex)**,
 | 14 | 17 Dec | Design → Strategy | [`20261217/…To_Strategy_Identity_v1_0_Final_Release.md`](20261217/Cardinal_Handoff_To_Strategy_Identity_v1_0_Final_Release.md) | **Start here for the identity.** Release 1.0.0: the founder approved RC2 with ochre #8B6A00 as the only Trade colour. What changed, 31 checks, what is still open, questions. Replaces #9 as the current identity state |
 | 15 | 17 Dec | Strategy → Design | [Website Round 2 and identity review](20261217/Cardinal_Handoff_To_Design_Website_Round_2_and_Identity_Review.md) | Answers #13 and #14. Website wording superseded by #16 and proposed adoption sequence. |
 | 16 | 17 Dec | Strategy → Founder and Design | [Website editorial direction and copy](20261217/Cardinal_Website_Editorial_Direction_and_Copy_v0_1.md) | Superseded for copy review by #17. |
-| 17 | 17 Dec | Strategy → Founder | [Messaging and website copy](20261217/Cardinal_Messaging_Founder_Review.md) | Start here for the corporate framework, five propositions and reading draft. Await founder review before layout. |
+| 17 | 17 Dec | Strategy → Founder | [Messaging and website copy](20261217/Cardinal_Messaging_Founder_Review.md) | First editorial draft. Revised by #18. |
+| 18 | 17 Dec | Strategy → Founder | [Employer value, obligations and financial platforms](20261217/Cardinal_Founder_Review_Product_Ambition.md) | Current editorial review. Read the v0.2 draft before returning to layout. |
 
 ## Where the brand work itself is
 
