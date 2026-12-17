@@ -1,10 +1,10 @@
 # CRD-WEB-001 · Cardinal corporate website requirements
 
-**Version 0.3 · 17 December 2026 · Proposed by Strategy for founder review**
+**Version 0.4 · 17 December 2026 · Founder-approved brand and website development baseline**
 
-**Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. Supporting copy, page priorities and offers remain proposals. This document governs the first design exercise only. It gives no permission to launch, collect real enquiries or announce a product.
+**Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. The five-product scope and editorial direction are approved for development. Individual offers depend on verified readiness. It gives no permission to launch, collect real enquiries or announce a product.
 
-**Editorial revision** — [CRD-WEB-002 v0.2](CRD-WEB-002_Website_Copy.md) is the single proposed copy source. [CRD-MSG-002 v0.2](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
+**Editorial revision** — [CRD-WEB-002 v0.3](CRD-WEB-002_Website_Copy.md) is the single baseline copy source. [CRD-MSG-002 v0.3](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
 
 ## 1. Purpose and positioning
 
@@ -16,7 +16,7 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 
 **First commercial objective** — Generate relevant product conversations. For each enquiry the receiving team should know the product, intended use and contact channel. No invented conversion targets. Establish a baseline before setting targets.
 
-## 2. Proposed first-release structure
+## 2. First-release structure
 
 | Route | Visitor question | Required destination |
 |---|---|---|
@@ -25,25 +25,27 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 | /products/accord | Who is Accord designed to serve, starting with groups? | Accord enquiry |
 | /products/people | How can an employer improve productivity and control workforce costs? | People enquiry |
 | /products/connect | How can one hub connect payment channels to business applications? | Connect enquiry or Accord example |
+| /products/trade | Can sales, stores and finance work from the same commitments? | Trade enquiry |
+| /products/procurement | How does an award carry through to supplier obligations? | Procurement enquiry |
 | /#company | Who builds this software and how can I reach them? | Verified company details and contact |
 | /contact | Can I discuss my situation? | Verified receipt or recoverable failure |
 | /privacy | What happens to my enquiry? | Accurate data-use notice and contact route |
 
 **WEB-01** — Keep three header choices. Products and Company link to sections on the homepage from any page. Contact opens the shared enquiry. Logo returns home. Each listed product has one direct detail link. Provide equivalent keyboard and touch navigation. Footer includes privacy and verified contact information. Add sign-in or support only when destinations exist. No staging links.
 
-**WEB-02** — Prototype all three products. For public release include only pages with a confirmed audience, evidence, status and staffed next step. Keep the overview on the homepage. Add a separate catalogue only when the range becomes hard to scan. Do not show a row of empty “coming soon” cards.
+**WEB-02** — Include People, Accord, Connect, Trade and Procurement across the homepage, detail routes and enquiry topic selector. For public release include only pages with a confirmed audience, evidence, status and staffed next step. Keep the overview on the homepage. Add a separate catalogue only when the range becomes hard to scan. Do not show a row of empty “coming soon” cards.
 
-**WEB-03** — Reserve space in the content model for Trade and procurement. Keep them out of initial public navigation pending evidence and naming decisions. Do not publish KenTender and Cardinal Procurement as separate products. Later additions may include industry pages, pricing, customer stories, resources, careers and partner pages once each has a specific audience and useful content.
+**WEB-03** — Use Cardinal Trade and Cardinal Procurement from the outset. The website name does not rename the underlying KenTender project. Do not publish KenTender and Cardinal Procurement as separate products. Later additions may include industry pages, pricing, customer stories, resources, careers and partner pages once each has a specific audience and useful content.
 
 ## 3. Homepage brief
 
 **WEB-04** — Give the homepage three editorial sections plus a compact footer. Use a single corporate voice. The tagline gives the promise, the next sentence explains the category, and the product summaries give the scope. Do not run a new tagline comparison or attach the line permanently to the logo.
 
-Use the approved tagline and proposed opening from CRD-WEB-002. Preserve its final full stop.
+Use the approved tagline and opening from CRD-WEB-002. Preserve its final full stop.
 
-**WEB-05** — The second section is the portfolio. Show all eligible entries together, with comparable prominence. Each needs a name, plain category and one useful scope sentence. Use the name as the detail link. Avoid repeating three identical buttons. No carousel, featured support question, full case study, tab-dependent summary or separate catalogue on the first release.
+**WEB-05** — The second section is the portfolio. Show all five entries together, with comparable prominence. Each needs a name, plain category and one useful scope sentence. Use the name as the detail link. Avoid repeating identical buttons. No carousel, featured support question, full case study, tab-dependent summary or separate catalogue on the first release.
 
-Use the three descriptions in CRD-WEB-002. People must communicate productivity, cost control and filing support. Accord must distinguish the group entry point from its wider financial services ambition. Connect must communicate the hub proposition separately from its first collections use. Apply WEB-09 to each present-tense claim.
+Use the five descriptions in CRD-WEB-002. People must communicate productivity, cost control and filing support. Accord must distinguish the group entry point from its wider financial services ambition. Connect must communicate the hub proposition separately from its first collections use. Trade must connect stock commitments to delivery and collection. Procurement must connect tender criteria to award and contract follow-up. Apply WEB-09 to each present-tense claim.
 
 **WEB-06** — Explain product relationships only where helpful. On Accord or Connect, one contextual sentence can explain how a provider transaction becomes a member contribution. The provider handles funds. Connect supports identification and reconciliation. Accord records allocations and balances. Do not imply wallet services, custody, settlement or a requirement to purchase both products.
 
@@ -64,6 +66,8 @@ Use the capability groups in CRD-WEB-002. Present institutional finance and wide
 | Accord · treasurer and member | A member owes KES 5,000. A confirmed KES 3,000 is allocated to that due. The member sees KES 2,000 outstanding and can trace the payment. | An unidentified receipt cannot automatically reduce this member’s balance. Distinguish the group view from the member’s private statement. |
 | People · HR or payroll lead | Compare two payroll summaries. Show a KES 20,000 increase in gross pay explained by a KES 15,000 new starter amount and KES 5,000 overtime. Link each item to its supporting record. | Surface a missing approval before payroll is finalised. Keep gross payroll distinct from employee take-home pay. |
 | Connect · finance operator | Follow the same KES 3,000 provider transaction through receipt, identification, confirmation and delivery to Accord. | A missing member reference remains unresolved until appropriately reviewed. Show how a duplicate notification avoids a second credit. Do not imply custody or automatic release. |
+| Trade · sales and stores | Start with 12 on hand and eight committed. Deliver five against the commitment. Seven remain on hand, three are committed and four are available. | Do not count delivered units as still reserved or assume delivery means payment. |
+| Procurement · committee and contract manager | Follow a delivery criterion through evaluation, award and the resulting milestone. | Keep confidential bids role-restricted. Identify any illustrative contract step beyond current scope. |
 
 These scripts illustrate proposed explanations. Product owners must verify the sequence, labels, permissions and current implementation before any public demonstration. If a step cannot be demonstrated, remove the claim or clearly label the whole sequence as a concept in the internal prototype. Do not invent a live integration, automatic intelligence or a provider relationship.
 
@@ -109,7 +113,10 @@ Use only the offers actually supported. Default prototype to enquiry only. A req
 | AC06 · Availability | Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
 | AC07 · Access and performance | Record viewport, keyboard, contrast, text enlargement, assistive technology and performance checks, including any gaps. |
 | AC08 · Truthfulness | Every public product claim has evidence. Legal identity, contact, privacy, real destinations and the receiving owner are verified. No sample or private material appears as a live fact. |
+| AC09 · Trade | A buyer can identify stock available for another sale and explain how partial delivery changes the open commitment. |
+| AC10 · Procurement | A reviewer can connect a published criterion, an award reason and a supplier obligation without exposing private bid details. |
+| AC11 · Product evidence | With evidence closed, all five purposes remain understandable. With it open, the visitor can explain one additional outcome shown by the software. Check on desktop and phone. |
 
-**First design review** — Show the restrained homepage, one complete Accord page and a simulated enquiry. Provide concise People and Connect page content outlines. Compare the Accord page with the optional example closed and open. Test comprehension with the example closed first.
+**Round 3** — Show all five pages, discoverable links and working simulated enquiries. Design should explain how the visitor can experience the software while preserving restraint. Demonstrate one approach in context, identify evidence needed for the other products and report the trade-offs.
 
-**Next** — Extend the chosen direction to the other journeys and shared pages. Strategy coordinates product evidence and public wording. Design owns presentation and interaction. Engineering owns implementation, delivery reliability and technical checks. Founder approves positioning and public release. No hosting provider, CMS, domain, analytics vendor or application architecture is selected here.
+**Next** — Extend the chosen direction to the other journeys and shared pages. Strategy coordinates product evidence and public wording. Design owns presentation and interaction. Engineering owns implementation, delivery reliability and technical checks. Founder approval of development is recorded. Public release is a separate decision. No hosting provider, CMS, domain, analytics vendor or application architecture is selected here.
