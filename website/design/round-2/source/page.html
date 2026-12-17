@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardinal: Run with confidence. (website study, Round 2)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Internal design study for the Cardinal corporate website. Not a public site. Sample content; nothing is sent, stored or tracked.">
+<style>
+{{FONT_CSS}}
+:root{--mid:#0B1628;--mid2:#1B2A45;--mist:#F3F6FA;--line:#D0D5DD;--mut:#475467;--people:#0B7285;--accord:#8E2B70;--connect:#4F3FC9;--err:#B42318;--errbg:#FEF3F2;--ok:#067647;--okbg:#ECFDF3;--warn:#93370D;--warnbg:#FFFAEB;
+--sora:Sora,"Segoe UI",system-ui,sans-serif;--inter:Inter,"Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
+body{margin:0;font:400 1rem/1.6 var(--inter);color:var(--mid);background:#fff;font-optical-sizing:auto;overflow-wrap:break-word}
+img,svg{max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:var(--sora);font-weight:500;color:var(--mid);margin:0;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--mid);outline-offset:3px;border-radius:4px}
+h1:focus,main:focus,#summary:focus,#status:focus{outline:none}
+#summary:focus-visible,#status:focus-visible{outline:3px solid var(--mid);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--mid);color:#fff;padding:12px 16px;border-radius:8px;z-index:100;text-decoration:none}.skip:focus{left:8px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.js .route:not(.on){display:none}
+/* study frame */
+.stagewrap{min-height:100vh}
+body.phone{background:#E4E7EC}body.phone .stagewrap{padding:24px 0 96px}
+body.phone .frame{width:390px;max-width:100%;margin:0 auto;background:#fff;border-radius:28px;box-shadow:0 0 0 10px #101828,0 20px 50px rgba(16,24,40,.25);overflow:hidden}
+.site{container:site/inline-size;background:#fff}
+.wrap{width:100%;max-width:70rem;margin:0 auto;padding-inline:1.25rem}
+/* header */
+.hdr{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+.hdr .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 1rem;padding-block:.875rem}
+.logo{display:inline-flex;align-items:center;min-height:44px;padding-block:.25rem;text-decoration:none;border-radius:4px}
+.logo svg{height:15px;width:auto;display:block}
+.nav{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;text-decoration:none;font-weight:500;font-size:.9375rem;border-radius:8px}
+.nav a:hover{background:var(--mist)}
+.nav a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--mid);border-radius:0}
+.nav .contact{border:1.5px solid var(--mid);margin-left:.25rem}
+.nav .contact[aria-current="page"]{background:var(--mid);color:#fff;box-shadow:none;border-radius:8px}
+@container site (max-width:520px){.hdr .wrap{flex-direction:column;align-items:stretch}.nav{justify-content:space-between}.nav li{flex:1 1 auto;min-width:0}.nav a{justify-content:center;width:100%;padding:0 .5rem}.logo{align-self:flex-start}}
+/* buttons and links */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.5rem;border-radius:8px;background:var(--mid);color:#fff;font:600 1rem/1 var(--inter);text-decoration:none;border:1.5px solid var(--mid);cursor:pointer}
+.btn:hover{background:var(--mid2)}.btn[disabled],.btn[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
+.btn.sec{background:#fff;color:var(--mid)}.btn.sec:hover{background:var(--mist)}
+.tlink{font-weight:600;text-underline-offset:.2em;text-decoration-thickness:1.5px}
+.kicker{font:600 .75rem/1.2 var(--sora);letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+/* hero */
+.hero{padding-block:clamp(3rem,10cqw,7rem) clamp(3rem,8cqw,5.5rem)}
+.hero h1{font-size:clamp(2.5rem,9cqw,4.75rem);line-height:1.04;letter-spacing:-.025em;max-width:12ch}
+.hero .lead{font-size:1.1875rem;line-height:1.55;max-width:34rem;margin-top:1.5rem}
+.hero .btn{margin-top:2rem}
+@container site (min-width:860px){.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:4rem;align-items:end}.hero .lead{margin-top:0}.hero .right{padding-bottom:.6rem;border-top:1.5px solid var(--mid);padding-top:1.5rem}.hero .btn{margin-top:1.75rem}}
+/* portfolio */
+.band{background:var(--mist)}
+.sec{padding-block:clamp(3rem,8cqw,5rem)}
+.sec>.wrap>h2,.sec h2.h{font-size:clamp(1.5rem,4cqw,2rem);margin-bottom:2rem}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1.5px solid var(--mid)}
+.pitem{position:relative;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.pitem .tile{width:44px;height:44px;display:block;margin-bottom:1rem}
+.pitem h3{font-size:1.375rem}
+.pitem h3 a{text-decoration:none}.pitem h3 a::after{content:"";position:absolute;inset:0}.pitem h3 a:hover{text-decoration:underline;text-underline-offset:.25em}
+.pitem:focus-within{outline:3px solid var(--mid);outline-offset:2px;border-radius:4px}.pitem h3 a:focus-visible{outline:none}
+.cat{font:600 .75rem/1.3 var(--sora);letter-spacing:.14em;text-transform:uppercase;margin:.4rem 0 .75rem}
+.cat.people{color:var(--people)}.cat.accord{color:var(--accord)}.cat.connect{color:var(--connect)}
+.scope{max-width:30rem}
+.stat{margin-top:1rem;font-size:.8125rem;color:var(--mut)}
+@container site (min-width:760px){.plist{grid-template-columns:repeat(3,1fr);border-top:none;column-gap:0}.pitem{padding:2rem 1.75rem 2rem 0;border-bottom:none;border-top:1.5px solid var(--mid)}.pitem+.pitem{padding-left:1.75rem;border-left:1px solid var(--line)}}
+/* company */
+/* footer */
+.ftr{background:var(--mist);padding-block:2.25rem;font-size:.9rem}
+.ftr .wrap{display:grid;gap:1.5rem}
+.ftr .logo svg{height:13px}
+.ftr ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;padding:0;margin:0}
+.ftr ul a{display:inline-flex;align-items:center;min-height:44px}
+.ftr .ph{color:var(--mut);font-size:.8125rem;max-width:36rem}
+@container site (min-width:760px){.ftr .wrap{grid-template-columns:1fr auto;align-items:start}.ftr .ph{grid-column:1/-1}}
+/* product pages */
+.crumb{font-size:.875rem;color:var(--mut);margin-bottom:1.5rem}.crumb a{display:inline-flex;align-items:center;min-height:32px}
+.phead{padding-block:clamp(2.5rem,7cqw,4.5rem) clamp(2rem,5cqw,3rem)}
+.phead .id{display:flex;align-items:center;gap:.875rem;margin-bottom:1.5rem}.phead .tile{width:48px;height:48px;flex:none}
+.phead .id b{display:block;font:500 1.125rem/1.2 var(--sora)}.phead .id span{display:block}
+.phead h1{font-size:clamp(2rem,6.5cqw,3.5rem);line-height:1.08;letter-spacing:-.02em;max-width:18ch}
+.phead .lead{font-size:1.125rem;max-width:38rem;margin-top:1.25rem}
+.facts{display:grid;gap:.75rem 2.5rem;margin:2rem 0 0;padding:1.25rem 0 0;border-top:1px solid var(--line)}
+.facts dt{font:600 .6875rem/1.2 var(--sora);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:.2rem}.facts dd{margin:0}
+@container site (min-width:760px){.facts{grid-template-columns:repeat(3,auto);justify-content:start}}
+.phead .btn{margin-top:1.75rem}
+.cover{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
+.cover h2{font-size:clamp(1.375rem,3.6cqw,1.75rem);margin-bottom:1.75rem}
+.groups{list-style:none;counter-reset:g;padding:0;margin:0;display:grid;gap:0}
+.groups li{counter-increment:g;padding:1.25rem 0 1.25rem 3rem;border-top:1px solid var(--line);position:relative}
+.groups li::before{content:counter(g);position:absolute;left:0;top:1.25rem;width:2rem;height:2rem;border-radius:50%;border:1.5px solid var(--mid);display:flex;align-items:center;justify-content:center;font:500 .875rem/1 var(--sora)}
+.groups h3{font-size:1.0625rem;margin-bottom:.25rem}.groups p{max-width:30rem;color:var(--mut)}
+@container site (min-width:760px){.groups{grid-template-columns:1fr 1fr;column-gap:3rem}}
+/* visuals */
+.vis{margin-top:2.5rem;padding:1.5rem;border:1px solid var(--line);border-radius:12px;background:var(--mist)}
+.vis>h3{font-size:1rem;margin-bottom:1rem}
+.views{display:grid;gap:1rem}
+.views>div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.125rem 1.25rem}
+.views h4{margin:0 0 .5rem;font:500 .9375rem/1.3 var(--sora)}.views ul{margin:0;padding-left:1.1rem}.views li{margin:.2rem 0}
+.vis .note{margin-top:1rem;font-size:.9rem;color:var(--mut)}
+@container site (min-width:700px){.views{grid-template-columns:1fr 1fr}}
+.life{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;counter-reset:s}
+.life li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem 1.125rem;position:relative}
+.life b{display:block;font:500 .9375rem/1.3 var(--sora)}.life span{font-size:.9rem;color:var(--mut)}
+@container site (min-width:760px){.life{grid-template-columns:repeat(4,1fr);gap:1.25rem}.life li:not(:last-child)::after{content:"";position:absolute;top:50%;right:-1.25rem;width:1.25rem;height:1.5px;background:var(--mid)}}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem 1.125rem}
+.flow b{display:block;font:500 .9375rem/1.3 var(--sora)}.flow span{font-size:.9rem;color:var(--mut)}
+.flow li.mid{border:2px solid var(--connect)}
+.flow li.prov{border-style:dashed}
+@container site (min-width:760px){.flow{grid-template-columns:1fr 1fr 1fr;gap:2.5rem}.flow li:not(:last-child){position:relative}.flow li:not(:last-child)::after{content:"";position:absolute;top:50%;right:-2.5rem;width:2.5rem;height:1.5px;background:var(--mid)}}
+.rel{margin-top:2.5rem;padding-left:1.25rem;border-left:3px solid var(--mid);max-width:40rem}.rel b{font-family:var(--sora);font-weight:500}
+/* demo */
+.demo{padding-block:2.5rem;border-top:1px solid var(--line)}
+.dbtn{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:0 1.25rem;border:1.5px solid var(--mid);border-radius:8px;background:#fff;color:var(--mid);font:600 1rem/1 var(--inter);cursor:pointer}
+.dbtn:hover{background:var(--mist)}.dbtn .chev{width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}.dbtn[aria-expanded="true"] .chev{transform:rotate(225deg);margin-top:4px}
+.dpanel{margin-top:1.25rem;border:1px solid var(--line);border-radius:12px;padding:1.25rem;background:var(--mist)}
+.dpanel[hidden]{display:none}
+.seg{display:inline-flex;border:1.5px solid var(--mid);border-radius:8px;overflow:hidden;margin:.5rem 0 1rem}
+.seg button{min-height:44px;padding:0 1.1rem;border:0;background:#fff;font:600 .9375rem/1 var(--inter);color:var(--mid);cursor:pointer}.seg button+button{border-left:1.5px solid var(--mid)}.seg button[aria-pressed="true"]{background:var(--mid);color:#fff}
+.samp{display:inline-block;font:600 .6875rem/1 var(--sora);letter-spacing:.12em;text-transform:uppercase;background:var(--warnbg);color:var(--warn);padding:.35rem .6rem;border-radius:99px}
+.nums{display:grid;gap:.75rem;margin:1rem 0;padding:0;list-style:none}
+.nums li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:.9rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.nums li b{font:500 1.25rem/1 var(--sora);white-space:nowrap}
+.nums li.hl{border-color:var(--mid);border-width:2px}
+.trail{margin:1rem 0 0;padding-left:1.25rem}.trail li{margin:.25rem 0}
+.rows{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;font-size:.9375rem}
+.rows th,.rows td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.rows th{font:600 .6875rem/1.2 var(--sora);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.pill{display:inline-block;font-size:.8125rem;font-weight:600;padding:.15rem .6rem;border-radius:99px}.pill.ok{background:var(--okbg);color:var(--ok)}.pill.hold{background:var(--warnbg);color:var(--warn)}
+@container site (max-width:560px){.rows thead{display:none}.rows,.rows tbody,.rows tr,.rows td{display:block;width:100%}.rows tr{border-bottom:1px solid var(--line);padding:.5rem 0}.rows td{border:0;padding:.2rem .9rem}.rows td::before{content:attr(data-l)": ";font-weight:600;color:var(--mut)}}
+.enq{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
+.enq h2{font-size:clamp(1.375rem,3.6cqw,1.75rem)}.enq p{margin-top:.6rem;max-width:34rem}.enq .btn{margin-top:1.25rem}
+.others{padding-block:2rem 3rem;border-top:1px solid var(--line)}.others h2{font-size:1.0625rem;margin-bottom:1rem}.others ul{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+@container site (min-width:760px){.others ul{grid-template-columns:1fr 1fr;gap:2rem}}
+.others li a{font-weight:600;display:inline-flex;align-items:center;min-height:44px}.others li p{color:var(--mut);max-width:28rem}
+/* contact */
+.cform{padding-block:clamp(2.5rem,6cqw,4rem) 4rem;max-width:44rem}
+.cform h1{font-size:clamp(2rem,6cqw,3rem);line-height:1.1;letter-spacing:-.02em}
+.cform .lead{margin-top:1rem;max-width:34rem;font-size:1.0625rem}
+.proto{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.25rem;font-size:.875rem;background:var(--warnbg);color:var(--warn);padding:.5rem .8rem;border-radius:8px}
+form{margin-top:2rem;display:grid;gap:1.25rem}
+.fld label,.fld .lab{display:block;font-weight:600;margin-bottom:.35rem}.fld .opt{font-weight:400;color:var(--mut)}
+.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:.65rem .85rem;border:1.5px solid #667085;border-radius:8px;font:400 1rem/1.4 var(--inter);color:var(--mid);background:#fff}
+.fld textarea{min-height:9rem;resize:vertical}
+.fld input:focus-visible,.fld select:focus-visible,.fld textarea:focus-visible{outline:3px solid var(--mid);outline-offset:2px}
+.fld .hint{font-size:.875rem;color:var(--mut);margin-top:.35rem}
+.fld [aria-invalid="true"]{border-color:var(--err);border-width:2px}
+.err{color:var(--err);font-size:.9rem;margin-top:.35rem;display:flex;gap:.5rem;align-items:flex-start;font-weight:500}
+.err::before{content:"!";flex:none;display:inline-flex;align-items:center;justify-content:center;width:1.1rem;height:1.1rem;border:2px solid var(--err);border-radius:50%;font:700 .7rem/1 var(--inter);color:var(--err);margin-top:.1rem}
+.sumbox{border:2px solid var(--err);background:var(--errbg);border-radius:8px;padding:1rem 1.25rem}.sumbox h2{font-size:1.0625rem;margin-bottom:.5rem}.sumbox ul{margin:0;padding-left:1.1rem}.sumbox a{color:var(--err);font-weight:600}
+.msgbox{border-radius:8px;padding:1.1rem 1.25rem;border:2px solid}.msgbox h2{font-size:1.125rem;margin-bottom:.4rem}.msgbox p+p{margin-top:.5rem}
+.msgbox.ok{border-color:var(--ok);background:var(--okbg)}.msgbox.bad{border-color:var(--err);background:var(--errbg)}.msgbox.unk{border-color:var(--warn);background:var(--warnbg)}
+.msgbox:focus{outline:3px solid var(--mid);outline-offset:3px}
+.avoid{background:var(--mist);border-radius:8px;padding:.9rem 1.1rem;font-size:.9375rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.plain{max-width:40rem;padding-block:3rem 4rem}.plain h1{font-size:clamp(1.75rem,5cqw,2.5rem)}.plain p{margin-top:1rem}
+/* study chrome */
+details.study{position:fixed;left:12px;bottom:12px;z-index:60;background:#101828;color:#fff;border-radius:12px;max-width:calc(100vw - 24px);font:500 .8125rem/1.3 var(--inter);box-shadow:0 8px 24px rgba(16,24,40,.35)}
+details.study summary{cursor:pointer;padding:.7rem 1rem;list-style:none;font-weight:600}details.study summary::-webkit-details-marker{display:none}
+details.study summary:focus-visible{outline:3px solid #fff;outline-offset:2px}
+details.study .in{padding:0 1rem 1rem;display:grid;gap:.75rem;min-width:260px}
+details.study .row{display:grid;gap:.3rem}details.study .row>span{font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:#98A2B3}
+details.study .grp{display:flex;gap:.35rem;flex-wrap:wrap}
+details.study button,details.study select{min-height:40px;border-radius:8px;border:1.5px solid #667085;background:#101828;color:#fff;font:600 .8125rem/1 var(--inter);padding:0 .8rem;cursor:pointer}
+details.study button[aria-pressed="true"]{background:#fff;color:#101828;border-color:#fff}
+details.study :focus-visible{outline:3px solid #fff;outline-offset:2px}
+details.study p{color:#98A2B3;font-size:.75rem;margin:0}
+body.participant details.study,body.participant #review{display:none!important}
+#review{position:fixed;right:0;top:0;bottom:0;width:min(380px,100vw);background:#fff;border-left:2px solid #B54708;z-index:70;overflow:auto;padding:1rem 1.1rem 5rem;font-size:.875rem;line-height:1.5;box-shadow:-8px 0 24px rgba(16,24,40,.18)}
+#review[hidden]{display:none}
+#review h2{font:500 1rem var(--sora);margin:0 0 .25rem}#review h3{font:600 .75rem/1.2 var(--sora);letter-spacing:.1em;text-transform:uppercase;color:#93370D;margin:1.1rem 0 .4rem}
+#review .cl{border:1px solid #FEDF89;background:var(--warnbg);border-radius:8px;padding:.6rem .75rem;margin:.5rem 0}#review .cl b{font-family:var(--sora)}#review .cl dl{margin:.3rem 0 0}#review dt{font-weight:600;font-size:.75rem;color:var(--mut)}#review dd{margin:0 0 .3rem}
+#review .x{float:right;min-height:36px;padding:0 .8rem;border:1.5px solid var(--mid);background:#fff;border-radius:8px;font-weight:600;cursor:pointer}
+@media (min-width:1180px){body.review-open .stagewrap{padding-right:380px}}
+body.review [data-claim]{outline:1.5px dashed #B54708;outline-offset:3px;background:rgba(255,250,235,.7);position:relative}
+body.review [data-claim]::before{content:attr(data-claim);position:absolute;top:-.85rem;left:0;background:#B54708;color:#fff;font:700 10px/1 var(--inter);padding:3px 5px;border-radius:4px;z-index:3;letter-spacing:.04em}
+body.review .ribbon{display:block}.ribbon{display:none;background:#B54708;color:#fff;font:600 .8125rem/1.4 var(--inter);padding:.5rem 1rem;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{details.study,#review{display:none}}
+
+/* Round 2: study options (variants), link affordance, compact company, product family header */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body[data-hs="a"] [data-var="hs-b"],body[data-hs="b"] [data-var="hs-a"],
+body[data-ah="a"] [data-var="ah-b"],body[data-ah="a"] [data-var="ah-c"],body[data-ah="b"] [data-var="ah-a"],body[data-ah="b"] [data-var="ah-c"],body[data-ah="c"] [data-var="ah-a"],body[data-ah="c"] [data-var="ah-b"],
+body[data-co="a"] [data-var="co-b"],body[data-co="b"] [data-var="co-a"],
+body[data-hd="a"] [data-var="hd-b"],body[data-hd="b"] [data-var="hd-a"]{display:none}
+.pitem h3 a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:#98A2B3}
+.pitem h3 a:hover{text-decoration-thickness:2px;text-decoration-color:currentColor}
+.pitem .go{display:inline-block;margin-left:.45rem;font-family:var(--inter);font-weight:500;transition:transform .15s}
+.pitem:hover .go{transform:translateX(4px)}
+@media (prefers-reduced-motion:reduce){.pitem .go{transition:none}.pitem:hover .go{transform:none}}
+.company .wrap{display:grid;gap:1rem}
+@container site (min-width:860px){.company .wrap{grid-template-columns:1fr 2fr;gap:3rem;align-items:start}}
+.company p.big{font:500 clamp(1.1875rem,2.6cqw,1.4375rem)/1.45 var(--sora);max-width:36rem}
+.company .invite{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.5rem}.company .invite p{max-width:22rem}
+.company .two{margin-top:.9rem;max-width:36rem}
+.phead .lock{display:block;width:min(100%,22.5rem);height:auto;margin-bottom:1.75rem}
+.enq .lead2{font-size:1.125rem;max-width:34rem}.enq .lead2+.btn{margin-top:1.25rem}
+</style>
+</head>
+<body data-hs="a" data-ah="a" data-co="a" data-hd="a">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="stagewrap"><div class="frame"><div class="site" id="site">
+<header class="hdr"><div class="wrap">
+ <a class="logo" href="#home" id="logo" aria-label="Cardinal, home">{{WORDMARK}}</a>
+ <nav aria-label="Main"><ul class="nav">
+  <li><a href="#products" data-nav="products">Products</a></li>
+  <li><a href="#company" data-nav="company">Company</a></li>
+  <li><a href="#contact" class="contact" data-nav="contact">Contact</a></li>
+ </ul></nav>
+</div></header>
+<main id="main" tabindex="-1">
+
+<!-- ============ HOME ============ -->
+<section class="route" id="r-home" data-route="home" data-title="Cardinal: Run with confidence.">
+ <div class="ribbon">Built for this study. Homepage: three sections and a footer.</div>
+ <div class="hero"><div class="wrap">
+  <h1 tabindex="-1">Run with confidence.</h1>
+  <div class="right">
+   <p class="lead" data-claim="C01"><span data-var="hs-a">Cardinal builds software in Kenya for managing employees, group investments and payment records.</span><span data-var="hs-b">Cardinal is a Kenyan software company building tools for businesses and investment groups to manage people, money and day-to-day operations.</span></p>
+   <a class="btn" href="#products">Explore products</a>
+  </div>
+ </div></div>
+ <div class="band sec" id="products"><div class="wrap">
+  <h2>Products</h2>
+  <ul class="plist">
+   <li class="pitem">{{ICON_PEOPLE}}<h3><a href="#people">Cardinal People<span class="go" aria-hidden="true">&rarr;</span></a></h3><p class="cat people">HR and payroll</p><p class="scope" data-claim="C02">Manage the employee journey from recruitment and onboarding through leave, performance and payroll.</p></li>
+   <li class="pitem">{{ICON_ACCORD}}<h3><a href="#accord">Cardinal Accord<span class="go" aria-hidden="true">&rarr;</span></a></h3><p class="cat accord">Chamas and investment groups</p><p class="scope" data-claim="C03">Manage membership, contributions, savings and group investments, with records members and officials can follow.</p></li>
+   <li class="pitem">{{ICON_CONNECT}}<h3><a href="#connect">Cardinal Connect<span class="go" aria-hidden="true">&rarr;</span></a></h3><p class="cat connect">Payment integration and reconciliation</p><p class="scope" data-claim="C04">Bring transaction records from payment providers into business systems, match receipts to accounts and resolve discrepancies.</p></li>
+  </ul>
+ </div></div>
+ <div class="sec company" id="company"><div class="wrap">
+  <div><h2 class="h">Company</h2></div>
+  <div>
+   <div data-claim="C06"><p class="big" data-var="co-a">We build software around how work is actually done: clear records, decisions you can explain and screens that make sense to the people using them.</p>
+   <div data-var="co-b"><p class="big">We design for both sides of a record.</p><p class="two">A treasurer needs to account for the group&rsquo;s money. A member needs to see how their contribution was applied.</p></div></div>
+   <div class="invite"><p>Tell us what you run and we will help you find the right product.</p><a class="btn" href="#contact">Talk to us</a></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- ============ ACCORD ============ -->
+<section class="route" id="r-accord" data-route="accord" data-title="Cardinal Accord: records your whole group can follow">
+ <div class="ribbon">Built for this study. Complete product page.</div>
+ <div class="wrap phead">
+  <p class="crumb"><a href="#home">Cardinal</a> &rsaquo; <a href="#products">Products</a> &rsaquo; Accord</p>
+  <div class="id" data-var="hd-a">{{ICON_ACCORD_L}}<div><b>Cardinal Accord</b><span class="cat accord" style="margin:.15rem 0 0">Chamas and investment groups</span></div></div><div data-var="hd-b">{{LOCKUP_ACCORD}}<span class="sr">Cardinal Accord: Chamas and investment groups</span></div>
+  <h1 tabindex="-1"><span data-var="ah-a">One clear record for your whole group.</span><span data-var="ah-b">Manage your chama and keep members informed.</span><span data-var="ah-c">Records your whole group can follow.</span></h1>
+  <p class="lead" data-claim="C07">Cardinal Accord helps officials run a chama or investment group, and gives every member records they can follow.</p>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="C08">Chamas, savings groups and investment groups, used by officials and members</dd></div><div><dt>To get started</dt><dd data-claim="C05">Send us an enquiry</dd></div></dl>
+  <a class="btn" href="#contact-accord">Ask about Accord</a>
+ </div>
+ <div class="cover" id="coverage"><div class="wrap">
+  <h2>What Accord covers</h2>
+  <ol class="groups" data-claim="C09">
+   <li><h3>Set up and govern</h3><p>Set up the group, its officials and its rules, and keep decisions on record.</p></li>
+   <li><h3>Members and contributions</h3><p>Keep the membership list and record what each member owes and pays.</p></li>
+   <li><h3>Savings, welfare and investments</h3><p>Track the group's savings, welfare funds and investments.</p></li>
+   <li><h3>Report to members</h3><p>Give members statements, and give officials the reports the group needs.</p></li>
+  </ol>
+  <div class="vis" data-claim="C10"><h3>Two views of the same records</h3>
+   <div class="views"><div><h4>Officials see the group</h4><ul><li>Every member and what they have contributed</li><li>Savings, welfare funds and investments</li><li>Reports for the group</li></ul></div>
+   <div><h4>Each member sees their own record</h4><ul><li>What they owe</li><li>Payments they have made</li><li>Their own statement, private to them</li></ul></div></div></div>
+  <p class="rel" data-claim="C11"><b>How payments reach Accord.</b> Members pay through a payment provider, and the provider handles the funds. Cardinal Connect can help identify and match those payments. Accord records the allocations and balances. Accord does not require Connect.</p>
+ </div></div>
+ <div class="demo"><div class="wrap">
+  <button class="dbtn" id="demo-btn" aria-expanded="false" aria-controls="demo-panel" type="button">See an example: a contribution recorded <span class="chev" aria-hidden="true"></span></button>
+  <div class="dpanel" id="demo-panel" hidden data-claim="C12">
+   <p><span class="samp">Sample records</span> <span style="font-size:.875rem;color:var(--mut)">Invented members and amounts, to show the idea.</span></p>
+   <div class="seg" role="group" aria-label="View"><button type="button" aria-pressed="true" data-view="member">Member A's view</button><button type="button" aria-pressed="false" data-view="treasurer">Treasurer's view</button></div>
+   <div id="dv-member">
+    <ul class="nums"><li><span>Contribution due</span><b>KES 5,000</b></li><li><span>Payment received and confirmed</span><b>KES 3,000</b></li><li class="hl"><span>Still outstanding</span><b>KES 2,000</b></li></ul>
+    <p><b>Where the KES 3,000 went</b></p>
+    <ol class="trail"><li>Received through the payment provider.</li><li>Identified as Member A's, and confirmed.</li><li>Applied to this contribution.</li></ol>
+   </div>
+   <div id="dv-treasurer" hidden>
+    <table class="rows"><caption class="vh">Receipts</caption><thead><tr><th scope="col">Receipt</th><th scope="col">Status</th><th scope="col">Effect on balances</th></tr></thead><tbody>
+     <tr><td data-l="Receipt">KES 3,000, reference matches Member A</td><td data-l="Status"><span class="pill ok">Confirmed</span></td><td data-l="Effect">Applied to Member A's contribution. KES 2,000 still outstanding.</td></tr>
+     <tr><td data-l="Receipt">KES 3,000, no member reference</td><td data-l="Status"><span class="pill hold">Needs review</span></td><td data-l="Effect">Not applied to any member until it has been reviewed.</td></tr>
+    </tbody></table>
+    <p style="margin-top:.9rem;font-size:.9rem;color:var(--mut)">This is the group view. Each member sees only their own statement.</p>
+   </div>
+  </div>
+ </div></div>
+ <div class="enq"><div class="wrap"><p class="lead2">Tell us about your group and what you need from it.</p><a class="btn" href="#contact-accord">Ask about Accord</a></div></div>
+ <div class="others"><div class="wrap"><h2>Other Cardinal products</h2><ul><li><a href="#people">Cardinal People</a><p>HR and payroll, from recruitment to payslips.</p></li><li><a href="#connect">Cardinal Connect</a><p>Payment integration and reconciliation.</p></li></ul></div></div>
+</section>
+
+<!-- ============ PEOPLE ============ -->
+<section class="route" id="r-people" data-route="people" data-title="Cardinal People: the employee journey in one place">
+ <div class="ribbon">Content outline in the same structure. The finished page is not built.</div>
+ <div class="wrap phead">
+  <p class="crumb"><a href="#home">Cardinal</a> &rsaquo; <a href="#products">Products</a> &rsaquo; People</p>
+  <div class="id" data-var="hd-a">{{ICON_PEOPLE_L}}<div><b>Cardinal People</b><span class="cat people" style="margin:.15rem 0 0">HR and payroll</span></div></div><div data-var="hd-b">{{LOCKUP_PEOPLE}}<span class="sr">Cardinal People: HR and payroll</span></div>
+  <h1 tabindex="-1">The whole employee journey, in one place.</h1>
+  <p class="lead" data-claim="C13">Cardinal People is for employers who want hiring, employment records, leave, performance and payroll to work from the same records.</p>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="C14">Employers and their HR and payroll teams, used by HR, finance and managers</dd></div><div><dt>To get started</dt><dd data-claim="C05">Send us an enquiry</dd></div></dl>
+  <a class="btn" href="#contact-people">Ask about People</a>
+ </div>
+ <div class="cover"><div class="wrap">
+  <h2>What People covers</h2>
+  <ol class="groups" data-claim="C15">
+   <li><h3>Hire and onboard</h3><p>Recruit and bring new employees on board.</p></li>
+   <li><h3>Employment records and leave</h3><p>Keep each employee's records and manage leave.</p></li>
+   <li><h3>Performance and development</h3><p>Set goals, review performance and plan development.</p></li>
+   <li><h3>Payroll and payslips</h3><p>Run payroll and give employees their payslips.</p></li>
+  </ol>
+ </div></div>
+ <div class="enq"><div class="wrap"><p class="lead2">Tell us about your organisation and what you need from HR and payroll.</p><a class="btn" href="#contact-people">Ask about People</a></div></div>
+ <div class="others"><div class="wrap"><h2>Other Cardinal products</h2><ul><li><a href="#accord">Cardinal Accord</a><p>Chamas and investment groups.</p></li><li><a href="#connect">Cardinal Connect</a><p>Payment integration and reconciliation.</p></li></ul></div></div>
+</section>
+
+<!-- ============ CONNECT ============ -->
+<section class="route" id="r-connect" data-route="connect" data-title="Cardinal Connect: payment records, matched and ready">
+ <div class="ribbon">Content outline in the same structure. The finished page is not built.</div>
+ <div class="wrap phead">
+  <p class="crumb"><a href="#home">Cardinal</a> &rsaquo; <a href="#products">Products</a> &rsaquo; Connect</p>
+  <div class="id" data-var="hd-a">{{ICON_CONNECT_L}}<div><b>Cardinal Connect</b><span class="cat connect" style="margin:.15rem 0 0">Payment integration and reconciliation</span></div></div><div data-var="hd-b">{{LOCKUP_CONNECT}}<span class="sr">Cardinal Connect: Payment integration and reconciliation</span></div>
+  <h1 tabindex="-1">Payment records, matched and ready for your systems.</h1>
+  <p class="lead" data-claim="C16">Cardinal Connect is for finance teams and operators who receive payments through providers and need those records identified, reviewed and reconciled.</p>
+  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="C17">Businesses and groups that receive payments through providers, used by finance teams and operators</dd></div><div><dt>To get started</dt><dd data-claim="C05">Send us an enquiry</dd></div></dl>
+  <a class="btn" href="#contact-connect">Ask about Connect</a>
+ </div>
+ <div class="cover"><div class="wrap">
+  <h2>What Connect covers</h2>
+  <ol class="groups" data-claim="C18">
+   <li><h3>Integrate payment sources</h3><p>Bring in records from your payment providers.</p></li>
+   <li><h3>Identify and match transactions</h3><p>Match each receipt to the account it belongs to.</p></li>
+   <li><h3>Review exceptions</h3><p>Look at what could not be matched and decide what to do.</p></li>
+   <li><h3>Reconcile and deliver</h3><p>Reconcile the records and pass them to the systems that need them.</p></li>
+  </ol>
+  <div class="vis" data-claim="C19"><h3>Where Connect sits</h3>
+   <ol class="flow"><li class="prov"><b>Your payment provider</b><span>Holds the funds.</span></li><li class="mid"><b>Cardinal Connect</b><span>Identifies, matches and reviews the records.</span></li><li><b>Your systems</b><span>Receive the reconciled records, for example Accord.</span></li></ol>
+   <p class="note">Funds stay with your payment provider. Connect works with the records, not the money.</p></div>
+ </div></div>
+ <div class="enq"><div class="wrap"><p class="lead2">Tell us where your payments come from and which systems need the records.</p><a class="btn" href="#contact-connect">Ask about Connect</a></div></div>
+ <div class="others"><div class="wrap"><h2>Other Cardinal products</h2><ul><li><a href="#people">Cardinal People</a><p>HR and payroll, from recruitment to payslips.</p></li><li><a href="#accord">Cardinal Accord</a><p>Chamas and investment groups.</p></li></ul></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="route" id="r-contact" data-route="contact" data-title="Contact Cardinal">
+ <div class="ribbon">Built for this study. Simulated: nothing is sent.</div>
+ <div class="wrap cform">
+  <h1 tabindex="-1">Talk to us</h1>
+  <p class="lead">Tell us what you would like to discuss. We will read it and come back to you.</p>
+  <p class="proto" role="note"><span aria-hidden="true">&#9888;</span> Study prototype: nothing you type is sent, stored or tracked.</p>
+  <div id="summary" tabindex="-1" hidden></div>
+  <div id="status" tabindex="-1" hidden></div>
+  <form id="enq" novalidate aria-describedby="avoid">
+   <div class="fld"><label for="f-product">What is your enquiry about?</label><select id="f-product" name="product" autocomplete="off"><option value="general">General enquiry</option><option value="accord">Cardinal Accord</option><option value="people">Cardinal People</option><option value="connect">Cardinal Connect</option></select></div>
+   <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" aria-describedby="e-name" required><div id="e-name"></div></div>
+   <div class="fld"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email" required><div id="e-email"></div></div>
+   <div class="fld"><label for="f-org">Organisation or group <span class="opt">(optional)</span></label><input id="f-org" name="org" autocomplete="organization"></div>
+   <div class="fld"><label for="f-msg">Your message</label><textarea id="f-msg" name="message" aria-describedby="h-msg e-msg" required></textarea><p class="hint" id="h-msg">A few sentences is enough.</p><div id="e-msg"></div></div>
+   <p class="avoid" id="avoid" data-claim="C20">Please do not include payroll files, member lists, payment references or ID numbers. Read how we <a href="#privacy">handle enquiries</a> before you send.</p>
+   <div class="actions"><button class="btn" id="send" type="submit">Send enquiry</button></div>
+   <p class="vh" id="live" role="status"></p>
+  </form>
+ </div>
+</section>
+
+<!-- ============ PRIVACY (outside the study) ============ -->
+<section class="route" id="r-privacy" data-route="privacy" data-title="Privacy: outside this study">
+ <div class="ribbon">Outside this study.</div>
+ <div class="wrap plain"><h1 tabindex="-1">Privacy notice</h1><p>This page is outside the first study. The notice will be written by Strategy and checked against the real enquiry flow before any form is switched on (WEB-12).</p><p><a class="tlink" href="#home">Back to the homepage</a></p></div>
+</section>
+
+</main>
+<footer class="ftr"><div class="wrap">
+ <a class="logo" href="#home" aria-label="Cardinal, home">{{WORDMARK}}</a>
+ <nav aria-label="Footer"><ul><li><a href="#products">Products</a></li><li><a href="#company">Company</a></li><li><a href="#contact">Contact</a></li><li><a href="#privacy">Privacy</a></li></ul></nav>
+ <p class="ph" data-claim="C21">[Registered company name, address and contact details to be verified and inserted by Strategy before any public use.]</p>
+</div></footer>
+</div></div></div>
+
+<aside id="review" hidden aria-label="Review notes"></aside>
+<details class="study" id="study"><summary>Study controls</summary><div class="in">
+ <div class="row"><span>Layout</span><div class="grp"><button type="button" data-layout="desktop" aria-pressed="true">Desktop</button><button type="button" data-layout="phone" aria-pressed="false">Phone, 390 px</button></div></div>
+ <div class="row"><span>Review notes</span><div class="grp"><button type="button" id="b-review" aria-pressed="false">Claims and status</button></div></div>
+ <div class="row"><span>Accord example</span><div class="grp"><button type="button" data-demo="closed" aria-pressed="true">Closed</button><button type="button" data-demo="open" aria-pressed="false">Open</button></div></div>
+ <div class="row"><span>Home sentence</span><div class="grp"><button type="button" data-opt="hs" data-val="a" aria-pressed="true">Shorter</button><button type="button" data-opt="hs" data-val="b" aria-pressed="false">Current</button></div></div>
+ <div class="row"><span>Accord headline</span><div class="grp"><button type="button" data-opt="ah" data-val="a" aria-pressed="true">One clear record</button><button type="button" data-opt="ah" data-val="b" aria-pressed="false">Manage and inform</button><button type="button" data-opt="ah" data-val="c" aria-pressed="false">Records to follow</button></div></div>
+ <div class="row"><span>Company statement</span><div class="grp"><button type="button" data-opt="co" data-val="a" aria-pressed="true">Current</button><button type="button" data-opt="co" data-val="b" aria-pressed="false">Two sides of a record</button></div></div>
+ <div class="row"><span>Product header</span><div class="grp"><button type="button" data-opt="hd" data-val="a" aria-pressed="true">Icon and title</button><button type="button" data-opt="hd" data-val="b" aria-pressed="false">Lockup</button></div></div>
+ <div class="row"><label for="s-out"><span>Contact outcome</span></label><select id="s-out"><option value="ok">Succeeds</option><option value="fail">Fails: not sent</option><option value="unk">Delivery uncertain</option></select></div>
+ <div class="row"><span>Participant view</span><div class="grp"><button type="button" id="b-part">Hide controls</button></div></div>
+ <p>Study prototype. Sample content. Press Escape to bring the controls back from participant view.</p>
+</div></details>
+
+<script>
+document.documentElement.className='js';
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ---------- claims register (review notes) ---------- */
+var CLAIMS={
+C01:['home','Category sentence. Shorter option (default in this study): Cardinal builds software in Kenya for managing employees, group investments and payment records. The Round 1 sentence is kept as an option.','Founder approves the sentence as the company\u2019s own description; company registration showing Kenyan incorporation; each of the three areas confirmed by its product owner (C02 to C04).','Cardinal builds software for businesses and groups.'],
+C02:['home','People scope: recruitment and onboarding through leave, performance and payroll.','People product owner confirms each stage exists or is planned, with the date and the reviewer recorded (WEB-09).','Keep only the stages the owner confirms.'],
+C03:['home','Accord scope: membership, contributions, savings and group investments, with records members and officials can follow.','Accord product owner confirms each area and the member-facing records.','Name only the confirmed areas.'],
+C04:['home','Connect scope: bring provider transaction records into business systems, match receipts to accounts, resolve discrepancies.','Connect product owner confirms the integration, matching and exception review, and any named provider.','Describe matching and review only; drop integration claims.'],
+C05:['all','No availability state is shown anywhere. Product pages say only "To get started: Send us an enquiry", which describes a contact option, not readiness.','WEB-09 record per product: state, evidence link, reviewer, date, approved wording, staffed destination. Only then may a page state availability.','Keep the contact option; state nothing about availability.'],
+C06:['home','Company statement. Current option: our approach (clear records, decisions you can explain, usable screens). Alternative option: "We design for both sides of a record. A treasurer needs to account for the group\u2019s money. A member needs to see how their contribution was applied." The alternative describes Accord, so as a company-wide statement it is the founder\u2019s to approve.','Founder approves one statement as the company\u2019s own. Neither is a verified fact.','Omit the statement; keep the invitation to talk.'],
+C07:['accord','Accord lede: helps officials run a chama or investment group; members get records they can follow.','As C03, plus an example of the member-facing record.','"Cardinal Accord is for chamas and investment groups."'],
+C08:['accord','Audience: chamas, savings groups, investment groups; users are officials and members.','Customer evidence or product owner confirmation of the supported group types.','"Groups that pool contributions."'],
+C09:['accord','Four coverage groups: governance, members and contributions, savings/welfare/investments, reports and statements.','Product owner confirms each group, and which member-facing statements exist.','Remove any group not confirmed; keep the rest.'],
+C10:['accord','Two views: officials see the group; each member sees only their own record and statement.','Permissions model confirmed by the product owner, shown on a real screen.','Drop the visual; say "records members can follow".'],
+C11:['accord','Payments arrive through a provider that handles the funds; Connect can help match; Accord records allocations; Accord does not require Connect.','Provider relationship, custody position and product dependency confirmed by Strategy and both product owners.','"Payments are made through your payment provider."'],
+C12:['accord','Optional example: KES 5,000 due, KES 3,000 confirmed, KES 2,000 outstanding; an unmatched receipt is not applied until reviewed.','Product owner verifies the sequence, labels, permissions and current behaviour (CRD-WEB-001 section 4).','Label the whole sequence as a concept, or remove it.'],
+C13:['people','People lede: hiring, records, leave, performance and payroll from the same records.','As C02, plus confirmation that the stages share one employee record.','"Cardinal People is for employers: HR and payroll."'],
+C14:['people','Audience and users: employers and their HR and payroll teams; HR, finance and managers.','People product owner confirms.','"For employers."'],
+C15:['people','Four coverage groups: hire and onboard, records and leave, performance and development, payroll and payslips. The Round 1 four-stage graphic is removed.','Product owner confirms each group.','Remove unconfirmed groups from the list.'],
+C16:['connect','Connect lede: for finance teams and operators who receive payments through providers; records identified, reviewed, reconciled.','Connect product owner confirms.','"Cardinal Connect works with payment records."'],
+C17:['connect','Audience and users: businesses and groups that receive payments through providers; finance teams and operators.','Connect product owner confirms.','"For teams that receive payments."'],
+C18:['connect','Four coverage groups: integrate sources, identify and match, review exceptions, reconcile and deliver.','Product owner confirms each step and which systems receive records.','Keep only confirmed steps; never name a provider without a relationship.'],
+C19:['connect','Funds stay with the payment provider; Connect works with records only; reconciled records go to systems such as Accord.','Strategy and legal confirm the custody position and wording; product owner confirms delivery to Accord.','"Your payment provider handles the funds."'],
+C20:['contact','Avoid list and privacy link shown before sending.','Privacy notice written and verified against the implemented flow (WEB-12).','Do not switch the form on without it.'],
+C21:['all','Company name, address and contact details are placeholders.','Registered name and contact details verified by Strategy.','Show nothing rather than a guess.'],
+C22:['accord','Accord headline options: "One clear record for your whole group." (default), "Manage your chama and keep members informed." (Strategy\u2019s proposal), "Records your whole group can follow." The second suggests messaging or notifications, which is not in the confirmed scope, and names chamas only.','Product owner confirms what members are informed of and how; founder chooses the headline.','"Cardinal Accord is for chamas and investment groups."']
+};
+/* ---------- routing ---------- */
+var routes=['home','accord','people','connect','contact','privacy'],cur='home',first=true;
+function parse(h){h=(h||'').replace(/^#/,'');if(!h)return{r:'home'};if(h==='main')return{r:cur,skip:true};if(h==='products'||h==='company')return{r:'home',a:h};if(h.indexOf('contact-')===0){var p=h.slice(8);return{r:'contact',p:/^(accord|people|connect)$/.test(p)?p:'general'}}if(routes.indexOf(h)>-1)return{r:h};if(h==='coverage')return{r:cur,a:'coverage'};return{r:'home'}}
+function show(){var q=parse(location.hash);if(q.skip){$('#main').focus();return}cur=q.r;
+ $$('.route').forEach(function(s){var on=s.dataset.route===cur;s.classList.toggle('on',on);});
+ document.title=$('#r-'+cur).dataset.title+(cur==='home'?'':' | Cardinal');
+ $$('.nav a').forEach(function(a){var m=a.dataset.nav;var act=(m==='contact'&&cur==='contact')||(m==='products'&&['accord','people','connect'].indexOf(cur)>-1);if(act)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(cur==='contact'){$('#f-product').value=q.p||'general';resetStatus()}
+ var t=q.a&&document.getElementById(q.a);
+ if(t){t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});if(!first){}}else{window.scrollTo(0,0);if(!first){var h1=$('#r-'+cur+' h1');if(h1)h1.focus({preventScroll:true})}}
+ first=false;renderReview();}
+window.addEventListener('hashchange',show);
+/* ---------- accord example ---------- */
+var dbtn=$('#demo-btn'),dpanel=$('#demo-panel');
+function setDemo(open){dbtn.setAttribute('aria-expanded',open);dpanel.hidden=!open;$$('[data-demo]').forEach(function(b){b.setAttribute('aria-pressed',String((b.dataset.demo==='open')===open))})}
+dbtn.addEventListener('click',function(){setDemo(dbtn.getAttribute('aria-expanded')!=='true')});
+$$('[data-view]').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.view;$$('[data-view]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});$('#dv-member').hidden=v!=='member';$('#dv-treasurer').hidden=v!=='treasurer'})});
+/* ---------- contact form (simulated) ---------- */
+var form=$('#enq'),summary=$('#summary'),status=$('#status'),send=$('#send'),sending=false,records=[],keyOf=null,attempts=0;
+window.__sim={records:records};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function resetStatus(){summary.hidden=true;status.hidden=true;form.hidden=false}
+form.addEventListener('input',function(e){var id=e.target.id;if(e.target.getAttribute('aria-invalid')==='true'){var k=id.replace('f-','');var m=validate(k);if(!m)clearErr(k)}});
+function validate(k){var v=$('#f-'+k).value.trim();if(k==='name')return v?'':'Enter your name.';if(k==='email'){if(!v)return'Enter your email address.';return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?'':'Enter an email address in the form name@example.com.'}if(k==='msg')return v.length>=10?'':(v?'Write a little more, at least a short sentence.':'Enter a short message.');return''}
+function setErr(k,m){var f=$('#f-'+k);f.setAttribute('aria-invalid','true');var d=$('#e-'+k);d.innerHTML='<p class="err" id="m-'+k+'">'+esc(m)+'</p>'}
+function clearErr(k){var f=$('#f-'+k);f.removeAttribute('aria-invalid');$('#e-'+k).innerHTML=''}
+form.addEventListener('submit',function(e){e.preventDefault();if(sending)return;
+ var bad=[];['name','email','msg'].forEach(function(k){var m=validate(k);if(m){setErr(k,m);bad.push([k,m])}else clearErr(k)});
+ if(bad.length){summary.hidden=false;summary.className='sumbox';summary.innerHTML='<h2>There '+(bad.length>1?'are '+bad.length+' problems':'is 1 problem')+' with your enquiry</h2><ul>'+bad.map(function(b){return'<li><a href="#f-'+b[0]+'" data-f="'+b[0]+'">'+esc(b[1])+'</a></li>'}).join('')+'</ul><p style="margin-top:.5rem">Nothing you typed has been lost.</p>';summary.focus();return}
+ summary.hidden=true;submit()});
+summary.addEventListener('click',function(e){var a=e.target.closest('a[data-f]');if(a){e.preventDefault();$('#f-'+a.dataset.f).focus()}});
+function setBusy(b){sending=b;$('#live').textContent=b?'Sending your enquiry':'';send.setAttribute('aria-disabled',String(b));send.textContent=b?'Sending\u2026':'Send enquiry';form.setAttribute('aria-busy',String(b))}
+function data(){return{product:$('#f-product').value,name:$('#f-name').value.trim(),email:$('#f-email').value.trim(),org:$('#f-org').value.trim(),message:$('#f-msg').value.trim()}}
+var PN={general:'General enquiry',accord:'Cardinal Accord',people:'Cardinal People',connect:'Cardinal Connect'};
+function note(cls,h,body,focusBtn){status.hidden=false;status.className='msgbox '+cls;status.innerHTML='<h2>'+h+'</h2>'+body;status.focus()}
+function submit(){attempts++;var d=data();if(!keyOf)keyOf='k'+Date.now()+Math.random().toString(36).slice(2,7);setBusy(true);status.hidden=true;
+ var out=$('#s-out').value,latency=reduce?150:900;
+ setTimeout(function(){setBusy(false);
+  if(!navigator.onLine){note('bad','Your enquiry was not sent','<p>You appear to be offline. Nothing has reached us. Your answers are still here: reconnect and send again.</p>');return}
+  if(out==='fail'){note('bad','Your enquiry was not sent','<p>Something went wrong and nothing was received. Your answers are still here. You can send again.</p>');return}
+  if(out==='unk'&&attempts===1){receive(d,false);note('unk','We could not confirm that your enquiry arrived','<p>It may or may not have reached us. Sending again is safe: if it did arrive, we will recognise it and keep one record.</p><p><b>Another way to reach us:</b> <span data-claim="C21">[verified alternative channel to be supplied by Strategy]</span></p>');return}
+  var dup=receive(d,true);
+  done(d,dup)},out==='unk'&&attempts===1?(reduce?200:1600):latency)}
+function receive(d,ok){var ex=records.filter(function(r){return r.key===keyOf})[0];if(ex)return true;records.push({key:keyOf,product:d.product});return false}
+function done(d,dup){form.hidden=true;var back=d.product==='general'?'#home':'#'+d.product;
+ note('ok','We have your enquiry','<p>Topic: '+esc(PN[d.product])+'.</p><p>'+(dup?'This matched your earlier attempt, so we hold one record, not two.':'We have recorded it.')+' A person will read it. This is a received enquiry, not a booked appointment or a place on any programme.</p><div class="actions" style="margin-top:1rem"><a class="btn sec" href="'+back+'">'+(d.product==='general'?'Back to the homepage':'Back to '+esc(PN[d.product]))+'</a></div>');
+ keyOf=null;attempts=0;form.reset();}
+/* ---------- study controls ---------- */
+function setLayout(l){document.body.classList.toggle('phone',l==='phone');$$('[data-layout]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.layout===l))})}
+$$('[data-layout]').forEach(function(b){b.addEventListener('click',function(){setLayout(b.dataset.layout)})});
+$$('[data-demo]').forEach(function(b){b.addEventListener('click',function(){setDemo(b.dataset.demo==='open');if(cur!=='accord')location.hash='#accord'})});
+var bRev=$('#b-review');
+function setReview(on){document.body.classList.toggle('review',on);document.body.classList.toggle('review-open',on);bRev.setAttribute('aria-pressed',String(on));$('#review').hidden=!on;renderReview()}
+bRev.addEventListener('click',function(){setReview(bRev.getAttribute('aria-pressed')!=='true')});
+function renderReview(){var p=$('#review');if(p.hidden)return;var r=cur;var rows=Object.keys(CLAIMS).filter(function(k){var c=CLAIMS[k];return c[0]===r||c[0]==='all'});
+ var st={home:'Built for this study.',accord:'Built: complete page.',people:'Content outline only. Finished page and destination not built.',connect:'Content outline only. Finished page and destination not built.',contact:'Built: simulated form, nothing is sent.',privacy:'Outside this study.'}[r];
+ p.innerHTML='<button class="x" type="button" id="rv-x">Close</button><h2>Review notes</h2><p><b>This page:</b> '+esc(st)+'</p><p style="margin-top:.4rem">Dashed boxes on the page mark claims that are <b>unverified</b>. Nothing here is approved public wording. Each needs the evidence below before any public use (WEB-09).</p><h3>Claims on this page ('+rows.length+')</h3>'+rows.map(function(k){var c=CLAIMS[k];return'<div class="cl"><b>'+k+'</b> <span style="color:#93370D;font-weight:600">Unverified</span><p>'+esc(c[1])+'</p><dl><dt>Evidence needed</dt><dd>'+esc(c[2])+'</dd><dt>Fallback if unverified</dt><dd>'+esc(c[3])+'</dd></dl></div>'}).join('')+(r==='contact'?'<h3>Simulated receiving side</h3><p>Records held: <b id="rv-n">'+records.length+'</b></p>':'');
+ $('#rv-x').addEventListener('click',function(){setReview(false)})}
+var part=$('#b-part');
+part.addEventListener('click',function(){document.body.classList.add('participant');setReview(false);var d=$('#study');d.open=false;try{window.scrollTo(0,0)}catch(e){}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('participant')){document.body.classList.remove('participant');var d=$('#study');d.open=true;$('#study summary').focus()}});
+function setOpt(k,v){document.body.setAttribute('data-'+k,v);$$('[data-opt="'+k+'"]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.val===v))})}
+$$('[data-opt]').forEach(function(b){b.addEventListener('click',function(){setOpt(b.dataset.opt,b.dataset.val);if(b.dataset.opt==='ah'&&cur!=='accord')location.hash='#accord'})});
+window.__study={setLayout:setLayout,setReview:setReview,setOpt:setOpt};
+show();
+})();
+</script>
+</body>
+</html>
