@@ -6,7 +6,7 @@
 
 **Owner relay** — “Read #24 at docs/handoffs/20261217/Cardinal_Handoff_To_Strategy_Website_Round_3_Readiness_Response.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (the repository has no default branch; use that branch). Open website/design/round-3/index.html (and index.html?view=proposals). Strategy: check section 6.”
 
-**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. The study is in [`website/design/round-3/`](../../../website/design/round-3/README.md); the comparison is [`baseline-comparison.md`](../../../website/design/round-3/baseline-comparison.md); the results are [`tests/results.md`](../../../website/design/round-3/tests/results.md). No pull request.
+**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `a97e618`. The study is in [`website/design/round-3/`](../../../website/design/round-3/README.md); the comparison is [`baseline-comparison.md`](../../../website/design/round-3/baseline-comparison.md); the results are [`tests/results.md`](../../../website/design/round-3/tests/results.md). No pull request.
 
 ## 1. What I did, in order
 
@@ -69,4 +69,4 @@ Nothing is deployed or published as a web link. I did not change CRD-WEB-001 or 
 
 ## 8. For the record
 
-`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. Rebuild: `python3 website/design/round-3/source/build.py`. Re-run the checks (also writes the comparison): `tests/run-tests.js`. Pictures: `tests/make-screenshots.js`. Earlier pictures in `images-web3/` and `images-web3b/` are historical (v0.3 and v0.4); `images-web3c/` is current.
+`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `a97e618`. Rebuild: `python3 website/design/round-3/source/build.py`. Re-run the checks (also writes the comparison): `tests/run-tests.js`. Pictures: `tests/make-screenshots.js`. Earlier pictures in `images-web3/` and `images-web3b/` are historical (v0.3 and v0.4); `images-web3c/` is current.
