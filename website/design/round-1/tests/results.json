@@ -1,0 +1,317 @@
+[
+ {
+  "id": "T01",
+  "area": "Network",
+  "check": "Six routes load with no script errors and no request to any host (everything is in one file)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 320 px on any route",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 390 px on any route",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 820 px on any route",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 1440 px on any route",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "Text enlarged to 200% at 390 px: no horizontal scrolling on any route (content reflows)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "Text enlarged to 200% at 1280 px: no horizontal scrolling on any route (content reflows)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "A 1280 px window at 200% browser zoom (640 css px) shows every route without horizontal scrolling",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Structure",
+  "check": "Every route has exactly one h1 and no skipped heading level",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Structure",
+  "check": "Header, main navigation, main, footer and footer navigation landmarks exist; skip link present",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Structure",
+  "check": "Each route has a unique page title",
+  "result": "pass",
+  "detail": "Cardinal: Run with confidence. | Cardinal Accord: records your whole group can follow | Cardinal | Cardinal People: the employee journey in one place | Cardinal | Cardinal Connect: payment records, matched and ready | Cardinal | Contact Cardinal | Cardinal | Privacy: outside this study | Cardinal"
+ },
+ {
+  "id": "T06",
+  "area": "Accessibility (automated)",
+  "check": "axe-core (WCAG 2.2 A/AA and best practice) at 390 px on six routes, the open Accord example, both example views, form errors and the receipt: no violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T06",
+  "area": "Accessibility (automated)",
+  "check": "axe-core (WCAG 2.2 A/AA and best practice) at 1440 px on six routes, the open Accord example, both example views, form errors and the receipt: no violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T07",
+  "area": "Contrast",
+  "check": "16 designed colour pairs meet 4.5:1 (3:1 for the field border)",
+  "result": "pass",
+  "detail": "Body text 18.11; Body text on Mist 16.71; Muted text 7.69; Muted text on Mist 7.09; People label 5.15; Accord label 7.10; Connect label 6.71; People label on white 5.59; Accord label on white 7.69; Connect label on white 7.27; Button text 18.11; Error text 6.57; Error on tint 6.05; Success text 5.40; Warning text 7.21; Form field border (non-text, 3:1) 4.97"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Tab order on Home follows reading order and every stop shows a visible focus ring",
+  "result": "pass",
+  "detail": "Skip to main content > Cardinal, home > Products > Company > Contact > Explore products > Cardinal People > Cardinal Accord > Cardinal Connect > Talk to us > Cardinal, home > Products > Company > Contact"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The skip link moves focus to the main content",
+  "result": "pass",
+  "detail": "main"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Enter on a product name opens that product page, focus moves to its heading",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The Accord example opens with Enter and closes with Space (aria-expanded follows)",
+  "result": "pass",
+  "detail": "true,false"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The member / treasurer switch works from the keyboard",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Submitting an empty form by keyboard moves focus to an error summary listing every problem; Tab then Enter on an item moves focus to that field",
+  "result": "pass",
+  "detail": "summary, 3 items, then f-name"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "A whole enquiry can be completed and sent without a pointer",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Arriving from Accord preselects Accord in a visible, editable field",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The topic can be changed to People or General",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Arriving from Contact preselects General enquiry",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "An invalid email shows an inline error tied to the field, keeps the other entries and sets aria-invalid",
+  "result": "pass",
+  "detail": "Enter an email address in the form name@example.com."
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Correcting the field clears its error as the person types",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Three rapid submits produce one simulated record (duplicate submission is blocked while sending)",
+  "result": "pass",
+  "detail": "records: 1"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The receipt names the topic, makes no reply-time promise and says it is not an appointment or place",
+  "result": "pass",
+  "detail": "We have your enquiryTopic: Cardinal Connect.We have recorded it. A person will read it. This is a received enquiry, not a booked appointment or a place on any p"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "A definite failure says the enquiry was not sent, keeps every entry and allows another try",
+  "result": "pass",
+  "detail": "Your enquiry was not sentSomething went wrong and nothing was received. Your answers are still here. You can send again."
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Retrying after a definite failure succeeds with one record",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Offline: the page says it appears to be offline, that nothing was sent, and keeps the entries",
+  "result": "pass",
+  "detail": "Your enquiry was not sentYou appear to be offline. Nothing has reached us. Your answers are still here: reconnect and se"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Nothing was recorded while offline",
+  "result": "pass",
+  "detail": "records: 0"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Back online, sending again succeeds with one record",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Uncertain delivery is worded differently from a failure (\"could not confirm… may or may not\"), says a retry is safe and shows a placeholder for another channel",
+  "result": "pass",
+  "detail": "We could not confirm that your enquiry arrivedIt may or may not have reached us. Sending again is safe: if it did arrive, we will recognise it and kee"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Retrying after an uncertain result is recognised as the same enquiry: one record on the simulated receiving side, not two",
+  "result": "pass",
+  "detail": "records after first attempt 1, after retry 1"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Entered values never appear in the URL, local or session storage, or cookies",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "No request left the page during any submission",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T10",
+  "area": "Motion",
+  "check": "With reduced motion requested, no element transitions, animates or smooth-scrolls",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T11",
+  "area": "Resilience",
+  "check": "With scripts off, the homepage, product pages and contact page content are all present in the page",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T12",
+  "area": "Performance (lab)",
+  "check": "Lab only: 390 px, 4x CPU slowdown, local file. LCP 104 ms, CLS 0.000, file 163 KB with fonts, wordmark and icons inlined (no network, so no real-network figure)",
+  "result": "pass",
+  "detail": "{\"cls\":0,\"lcp\":104}"
+ },
+ {
+  "id": "T14",
+  "area": "Touch",
+  "check": "Standalone links, buttons and fields on Home, Accord and Contact are at least 44 px tall at 390 px (inline links in sentences excepted; product names on Home are stretched across the whole entry)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "The header wordmark is the RC2 full-colour file, outline for outline and fill for fill (first A #B51232, other letters #0B1628)",
+  "result": "pass",
+  "detail": "2 paths"
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "Wordmark is above the 80 px minimum and has clear space of one cap height or more above it (header padding)",
+  "result": "pass",
+  "detail": "{\"w\":136.203125,\"h\":15,\"pad\":14}"
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "No crimson anywhere except the first A of the wordmark: no red panels, buttons, links or borders",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T16",
+  "area": "Content",
+  "check": "No Midas, KenTender, Procurement, Trade, \"coming soon\", testimonial or launch wording in any route",
+  "result": "pass",
+  "detail": ""
+ }
+]
