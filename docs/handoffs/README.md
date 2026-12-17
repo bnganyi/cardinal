@@ -1,0 +1,36 @@
+# Cardinal handoffs: index and reading order
+
+Handoffs are the written messages between **Strategy and Requirements (Codex)**, **Design (Claude Design)** and the **owner**. Read them in the order below. This index is the single place that says what is where; keep it current when a handoff is added.
+
+## How the folders work
+
+- A folder name `YYYYMMDD` is the **date written in the document's own header**, not the time the file was saved or committed. Commit times can disagree with it (for example, a Design response dated 17 December was saved before the 17 December brief it answers). **Go by the number in the first column, not by the folder or the file time.**
+- File names say who it is from and to: `Cardinal_Handoff_To_<recipient>_<subject>.md`. A `_Response` file answers the brief with the same subject.
+- Pictures for a handoff sit beside it: `images/` (Round 2), `images-r3/` (Round 3), `images-v1/` (adoption guide).
+- Handoffs are not edited after they are answered, except to record a commit id. Corrections go in the next handoff.
+
+## Reading order
+
+| # | Date in header | Direction | File | What it is |
+|---|---|---|---|---|
+| 1 | 16 Dec | Strategy → Design | [`20261216/…To_Design_Corporate_Identity_Round_2.md`](20261216/Cardinal_Handoff_To_Design_Corporate_Identity_Round_2.md) | Reviews Round 1 (four directions) and briefs Round 2. *Round 1 itself was returned in conversation and has no handoff file; its review is `brand/cardinal-identity/Cardinal_Corporate_Identity_Review.html`.* |
+| 2 | 16 Dec | Design → Strategy | [`20261216/…To_Strategy_Corporate_Identity_Round_2_Response.md`](20261216/Cardinal_Handoff_To_Strategy_Corporate_Identity_Round_2_Response.md) | Round 2 answer: logo studies, palettes, red and status tests. Pictures: `images/` |
+| 3 | 16 Dec | Strategy → Design | [`20261216/…To_Design_Corporate_Identity_Round_3.md`](20261216/Cardinal_Handoff_To_Design_Corporate_Identity_Round_3.md) | Founder picks Route 2 (Open A); briefs Round 3 |
+| 4 | 16 Dec | Design → Strategy | [`20261216/…To_Strategy_Corporate_Identity_Round_3_Response.md`](20261216/Cardinal_Handoff_To_Strategy_Corporate_Identity_Round_3_Response.md) | Round 3 answer: the developed identity and applications. Pictures: `images-r3/` |
+| 5 | 17 Dec | Strategy → Design | [`20261217/…To_Design_Identity_Approval_and_Production_v1_0.md`](20261217/Cardinal_Handoff_To_Design_Identity_Approval_and_Production_v1_0.md) | **Identity approved.** Commissions the three v1.0 deliverables |
+| 6 | 17 Dec | Design → Strategy | [`20261217/…To_Strategy_Identity_Production_v1_0_Response.md`](20261217/Cardinal_Handoff_To_Strategy_Identity_Production_v1_0_Response.md) | Answer to #5: links to all three deliverables, the Trade colour recommendation, checks, open items. **Start here for the current state.** |
+| 7 | 17 Dec | Design → the five products (via Strategy and the owner) | [`20261217/…To_Products_Identity_Adoption_v1_0.md`](20261217/Cardinal_Handoff_To_Products_Identity_Adoption_v1_0.md) | The shared adoption guide (deliverable C). Authorises no renames or rollout. Pictures: `images-v1/` |
+
+## Where the brand work itself is
+
+All under [`brand/cardinal-identity/`](../../brand/cardinal-identity/README.md):
+
+| Folder | What | Status |
+|---|---|---|
+| `v1.0/` | **The current release candidate**: guidelines (PDF), asset library, templates, palette, manifest. Start at `v1.0/README.md` | Current |
+| `downloads/` | The same library as one zip | Current |
+| `round-3/` | Round 3 review and artwork (reference artwork, commit 2dafe2d) | Superseded by `v1.0/`, kept |
+| `round-2/` and `Cardinal_Corporate_Identity_Review.html` | Round 2 and Round 1 studies | Historical, kept |
+| `source/` | The code that draws and rebuilds everything (`source/release/make_release.py` builds `v1.0/`) | Working |
+
+If a file is not in this index or the folder table, it is not part of the handoff record.
