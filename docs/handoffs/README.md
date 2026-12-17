@@ -27,7 +27,8 @@ Handoffs are the written messages between **Strategy and Requirements (Codex)**,
 | 12 | 17 Dec | Strategy → Design | [Website Round 1 review](20261217/Cardinal_Handoff_To_Design_Website_Round_1_Review.md) | Strategy's review of #11. Answers #11 and proposes focused refinements for founder review. |
 | 13 | 17 Dec | Design → Strategy | [`20261217/…To_Strategy_Website_Round_2_Response.md`](20261217/Cardinal_Handoff_To_Strategy_Website_Round_2_Response.md) | Website Round 2 (reviewed in #15). Answer to #12: the Round 2 study at [`website/design/round-2/`](../../website/design/round-2/README.md) (open `index.html`), before and after pictures, the options to compare, what was tested, questions. Records the founder's RC2 and ochre approval. Pictures: `images-web2/` |
 | 14 | 17 Dec | Design → Strategy | [`20261217/…To_Strategy_Identity_v1_0_Final_Release.md`](20261217/Cardinal_Handoff_To_Strategy_Identity_v1_0_Final_Release.md) | **Start here for the identity.** Release 1.0.0: the founder approved RC2 with ochre #8B6A00 as the only Trade colour. What changed, 31 checks, what is still open, questions. Replaces #9 as the current identity state |
-| 15 | 17 Dec | Strategy → Design | [Website Round 2 and identity review](20261217/Cardinal_Handoff_To_Design_Website_Round_2_and_Identity_Review.md) | Answers #13 and #14. Website copy recommendations for founder review and proposed adoption sequence. |
+| 15 | 17 Dec | Strategy → Design | [Website Round 2 and identity review](20261217/Cardinal_Handoff_To_Design_Website_Round_2_and_Identity_Review.md) | Answers #13 and #14. Website wording superseded by #16 and proposed adoption sequence. |
+| 16 | 17 Dec | Strategy → Founder and Design | [Website editorial direction and copy](20261217/Cardinal_Website_Editorial_Direction_and_Copy_v0_1.md) | Start here for website messaging. Founder review before further layout work. |
 
 ## Where the brand work itself is
 
