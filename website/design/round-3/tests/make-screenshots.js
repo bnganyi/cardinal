@@ -17,7 +17,8 @@ for (const f of fs.readdirSync(OUT)) if (/\.png$/.test(f)) fs.unlinkSync(path.jo
     await go(p, '#trade'); await p.click('#t-btn'); await p.click('#t-sell'); await p.waitForTimeout(80); await el(p, '#d-t', 'base-04-trade-example-refused-1440');
     await p.fill('#t-d', '5'); await p.click('#t-del'); await p.click('#t-pay'); await p.waitForTimeout(80); await el(p, '#d-t', 'base-05-trade-example-after-1440');
     await go(p, '#procurement'); await shot(p, 'base-06-procurement-1440', { full: true });
-    await go(p, '#people', true); await shot(p, 'prop-01-people-1440', { full: true });
+    await go(p, '#accord'); await shot(p, 'base-08-accord-1440', { full: true });
+    await go(p, '#connect'); await shot(p, 'base-09-connect-1440', { full: true });
     await go(p, '#accord', true); await p.click('#a-btn'); await p.waitForTimeout(60); await el(p, '#d-a', 'prop-02-accord-example-before-1440'); await p.click('[data-stage=after]'); await p.waitForTimeout(60); await el(p, '#d-a', 'prop-03-accord-example-after-1440');
     await go(p, '#trade', true); await p.click('#t-btn'); await p.click('#t-sell'); await p.waitForTimeout(80); await el(p, '#d-t', 'prop-04-trade-example-1440');
     // enquiry: delivery uncertain, both views
@@ -32,7 +33,8 @@ for (const f of fs.readdirSync(OUT)) if (/\.png$/.test(f)) fs.unlinkSync(path.jo
     await p.fill('#t-d', '5'); await p.click('#t-del'); await p.waitForTimeout(80); await el(p, '#d-t', 'base-ph-08-trade-example-after-delivery-390');
     await go(p, '#contact-trade'); await shot(p, 'base-ph-09-contact-390', { full: true });
     await go(p, '#accord', true); await p.click('#a-btn'); await p.click('[data-stage=after]'); await p.waitForTimeout(60); await el(p, '#d-a', 'prop-ph-01-accord-example-after-390');
-    await go(p, '#people', true); await shot(p, 'prop-ph-02-people-390-first-screen');
+    await go(p, '#accord'); await shot(p, 'base-ph-10-accord-390', { full: true });
+    await go(p, '#connect'); await shot(p, 'base-ph-11-connect-390', { full: true });
     await ctx.close() }
   // 320
   { const ctx = await b.newContext({ viewport: { width: 320, height: 640 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }); const p = await ctx.newPage();

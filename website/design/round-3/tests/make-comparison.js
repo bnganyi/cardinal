@@ -62,7 +62,7 @@ const ADD = [
   [/^start here\. try to sell 6 units at the counter and see what happens\.$|^12 units on hand\. 8 are committed to a wholesale order\.$/, 'Dynamic state', 'First message and first log line of the Trade simulation.', 'Proposal; Trade owner to verify'],
   [/^(12|8|4|0|[0-9,]+)$/, 'Simulated control', 'Figures in the Trade simulation (12 / 8 / 4 start; others follow the actions).', 'Proposal; Trade owner to verify'],
   [/^mist|^privacy notice$/, 'Placeholder', 'Title of the privacy page; the notice itself does not exist.', 'Placeholder; Strategy writes the notice'],
-  [/^this page is outside the study\. the notice will be written by strategy/, 'Placeholder', 'Says the privacy notice does not exist yet, so nobody reads it as one.', 'Required warning; keep until a real notice'],
+  [/^this page is outside the study and contains no privacy notice\.$/, 'Placeholder', 'Says this page is not a privacy notice, so nobody reads it as one. Says nothing about plans.', 'Required warning; keep until a real notice'],
   [/^back to (the homepage|cardinal (people|accord|connect|trade|procurement))$/, 'Navigation', 'Return link in the enquiry receipt and the privacy page.', 'Ordinary; keep'],
   [/^complete the highlighted fields so we can reply$|^(enter your name|enter your email address|enter an email address in the form name@example\.com|enter a short message|write a little more, at least a short sentence)\.?$/, 'Dynamic state', 'Field messages. The baseline asks for a specific message beside each affected field and gives the summary wording.', 'Strategy to confirm wording'],
   [/^another way to reach us/, 'Placeholder', 'Internal placeholder for a monitored channel. Shown only in review mode.', 'Internal'],
@@ -73,8 +73,6 @@ const ADD = [
 ];
 // Notes on what each proposal adds (shown when Proposals is on)
 const PROP = [
-  [/^who it is for$|^employers, with|^chamas and investment groups first|^finance and operations teams, and|^retailers and distributors: owners|^procurement teams and committees, requesting/, 'Audience line', 'Audience of each product, from the buyer notes in CRD-MSG-002. Not in CRD-WEB-002.', 'Founder to approve as public copy'],
-  [/^a rule you can check$|^a change in payroll cost is explained|^a payment that cannot be identified|^a repeated notification never|^stock committed to an order is not offered|^an award is recorded against the published/, 'Rule line', 'One checkable sentence per product, from the approved requirements. A requirement can support a demonstration but cannot approve public copy.', 'Founder to approve; Procurement lacks evidence'],
   [/^proposed/, 'Label', 'Review label, not customer copy.', 'Internal'],
   [/^\[registered company name/, 'Label', 'Internal placeholder, shown only in review or proposals view.', 'Internal'],
   [/^another way to reach us/, 'Label', 'Internal placeholder, shown only in review or proposals view.', 'Internal'],

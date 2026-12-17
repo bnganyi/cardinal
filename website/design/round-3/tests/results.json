@@ -324,16 +324,16 @@
  {
   "id": "T12",
   "area": "Performance (lab)",
-  "check": "Lab only: 390 px, 4x CPU slowdown, local file. LCP 200 ms, CLS 0.000, file 207 KB with fonts, wordmark and five product icons inlined (no network, so no real-network figure)",
+  "check": "Lab only: 390 px, 4x CPU slowdown, local file. LCP 204 ms, CLS 0.000, file 205 KB with fonts, wordmark and five product icons inlined (no network, so no real-network figure)",
   "result": "pass",
-  "detail": "{\"cls\":0,\"lcp\":200}"
+  "detail": "{\"cls\":0,\"lcp\":204}"
  },
  {
   "id": "T12",
   "area": "Performance (lab)",
-  "check": "Lab only: opening the Trade example and pressing \"Try to sell\" paints the answer in 29 ms at 4x CPU slowdown (target for interaction: 200 ms)",
+  "check": "Lab only: opening the Trade example and pressing \"Try to sell\" paints the answer in 26 ms at 4x CPU slowdown (target for interaction: 200 ms)",
   "result": "pass",
-  "detail": "29"
+  "detail": "26"
  },
  {
   "id": "T14",
@@ -417,14 +417,14 @@
   "area": "Five peers",
   "check": "The five entries have the same structure and icon size, and the tallest entry is no more than 25% taller than the shortest, so the last two do not read as an afterthought (desktop)",
   "result": "pass",
-  "detail": "159/159/159/159/159 px; 44x44"
+  "detail": "159/134/134/159/159 px; 44x44"
  },
  {
   "id": "T18",
   "area": "Five peers",
   "check": "On a phone the five entries follow each other in the same order with no entry more than 30% taller than the mean",
   "result": "pass",
-  "detail": "284/269/294/284/284 px"
+  "detail": "284/243/269/284/284 px"
  },
  {
   "id": "T18",
@@ -442,10 +442,17 @@
  },
  {
   "id": "T18",
-  "area": "Proposals switch",
-  "check": "With Proposals shown, each product page adds a labelled audience line and a labelled rule line; with Proposals hidden (the default) none of it, and no proposal label, is visible",
+  "area": "Archived rows",
+  "check": "No product page carries an audience line or a rule line, in either view: the rows are archived in the review notes only",
   "result": "pass",
   "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Proposals switch",
+  "check": "With Proposals shown the Trade example carries its \"Proposed\" label; with Proposals hidden (the default) no label is visible",
+  "result": "pass",
+  "detail": "on=1 off=0"
  },
  {
   "id": "T18",
@@ -555,9 +562,9 @@
  {
   "id": "T22",
   "area": "Baseline wording",
-  "check": "Default view: 119 of 128 approved CRD-WEB-002 passages appear word for word, 2 with a typographic difference only (stacked heading), 1 altered or reordered (the topic list, General enquiry first), 6 enquiry states checked separately",
+  "check": "Default view: 121 of 128 approved CRD-WEB-002 passages appear word for word, 0 with a typographic difference only (stacked heading), 1 altered or reordered (the topic list, General enquiry first), 6 enquiry states checked separately",
   "result": "pass",
-  "detail": "[{\"sec\":\"accord\",\"text\":\"Where we’re starting · Chamas and investment groups\",\"status\":\"typographic\"},{\"sec\":\"connect\",\"text\":\"Where we’re starting · M-Pesa collections\",\"status\":\"typographic\"},{\"sec\":\"contact\",\"text\":\"People · Accord · Connect · Trade · Procurement · General enquiry\",\"status\":\"not shown or altered\"}]"
+  "detail": "[{\"sec\":\"contact\",\"text\":\"People · Accord · Connect · Trade · Procurement · General enquiry\",\"status\":\"not shown or altered\"}]"
  },
  {
   "id": "T22",
@@ -569,7 +576,7 @@
  {
   "id": "T22",
   "area": "Proposals",
-  "check": "Every line the Proposals switch adds (29 lines) is explained with a reason and a decision status; none is unexplained",
+  "check": "Every line the Proposals switch adds (9 lines) is explained with a reason and a decision status; none is unexplained",
   "result": "pass",
   "detail": "[]"
  },
@@ -590,7 +597,7 @@
  {
   "id": "T22",
   "area": "No product status (founder amendment)",
-  "check": "No product status or availability wording appears on any route, in the page text, in either view, with the examples open",
+  "check": "No explicit status or indirect rollout wording appears on any route, in the page text, in either view, with the examples open",
   "result": "pass",
   "detail": ""
  },
@@ -623,9 +630,16 @@
   "detail": "We couldn’t confirm whether your enquiry arrived Your answers are still here."
  },
  {
+  "id": "T23",
+  "area": "Heading spacing",
+  "check": "Section headings on the product pages (including the credit union, M-Pesa and business application headings) have 32 to 120 px above and 8 to 56 px below them, on a phone (390 px) and on desktop (1440 px)",
+  "result": "pass",
+  "detail": "14 headings measured"
+ },
+ {
   "id": "T19",
   "area": "Evidence",
-  "check": "Every claim marked on the page (49 marks) has an entry in the claims register, and each entry has a status, a source, what is still needed and a fallback",
+  "check": "Every claim marked on the page (39 marks) has an entry in the claims register, and each entry has a status, a source, what is still needed and a fallback",
   "result": "pass",
   "detail": ""
  },
@@ -681,15 +695,15 @@
  {
   "id": "T20",
   "area": "Cost",
-  "check": "Page length at 390 px (px): home 2874, people 2463, accord 2709, connect 2956, trade 2492, trade_open 4021, procurement 2371. The Trade example adds 1529 px only when opened",
+  "check": "Page length at 390 px (px): home 2823, people 2463, accord 2672, connect 2947, trade 2492, trade_open 4021, procurement 2371. The Trade example adds 1529 px only when opened",
   "result": "info",
-  "detail": "{\"home\":2874,\"people\":2463,\"accord\":2709,\"connect\":2956,\"trade\":2492,\"trade_open\":4021,\"procurement\":2371}"
+  "detail": "{\"home\":2823,\"people\":2463,\"accord\":2672,\"connect\":2947,\"trade\":2492,\"trade_open\":4021,\"procurement\":2371}"
  },
  {
   "id": "T20",
   "area": "First view",
-  "check": "Phone, 390 px, first screen is 844 px tall. Position of the first \"Ask about\" button on each page: people 649, accord 642, connect 671, trade 649, procurement 713 px (the button follows the lede directly)",
+  "check": "Phone, 390 px, first screen is 844 px tall. Position of the first \"Ask about\" button on each page: people 649, accord 613, connect 671, trade 649, procurement 713 px (the button follows the lede directly)",
   "result": "info",
-  "detail": "{\"people\":{\"leadBottom\":621,\"ctaTop\":649},\"accord\":{\"leadBottom\":614,\"ctaTop\":642},\"connect\":{\"leadBottom\":643,\"ctaTop\":671},\"trade\":{\"leadBottom\":621,\"ctaTop\":649},\"procurement\":{\"leadBottom\":685,\"ctaTop\":713}}"
+  "detail": "{\"people\":{\"leadBottom\":621,\"ctaTop\":649},\"accord\":{\"leadBottom\":585,\"ctaTop\":613},\"connect\":{\"leadBottom\":643,\"ctaTop\":671},\"trade\":{\"leadBottom\":621,\"ctaTop\":649},\"procurement\":{\"leadBottom\":685,\"ctaTop\":713}}"
  }
 ]

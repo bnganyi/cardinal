@@ -1,6 +1,6 @@
 # Comprehension test: script and answer sheet (Round 3 study)
 
-Change from Round 2: five products, a rule line on each page, and one working example (Trade). The test asks what a visitor can understand **with every example closed**, then whether the example and the rule line add anything. Test with the default options.
+Change from Round 2: five products and one working example (Trade). The test asks what a visitor can understand **with every example closed**, then whether the example adds anything. Test with the default options.
 
 For 3 to 5 people, 15 minutes each, one at a time. Aim for a mix: an employer or HR lead, a chama or group official, someone who sells goods (a shop or distributor), someone who works in county or public finance, and someone who handles company finance. The aim is to learn what a visitor can **explain without any help from an example**, and whether they would believe it.
 
@@ -16,12 +16,12 @@ For 3 to 5 people, 15 minutes each, one at a time. Aim for a mix: an employer or
 Part A, Home only
 1. "Take a minute to look at this page. In your own words, what does Cardinal do and who is it for?" (AC01)
 2. "Which of these would you look at for your own work, and why?" Record the **first place they tap** (name, arrow, row, button, menu) and whether they noticed the names were links. (AC02)
-3. "Do you think you could use any of these today? What makes you say that?" (do they read "In development" correctly?)
+3. "Do you think you could use any of these today? What makes you say that?" (record whether they assume any product is already live; the page gives no status)
 
 Part B, the product they chose, examples closed
 4. "Tell me what it is for and who uses it." (AC03)
 5. "What can it do? Tell me in your own words." (AC03)
-6. "What is the line under 'A rule you can check'? Would you believe it? What would you want to see?"
+6. "What would you want to see before you believed what this page says about the product?"
 7. "How would you get started?" (AC03)
 
 Part C, a product they did not choose (ask for the one furthest from their work)
@@ -44,7 +44,7 @@ Part E, contact
 | 3 Is anything read as available now? | | | |
 | 4 Chosen product: who it is for | | | |
 | 5 Chosen product: what it does | | | |
-| 6 The rule line: understood / believed / what they would want to see | | | |
+| 6 What they would want to see before believing the page | | | |
 | 7 How to get started | | | |
 | 8 A product outside their work: who it is for, what it helps with | | | |
 | 9 The example: helps / neutral / confuses | | | |
