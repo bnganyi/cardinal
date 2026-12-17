@@ -1,0 +1,152 @@
+[
+ {
+  "n": "copy: every visible text node is approved copy (#/)",
+  "pass": true,
+  "info": "64 text nodes"
+ },
+ {
+  "n": "copy: every required passage present word for word (#/)",
+  "pass": true,
+  "info": "8 passages"
+ },
+ {
+  "n": "copy: every visible text node is approved copy (#/accord)",
+  "pass": true,
+  "info": "30 text nodes"
+ },
+ {
+  "n": "copy: every required passage present word for word (#/accord)",
+  "pass": true,
+  "info": "7 passages"
+ },
+ {
+  "n": "axe 1440px #/ motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 1440px #/ reduced-motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 1440px #/accord motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 1440px #/accord reduced-motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 390px #/ motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 390px #/ reduced-motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 390px #/accord motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "axe 390px #/accord reduced-motion",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "n": "reflow 320px #/",
+  "pass": true,
+  "info": "320/320"
+ },
+ {
+  "n": "reflow 360px #/",
+  "pass": true,
+  "info": "360/360"
+ },
+ {
+  "n": "reflow 390px #/",
+  "pass": true,
+  "info": "390/390"
+ },
+ {
+  "n": "reflow 768px #/",
+  "pass": true,
+  "info": "768/768"
+ },
+ {
+  "n": "reflow 1024px #/",
+  "pass": true,
+  "info": "1024/1024"
+ },
+ {
+  "n": "reflow 1440px #/",
+  "pass": true,
+  "info": "1440/1440"
+ },
+ {
+  "n": "reflow 1920px #/",
+  "pass": true,
+  "info": "1920/1920"
+ },
+ {
+  "n": "200% text size #/",
+  "pass": true,
+  "info": "1280/1280"
+ },
+ {
+  "n": "reflow 320px #/accord",
+  "pass": true,
+  "info": "320/320"
+ },
+ {
+  "n": "reflow 360px #/accord",
+  "pass": true,
+  "info": "360/360"
+ },
+ {
+  "n": "reflow 390px #/accord",
+  "pass": true,
+  "info": "390/390"
+ },
+ {
+  "n": "reflow 768px #/accord",
+  "pass": true,
+  "info": "768/768"
+ },
+ {
+  "n": "reflow 1024px #/accord",
+  "pass": true,
+  "info": "1024/1024"
+ },
+ {
+  "n": "reflow 1440px #/accord",
+  "pass": true,
+  "info": "1440/1440"
+ },
+ {
+  "n": "reflow 1920px #/accord",
+  "pass": true,
+  "info": "1920/1920"
+ },
+ {
+  "n": "200% text size #/accord",
+  "pass": true,
+  "info": "1280/1280"
+ },
+ {
+  "n": "keyboard: first 14 tab stops show a focus outline",
+  "pass": true,
+  "info": "Skip to content > Cardinal > Products > Company > Contact > Explore products > Cardinal People > Cardinal Accord > Cardinal Connect > Cardinal Trade > Cardinal Procurement > Cardinal Accord > Talk to Cardinal > Cardinal"
+ },
+ {
+  "n": "keyboard: skip link is first",
+  "pass": true,
+  "info": ""
+ }
+]

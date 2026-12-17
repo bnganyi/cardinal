@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardinal</title>
+<meta name="theme-color" content="#0B1628">
+<style>
+{{FONT_CSS}}
+{{TOKENS}}
+{{CSS}}
+</style>
+</head>
+<body>
+<canvas id="env" aria-hidden="true"></canvas>
+<header class="hdr">
+  <a class="skip" href="#main">Skip to content</a>
+  <a class="brand" href="#/" aria-label="Cardinal"><span class="wm-d">{{WM_D}}</span><span class="wm-l">{{WM_L}}</span></a>
+  <nav class="nav" aria-label="Primary">{{NAV}}</nav>
+  <button class="menu" id="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="26" height="14" viewBox="0 0 26 14" aria-hidden="true" focusable="false"><path d="M0 1h26M0 13h26" stroke="currentColor" stroke-width="2"/></svg></button>
+</header>
+<div class="menupanel" id="menu" hidden>
+  <button class="x" id="menuclose" type="button" aria-label="Close"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false" style="margin:auto"><path d="M3 3l16 16M19 3L3 19" stroke="currentColor" stroke-width="2"/></svg></button>
+  <nav aria-label="Primary">{{NAV}}</nav>
+</div>
+<div id="main">
+{{HOME}}
+{{ACCORD}}
+</div>
+<footer class="foot"><div class="wrap"><a class="fb" href="#/" aria-label="Cardinal">{{WM_D}}</a><nav class="fnav" aria-label="Footer">{{FOOT}}</nav></div></footer>
+<div id="flood" aria-hidden="true"></div>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

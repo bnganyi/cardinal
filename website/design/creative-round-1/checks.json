@@ -1,0 +1,488 @@
+[
+ {
+  "dir": "a",
+  "name": "single file size",
+  "ok": true,
+  "detail": "179 KB"
+ },
+ {
+  "dir": "a",
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "a",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "33 text nodes, all approved"
+ },
+ {
+  "dir": "a",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll desktop #/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "a",
+  "name": "copy fidelity desktop #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "dir": "a",
+  "name": "all approved copy present desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "axe desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "a",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "33 text nodes, all approved"
+ },
+ {
+  "dir": "a",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll phone #/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "a",
+  "name": "copy fidelity phone #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "dir": "a",
+  "name": "all approved copy present phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "axe phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll narrow #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "a",
+  "name": "no horizontal scroll narrow #/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "a",
+  "name": "no script errors narrow",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "a",
+  "name": "reduced motion: no running CSS animations beyond short fades",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "dir": "a",
+  "name": "reduced motion: headline present",
+  "ok": true,
+  "detail": "Run with confidence."
+ },
+ {
+  "dir": "a",
+  "name": "first Tab stop is a skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "dir": "a",
+  "name": "landmarks and single h1",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":true,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "dir": "b",
+  "name": "single file size",
+  "ok": true,
+  "detail": "228 KB"
+ },
+ {
+  "dir": "b",
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "b",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "64 text nodes, all approved"
+ },
+ {
+  "dir": "b",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll desktop #/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "b",
+  "name": "copy fidelity desktop #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "dir": "b",
+  "name": "all approved copy present desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "axe desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "b",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "64 text nodes, all approved"
+ },
+ {
+  "dir": "b",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll phone #/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "b",
+  "name": "copy fidelity phone #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "dir": "b",
+  "name": "all approved copy present phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "axe phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll narrow #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "b",
+  "name": "no horizontal scroll narrow #/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "b",
+  "name": "no script errors narrow",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "b",
+  "name": "reduced motion: no running CSS animations beyond short fades",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "dir": "b",
+  "name": "reduced motion: headline present",
+  "ok": true,
+  "detail": "Run with confidence."
+ },
+ {
+  "dir": "b",
+  "name": "first Tab stop is a skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "dir": "b",
+  "name": "landmarks and single h1",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":true,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "dir": "c",
+  "name": "single file size",
+  "ok": true,
+  "detail": "190 KB"
+ },
+ {
+  "dir": "c",
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "c",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "33 text nodes, all approved"
+ },
+ {
+  "dir": "c",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll desktop #/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "dir": "c",
+  "name": "copy fidelity desktop #/accord",
+  "ok": true,
+  "detail": "24 text nodes, all approved"
+ },
+ {
+  "dir": "c",
+  "name": "all approved copy present desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "axe desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "c",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "dir": "c",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll phone #/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "dir": "c",
+  "name": "copy fidelity phone #/accord",
+  "ok": true,
+  "detail": "21 text nodes, all approved"
+ },
+ {
+  "dir": "c",
+  "name": "all approved copy present phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "axe phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll narrow #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "c",
+  "name": "no horizontal scroll narrow #/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "dir": "c",
+  "name": "no script errors narrow",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "dir": "c",
+  "name": "reduced motion: no running CSS animations beyond short fades",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "dir": "c",
+  "name": "reduced motion: headline present",
+  "ok": true,
+  "detail": "Run with confidence."
+ },
+ {
+  "dir": "c",
+  "name": "first Tab stop is a skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "dir": "c",
+  "name": "landmarks and single h1",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":true,\"footer\":true,\"h1\":1}"
+ }
+]

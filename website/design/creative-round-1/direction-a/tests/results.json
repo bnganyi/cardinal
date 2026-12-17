@@ -1,0 +1,212 @@
+[
+ {
+  "id": "T01 loads, WebGL2, no console errors",
+  "ok": true,
+  "detail": "gl=webgl2, errors=0, DOMContentLoaded 64 ms, first scene drawn at 229 ms (software GL)"
+ },
+ {
+  "id": "T02 weight",
+  "ok": true,
+  "detail": "index.html 179 KB, gzip 110 KB; CSS+JS 45 KB of 450 budget; fonts 117 KB (base64 woff2); no network requests"
+ },
+ {
+  "id": "T03 no external requests",
+  "ok": true,
+  "detail": "0 non-file requests"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 320px @100%",
+  "ok": true,
+  "detail": "scrollWidth 320 / viewport 320"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 320px @200%",
+  "ok": true,
+  "detail": "scrollWidth 320 / viewport 320"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 360px @100%",
+  "ok": true,
+  "detail": "scrollWidth 360 / viewport 360"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 360px @200%",
+  "ok": true,
+  "detail": "scrollWidth 360 / viewport 360"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 390px @100%",
+  "ok": true,
+  "detail": "scrollWidth 390 / viewport 390"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 390px @200%",
+  "ok": true,
+  "detail": "scrollWidth 390 / viewport 390"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 768px @100%",
+  "ok": true,
+  "detail": "scrollWidth 768 / viewport 768"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 768px @200%",
+  "ok": true,
+  "detail": "scrollWidth 768 / viewport 768"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 1024px @100%",
+  "ok": true,
+  "detail": "scrollWidth 1024 / viewport 1024"
+ },
+ {
+  "id": "T04 no horizontal scroll #/ 1440px @100%",
+  "ok": true,
+  "detail": "scrollWidth 1440 / viewport 1440"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 320px @100%",
+  "ok": true,
+  "detail": "scrollWidth 320 / viewport 320"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 320px @200%",
+  "ok": true,
+  "detail": "scrollWidth 320 / viewport 320"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 360px @100%",
+  "ok": true,
+  "detail": "scrollWidth 360 / viewport 360"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 360px @200%",
+  "ok": true,
+  "detail": "scrollWidth 360 / viewport 360"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 390px @100%",
+  "ok": true,
+  "detail": "scrollWidth 390 / viewport 390"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 390px @200%",
+  "ok": true,
+  "detail": "scrollWidth 390 / viewport 390"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 768px @100%",
+  "ok": true,
+  "detail": "scrollWidth 768 / viewport 768"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 768px @200%",
+  "ok": true,
+  "detail": "scrollWidth 768 / viewport 768"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 1024px @100%",
+  "ok": true,
+  "detail": "scrollWidth 1024 / viewport 1024"
+ },
+ {
+  "id": "T04 no horizontal scroll #/accord 1440px @100%",
+  "ok": true,
+  "detail": "scrollWidth 1440 / viewport 1440"
+ },
+ {
+  "id": "T05 copy fidelity #/",
+  "ok": true,
+  "detail": "32 visible text blocks checked against content.json; unapproved: 0"
+ },
+ {
+  "id": "T06 no status/rollout wording #/",
+  "ok": true,
+  "detail": "none of the scanned phrases present"
+ },
+ {
+  "id": "T05 copy fidelity #/accord",
+  "ok": true,
+  "detail": "24 visible text blocks checked against content.json; unapproved: 0"
+ },
+ {
+  "id": "T06 no status/rollout wording #/accord",
+  "ok": true,
+  "detail": "none of the scanned phrases present"
+ },
+ {
+  "id": "T07 axe #/ 1440px",
+  "ok": true,
+  "detail": "0 violations, 31 rules passed"
+ },
+ {
+  "id": "T07 axe #/ 390px",
+  "ok": true,
+  "detail": "0 violations, 31 rules passed"
+ },
+ {
+  "id": "T07 axe #/accord 1440px",
+  "ok": true,
+  "detail": "0 violations, 33 rules passed"
+ },
+ {
+  "id": "T07 axe #/accord 390px",
+  "ok": true,
+  "detail": "0 violations, 33 rules passed"
+ },
+ {
+  "id": "T08 keyboard: tab order starts at skip link and every stop shows a 2px+ focus outline",
+  "ok": true,
+  "detail": "Skip to content > Cardinal > Products > Company > Contact > Explore products > Cardinal Accord > Talk to Cardinal > Cardinal > Products > Company > Contact"
+ },
+ {
+  "id": "T09 Enter on the Accord card moves to the Accord page, veil removed, focus on heading",
+  "ok": true,
+  "detail": "{\"route\":\"accord\",\"veil\":false,\"hash\":\"#/accord\",\"focus\":\"H1\"}"
+ },
+ {
+  "id": "T09b browser Back returns to home",
+  "ok": true,
+  "detail": "home"
+ },
+ {
+  "id": "T10 reduced motion #/: composed static frame, no running animations, render loop idle",
+  "ok": true,
+  "detail": "running animations 0, offset words 0, painted samples 5183, frames in 1.5 s 0"
+ },
+ {
+  "id": "T10b reduced motion: no scroll hijack (scrollY follows the request)",
+  "ok": true,
+  "detail": "scrollY 1400"
+ },
+ {
+  "id": "T10 reduced motion #/accord: composed static frame, no running animations, render loop idle",
+  "ok": true,
+  "detail": "running animations 0, offset words 0, painted samples 2394, frames in 1.5 s 0"
+ },
+ {
+  "id": "T11 no-WebGL fallback paints the composition #/",
+  "ok": true,
+  "detail": "mode 2d, painted samples 2746, errors 0"
+ },
+ {
+  "id": "T11 no-WebGL fallback paints the composition #/accord",
+  "ok": true,
+  "detail": "mode 2d, painted samples 2015, errors 0"
+ },
+ {
+  "id": "T12 render loop stops when the tab is hidden",
+  "ok": true,
+  "detail": "frames while hidden over 1.2 s: 0 (visible loop ran 1 in 1.2 s)"
+ },
+ {
+  "id": "T13 only on-screen scenes are active",
+  "ok": true,
+  "detail": "visible targets at load: home:1 people:0 accord:0 connect:0 trade:0 procurement:0 about:0 accordHero:0 accordMid:0 closing:0"
+ },
+ {
+  "id": "T14 touch targets at least 24 CSS px (WCAG 2.2 AA minimum)",
+  "ok": true,
+  "detail": "all links/buttons >= 24 px"
+ }
+]

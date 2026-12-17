@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B1628">
+<meta name="robots" content="noindex,nofollow">
+<title>Cardinal</title>
+<style>
+{{FONT_CSS}}
+{{CSS}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <a class="brand" href="#/" aria-label="Cardinal">{{WM_REV}}{{SYM}}</a>
+  <nav aria-label="Primary">{{NAV}}</nav>
+</header>
+<main id="main">
+<div class="route" data-route="home">
+  <section class="hero" aria-labelledby="h-home">
+    <div class="stage" aria-hidden="true"><canvas data-scene="home"></canvas><div class="glow"></div></div>
+    <div class="wrap hero-copy">
+      <h1 id="h-home" data-split>{{TAGLINE}}</h1>
+      <p class="lede rv" style="--d:900ms">{{INTRO}}</p>
+      <div>{{CTA_EXPLORE}}</div>
+    </div>
+    <span class="cue" aria-hidden="true"></span>
+  </section>
+  <section class="sec products" id="products" aria-labelledby="h-products">
+    <div class="wrap">
+      <span class="tick rv"></span>
+      <h2 class="sech rv" id="h-products">{{PRODUCTS_H}}</h2>
+      <div class="plist">
+{{CARDS}}
+      </div>
+    </div>
+  </section>
+  <section class="sec about" id="company" aria-labelledby="h-about">
+    <div class="stage" aria-hidden="true"><canvas data-scene="about"></canvas></div>
+    <div class="wrap"><div class="col">
+      <span class="tick rv"></span>
+      <h2 class="sech rv" id="h-about">{{ABOUT_H}}</h2>
+      <p class="lead rv">{{ABOUT_1}}</p>
+      <p class="more rv">{{ABOUT_2}}</p>
+      {{CTA_TALK}}
+    </div></div>
+  </section>
+</div>
+
+<div class="route acc" data-route="accord" hidden>
+  <section class="hero accord" aria-labelledby="h-acc" style="--ac:{{ACC_TXT}}">
+    <div class="stage" aria-hidden="true"><canvas data-scene="accordHero"></canvas><div class="glow"></div></div>
+    <div class="wrap hero-copy">
+      <div class="kicker rv">{{ACC_ICON}}<div><span class="nm">{{ACC_NAME}}</span><span class="kd" style="--t:{{ACC_TXT}}">{{ACC_KIND}}</span></div></div>
+      <h1 id="h-acc" data-split>{{ACC_HEAD}}</h1>
+      <p class="lede rv" style="--d:800ms">{{ACC_LEAD}}</p>
+      <div>{{CTA_ACC1}}</div>
+    </div>
+    <span class="cue" aria-hidden="true"></span>
+  </section>
+  <section class="sec acc-groups" aria-labelledby="h-g1">
+    <div class="wrap">
+      <div class="agrid">
+        <div class="art" aria-hidden="true"><canvas data-scene="accordMid"></canvas></div>
+        <div>
+          <span class="tick rv"></span>
+          <h2 id="h-g1" class="rv">{{G1_H}}</h2>
+          <ul class="items">{{G1_ITEMS}}</ul>
+        </div>
+      </div>
+      <div class="inst">
+        <div><span class="tick rv"></span><h2 class="rv">{{G2_H}}</h2></div>
+        <p class="rv">{{G2_P}}</p>
+      </div>
+    </div>
+  </section>
+  <section class="closing">
+    <div class="stage" aria-hidden="true"><canvas data-scene="closing"></canvas></div>
+    <div class="wrap"><p class="rv">{{CLOSING}}</p><div>{{CTA_ACC2}}</div></div>
+  </section>
+</div>
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <a class="flogo" href="#/" aria-label="Cardinal">{{WM_FOOT}}</a>
+    <nav aria-label="Footer">{{FNAV}}</nav>
+  </div>
+</footer>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

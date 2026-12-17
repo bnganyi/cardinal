@@ -1,0 +1,112 @@
+[
+ {
+  "name": "slot swap (desktop): photograph mounted in \"about\" and \"accord\" slots",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (desktop): no element moved or resized (239 bytes of rects compared)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (desktop): reset returns the procedural plate",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (desktop): no page errors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (mobile): photograph mounted in \"about\" and \"accord\" slots",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (mobile): no element moved or resized (226 bytes of rects compared)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (mobile): reset returns the procedural plate",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "slot swap (mobile): no page errors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (desktop): html.rm set",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (desktop): no infinite animation running",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (desktop): hero plate does not cycle after 11 s",
+  "pass": true,
+  "detail": "[true,false,true] → [true,false,true]"
+ },
+ {
+  "name": "reduced motion (desktop): every product plate sits inside its card",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (desktop): headline words fully revealed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (desktop): light leak is off",
+  "pass": true,
+  "detail": "max opacity 0"
+ },
+ {
+  "name": "reduced motion (desktop): no page errors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (mobile): html.rm set",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (mobile): no infinite animation running",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (mobile): hero plate does not cycle after 11 s",
+  "pass": true,
+  "detail": "[true,false,true] → [true,false,true]"
+ },
+ {
+  "name": "reduced motion (mobile): every product plate sits inside its card",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (mobile): headline words fully revealed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion (mobile): light leak is off",
+  "pass": true,
+  "detail": "max opacity 0"
+ },
+ {
+  "name": "reduced motion (mobile): no page errors",
+  "pass": true,
+  "detail": ""
+ }
+]

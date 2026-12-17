@@ -1,0 +1,38 @@
+{
+ "desktop": {
+  "heroReadyMs": 412,
+  "allPlatesReadyMs": 2621,
+  "scrollFrames": 221,
+  "medianFrameMs": 16.7,
+  "p95FrameMs": 50,
+  "worstFrameMs": 66.7,
+  "framesOver50ms": 9,
+  "longTasks": 8,
+  "longestTaskMs": 314,
+  "heapMB": 21
+ },
+ "mobile": {
+  "heroReadyMs": 336,
+  "allPlatesReadyMs": 1627,
+  "scrollFrames": 362,
+  "medianFrameMs": 16.7,
+  "p95FrameMs": 16.7,
+  "worstFrameMs": 16.8,
+  "framesOver50ms": 0,
+  "longTasks": 8,
+  "longestTaskMs": 256,
+  "heapMB": 10
+ },
+ "mobile-4x-cpu-throttle": {
+  "heroReadyMs": 1326,
+  "allPlatesReadyMs": 8298,
+  "scrollFrames": 219,
+  "medianFrameMs": 33.3,
+  "p95FrameMs": 50,
+  "worstFrameMs": 50.1,
+  "framesOver50ms": 2,
+  "longTasks": 14,
+  "longestTaskMs": 1064,
+  "heapMB": 14
+ }
+}

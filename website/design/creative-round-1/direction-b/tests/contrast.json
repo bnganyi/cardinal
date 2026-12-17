@@ -1,0 +1,386 @@
+[
+ {
+  "w": 1440,
+  "state": "hero A",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 1.16,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "hero B",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 1.06,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "card 0",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 2.4,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "card 1",
+  "n": 9,
+  "bad": 0,
+  "minMargin": 2.66,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "card 2",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 2.66,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "card 3",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 2.66,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "card 4",
+  "n": 11,
+  "bad": 0,
+  "minMargin": 2.85,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "products band",
+  "n": 5,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "products entering",
+  "n": 4,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "products leaving",
+  "n": 9,
+  "bad": 0,
+  "minMargin": 2.4,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "about",
+  "n": 35,
+  "bad": 0,
+  "minMargin": 1.55,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "footer",
+  "n": 13,
+  "bad": 0,
+  "minMargin": 2.65,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "accord hero",
+  "n": 16,
+  "bad": 0,
+  "minMargin": 2.1,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "accord groups",
+  "n": 16,
+  "bad": 0,
+  "minMargin": 1.77,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "accord credit unions",
+  "n": 15,
+  "bad": 0,
+  "minMargin": 3.33,
+  "worst": []
+ },
+ {
+  "w": 1440,
+  "state": "accord closing",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 3.28,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "hero A",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 2.12,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "hero B",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 1.92,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "card 0",
+  "n": 11,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "card 1",
+  "n": 10,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "card 2",
+  "n": 11,
+  "bad": 0,
+  "minMargin": 2.71,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "card 3",
+  "n": 11,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "card 4",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "products band",
+  "n": 7,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "products entering",
+  "n": 5,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "products leaving",
+  "n": 11,
+  "bad": 0,
+  "minMargin": 2.74,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "about",
+  "n": 35,
+  "bad": 0,
+  "minMargin": 3.71,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "footer",
+  "n": 16,
+  "bad": 0,
+  "minMargin": 1.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "accord hero",
+  "n": 19,
+  "bad": 0,
+  "minMargin": 1.9,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "accord groups",
+  "n": 18,
+  "bad": 0,
+  "minMargin": 1.77,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "accord credit unions",
+  "n": 14,
+  "bad": 0,
+  "minMargin": 2.52,
+  "worst": []
+ },
+ {
+  "w": 390,
+  "state": "accord closing",
+  "n": 18,
+  "bad": 0,
+  "minMargin": 3.32,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "hero A",
+  "n": 13,
+  "bad": 0,
+  "minMargin": 1.79,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "hero B",
+  "n": 13,
+  "bad": 0,
+  "minMargin": 1.43,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "card 0",
+  "n": 13,
+  "bad": 0,
+  "minMargin": 2.54,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "card 1",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 2.8,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "card 2",
+  "n": 13,
+  "bad": 0,
+  "minMargin": 2.77,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "card 3",
+  "n": 14,
+  "bad": 0,
+  "minMargin": 2.48,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "card 4",
+  "n": 16,
+  "bad": 0,
+  "minMargin": 2.71,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "products band",
+  "n": 5,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "products entering",
+  "n": 4,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "products leaving",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 2.74,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "about",
+  "n": 36,
+  "bad": 0,
+  "minMargin": 1.55,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "footer",
+  "n": 15,
+  "bad": 0,
+  "minMargin": 1.5,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "accord hero",
+  "n": 20,
+  "bad": 0,
+  "minMargin": 1.29,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "accord groups",
+  "n": 16,
+  "bad": 0,
+  "minMargin": 1.77,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "accord credit unions",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 2.48,
+  "worst": []
+ },
+ {
+  "w": 320,
+  "state": "accord closing",
+  "n": 12,
+  "bad": 0,
+  "minMargin": 3.46,
+  "worst": []
+ }
+]

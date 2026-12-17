@@ -1,0 +1,331 @@
+[
+ {
+  "id": "T01",
+  "area": "Network",
+  "check": "Both routes load with no script errors and no network request (everything is in one file)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 1440 px: every visible text node is approved copy (CRD-WEB-002 v0.5), navigation or footer; nothing else",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 1440 px: every approved passage for the route is present, word for word",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 1440 px: no status, availability, rollout or roadmap wording in visible text",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 390 px: every visible text node is approved copy (CRD-WEB-002 v0.5), navigation or footer; nothing else",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 390 px: every approved passage for the route is present, word for word",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "home at 390 px: no status, availability, rollout or roadmap wording in visible text",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 1440 px: every visible text node is approved copy (CRD-WEB-002 v0.5), navigation or footer; nothing else",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 1440 px: every approved passage for the route is present, word for word",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 1440 px: no status, availability, rollout or roadmap wording in visible text",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 390 px: every visible text node is approved copy (CRD-WEB-002 v0.5), navigation or footer; nothing else",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 390 px: every approved passage for the route is present, word for word",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "accord at 390 px: no status, availability, rollout or roadmap wording in visible text",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Copy",
+  "check": "Only the Accord card links to the Accord page; the other four are non-link cards",
+  "result": "pass",
+  "detail": "[{\"k\":\"people\",\"link\":false},{\"k\":\"accord\",\"link\":true},{\"k\":\"connect\",\"link\":false},{\"k\":\"trade\",\"link\":false},{\"k\":\"procurement\",\"link\":false}]"
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe-core WCAG 2.2 A/AA + best practice, home at 390 px: zero violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe-core WCAG 2.2 A/AA + best practice, home at 1440 px: zero violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe \"needs review\" items, home at 1440 px (checked separately by T04 pixel sampling)",
+  "result": "info",
+  "detail": "color-contrast (3)"
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe-core WCAG 2.2 A/AA + best practice, accord at 390 px: zero violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe-core WCAG 2.2 A/AA + best practice, accord at 1440 px: zero violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Accessibility",
+  "check": "axe \"needs review\" items, accord at 1440 px (checked separately by T04 pixel sampling)",
+  "result": "info",
+  "detail": "color-contrast (3)"
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "home at 1440 px: 160 lines of text checked against the rendered background (screenshot with text hidden) at scroll steps down the whole page; lowest strict ratio 5.70 (\"Explore products\"). Pass = 99th-percentile background gives 4.5:1 (3:1 for large text)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "home at 390 px: 155 lines of text checked against the rendered background (screenshot with text hidden) at scroll steps down the whole page; lowest strict ratio 4.09 (\"Get new hires ready to con\"). Pass = 99th-percentile background gives 4.5:1 (3:1 for large text)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "accord at 1440 px: 97 lines of text checked against the rendered background (screenshot with text hidden) at scroll steps down the whole page; lowest strict ratio 5.70 (\"Ask about Accord\"). Pass = 99th-percentile background gives 4.5:1 (3:1 for large text)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "accord at 390 px: 104 lines of text checked against the rendered background (screenshot with text hidden) at scroll steps down the whole page; lowest strict ratio 5.70 (\"Ask about Accord\"). Pass = 99th-percentile background gives 4.5:1 (3:1 for large text)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "Product text while one colour world cross-fades into another (each row, five moments inside the fade, 130 line samples; lowest strict 7.14)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Contrast",
+  "check": "Hero text with the pointer parked at four extremes (the illustration turns toward it): 28 line samples, lowest strict 5.70",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Reflow",
+  "check": "No horizontal scrolling on either route at 320, 360, 390, 640, 768, 1024, 1440 and 1920 px (640 px is the equivalent of 200% browser zoom at 1280 px; 320 px is 400% at 1280 px)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Reflow",
+  "check": "At the 200% zoom equivalent (640 px viewport) no text block is cut off",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T06",
+  "area": "Keyboard",
+  "check": "Tab reaches every control in a sensible order, each with a visible focus indicator: Skip to content > Cardinal > Products > Company > Contact > Explore products > Cardinal Accord > Talk to Cardinal > Cardinal > Products > Company > Contact",
+  "result": "pass",
+  "detail": "[]"
+ },
+ {
+  "id": "T06",
+  "area": "Keyboard",
+  "check": "Mobile menu: opens with Enter and takes focus, closes with Escape and returns focus to the button",
+  "result": "pass",
+  "detail": "opened true closed true"
+ },
+ {
+  "id": "T07",
+  "area": "Routing",
+  "check": "Clicking Cardinal Accord floods the screen with Accord's colour, swaps to the Accord page at the top, focuses its heading, then reveals it; the overlay is gone afterwards",
+  "result": "pass",
+  "detail": "{\"frames\":[\"visible/home\",\"visible/home\",\"visible/home\",\"visible/home\",\"visible/accord\",\"visible/accord\"],\"end\":{\"route\":\"accord\",\"h\":\"H1\",\"y\":0,\"hash\":\"#/accord\",\"floodHidden\":\"hidden\",\"w\":1}}"
+ },
+ {
+  "id": "T07",
+  "area": "Routing",
+  "check": "Browser Back returns to the home page",
+  "result": "pass",
+  "detail": "home"
+ },
+ {
+  "id": "T07",
+  "area": "Routing",
+  "check": "Opening #/accord directly shows the Accord page already in Accord colour (no transition)",
+  "result": "pass",
+  "detail": "{\"route\":\"accord\",\"w\":1,\"title\":\"Cardinal Accord\"}"
+ },
+ {
+  "id": "T07",
+  "area": "Environment",
+  "check": "Scrolling to each product row takes the environment over in that product's colour world",
+  "result": "pass",
+  "detail": "true,true,true,true,true"
+ },
+ {
+  "id": "T07",
+  "area": "Environment",
+  "check": "Scrolled back to the top the environment returns to Midnight",
+  "result": "pass",
+  "detail": "0.002"
+ },
+ {
+  "id": "T08",
+  "area": "Reduced motion",
+  "check": "With prefers-reduced-motion the hero is a composed still: two screenshots 0.9 s apart are identical",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Reduced motion",
+  "check": "Everything is visible at once (no entrance choreography)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Reduced motion",
+  "check": "Colour worlds switch instantly (no cross-fade) with no parallax",
+  "result": "pass",
+  "detail": "1.00"
+ },
+ {
+  "id": "T08",
+  "area": "Reduced motion",
+  "check": "Route change is instant with no flood overlay",
+  "result": "pass",
+  "detail": "{\"route\":\"accord\",\"fl\":\"hidden\"}"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "Software rendering in headless Chromium (no GPU), 1440 px: environment 6.1 ms + 1 visible illustration(s) 0.8 ms per frame (budget 16.7 ms on a GPU-less CI machine is a pessimistic proxy)",
+  "result": "pass",
+  "detail": "{\"env\":6.116666666666666,\"sc\":0.8011111111069719,\"vis\":1,\"dpr\":1,\"cw\":1440,\"iw\":1440}"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "Canvas pixel ratio is capped (<= 1.5 desktop) and only visible illustrations are drawn",
+  "result": "pass",
+  "detail": "{\"env\":6.116666666666666,\"sc\":0.8011111111069719,\"vis\":1,\"dpr\":1,\"cw\":1440,\"iw\":1440}"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "On a 3x phone the environment canvas is capped at 1.25x",
+  "result": "pass",
+  "detail": "[488,390,1.25]"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "Phone layout, software rendering: 4.7 ms per full frame",
+  "result": "info",
+  "detail": "4.7"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "The animation loop stops when the tab is hidden",
+  "result": "pass",
+  "detail": "0 frames in 0.5 s while hidden"
+ },
+ {
+  "id": "T09",
+  "area": "Performance",
+  "check": "The loop resumes when the tab is shown again",
+  "result": "pass",
+  "detail": "25 frames"
+ },
+ {
+  "id": "T09",
+  "area": "Weight",
+  "check": "index.html 190 KB (111 KB gzip); JS 44 KB + CSS 13 KB excluding fonts (budget 450 KB)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T10",
+  "area": "Identity",
+  "check": "Only Sora and Inter are used; the approved wordmark (inline SVG from the v1.0.0 library) is in the header in both tones",
+  "result": "pass",
+  "detail": "{\"fonts\":[\"Inter\",\"Sora\"],\"wm\":2,\"crim\":true}"
+ }
+]

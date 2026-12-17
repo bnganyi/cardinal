@@ -1,0 +1,41 @@
+{
+  "source": "CRD-WEB-002 v0.5 (17 December 2026), copied word for word. Do not edit, add or reword.",
+  "nav": ["Products", "Company", "Contact"],
+  "footer": ["Products", "Company", "Contact", "Privacy"],
+  "home": {
+    "tagline": "Run with confidence.",
+    "intro": "Cardinal designs enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.",
+    "cta": "Explore products",
+    "productsHeading": "Our products",
+    "products": [
+      {"key": "people", "name": "Cardinal People", "kind": "Workforce management and payroll", "text": "Get new hires ready to contribute sooner, help managers improve team performance and keep employment costs in view. People brings HR and payroll together so the work of paying your workforce also prepares you for tax and statutory reporting."},
+      {"key": "accord", "name": "Cardinal Accord", "kind": "Financial services software", "text": "Cardinal Accord is designed around how chamas save and invest together and how credit unions and microfinance institutions manage loans, maintain accounts and meet reporting obligations."},
+      {"key": "connect", "name": "Cardinal Connect", "kind": "Payments hub", "text": "Bring payment channels and business applications together through one payments hub. Cardinal Connect is designed to help finance teams verify transactions, resolve exceptions and reconcile receipts across providers."},
+      {"key": "trade", "name": "Cardinal Trade", "kind": "Commerce and distribution management", "text": "Give sales, stores and finance a common view of what you can promise a customer, what has left the warehouse and what you’re still owed. Trade brings counter sales and wholesale orders together, from the first quotation to the last payment."},
+      {"key": "procurement", "name": "Cardinal Procurement", "kind": "Enterprise procurement and contracting", "text": "Keep the reasons behind a purchase connected to the contract that follows. Cardinal Procurement brings requesting teams, suppliers and evaluators into one process, from identifying a need and inviting bids to awarding and managing the contract."}
+    ],
+    "aboutHeading": "About Cardinal",
+    "about": [
+      "A group buying its first piece of land can have years of savings riding on one decision. An employer running payroll makes a commitment to every household that depends on it.",
+      "At Cardinal, we believe both deserve the same depth of financial control. We design software in Kenya that puts that capability in the hands of the people doing the work. When a payroll run also prepares the figures for a tax return, growth can mean more jobs without the same growth in paperwork."
+    ],
+    "aboutCta": "Talk to Cardinal"
+  },
+  "accord": {
+    "name": "Cardinal Accord",
+    "kind": "Financial services software",
+    "headline": "From pooled savings to shared financial infrastructure.",
+    "lead": "A chama investing its members’ savings and a credit union managing a loan portfolio share a responsibility. Each must account for the money entrusted to it. Cardinal Accord is designed around that responsibility.",
+    "cta": "Ask about Accord",
+    "groups": [
+      {"heading": "Chamas and investment groups", "items": [
+        {"b": "Govern the group.", "t": "Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions."},
+        {"b": "Account to members.", "t": "Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need."},
+        {"b": "Manage investments together.", "t": "Follow a decision from the members’ approval through funding and acquisition. Keep supporting documents and members’ applicable interests alongside the investment."}
+      ]},
+      {"heading": "Credit unions and microfinance institutions", "paragraph": "Credit unions and microfinance institutions need to follow each loan from application to repayment, keep individual accounts in balance and prepare regulatory reports from the same transactions. Shared core banking infrastructure offers a way to share technology while each institution retains control of its own records."}
+    ],
+    "closing": "Tell us about your group or institution and the people you serve."
+  },
+  "notes": "Product pages other than Accord are out of scope for this exercise. The optional Accord disclosure (KES 5,000 / 3,000 / 2,000) and every simulation, exercise or explanatory section are set aside by the founder's brief."
+}

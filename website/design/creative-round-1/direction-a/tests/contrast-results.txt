@@ -1,0 +1,8 @@
+593 element samples over 78 states (50 distinct text elements)
+lowest measured contrast: 5.76
+  5.76 (need 4.5) Cardinal designs enterpris | 1440px #/ .hero[0] pointer 0.5,0.5 | 20px
+  6.21 (need 4.5) Financial services softwar | 390px #/accord .hero[1] pointer 0.5,0.5 | 14px
+  6.24 (need 4.5) Commerce and distribution  | 1440px #/ .pcard[3] pointer 0.5,0.5 | 15px
+  6.29 (need 4.5) Financial services softwar | 1440px #/ .pcard[1] pointer 0.5,0.5 | 15px
+  6.47 (need 4.5) Payments hub | 390px #/ .pcard[2] pointer 0.08,0.1 | 15px
+  6.52 (need 4.5) Workforce management and p | 390px #/ .pcard[0] pointer 0.08,0.1 | 15px
