@@ -111,7 +111,7 @@ def build_proposal(path):
     d.add_paragraph()
     d.add_heading('3  Approach', 1); add_text(d.add_paragraph(), '[Describe the approach. Use Heading 2 for sub-sections. Use bullet lists for no more than six items.]')
     d.add_heading('4  Next steps', 1); add_text(d.add_paragraph(style='List Number'), '[First step]'); add_text(d.add_paragraph(style='List Number'), '[Second step]')
-    d.core_properties.title = 'Cardinal proposal template (release candidate)'; d.core_properties.author = 'Cardinal'
+    d.core_properties.title = 'Cardinal proposal template'; d.core_properties.author = 'Cardinal'
     d.save(path)
 
 def build_letterhead(path):
@@ -119,7 +119,7 @@ def build_letterhead(path):
     fh = s.first_page_header.paragraphs[0]; fh.text = ''; fh.add_run().add_picture(IMG('cardinal-wordmark-full-colour-960w.png'), width=Mm(44))
     for t in ('[Date]', '', '[Recipient name]\n[Recipient organisation]\n[Address]', '', '[Subject line]', '', 'Dear [name],', '[Body text. Inter Regular, 10 pt, Midnight on white.]', 'Yours sincerely,', '', '[Signatory]\n[Title]'):
         p = d.add_paragraph(); add_text(p, t, font=(BODYB if t == '[Subject line]' else BODY), size=10, color=MID)
-    d.core_properties.title = 'Cardinal letterhead template (release candidate)'; d.core_properties.author = 'Cardinal'
+    d.core_properties.title = 'Cardinal letterhead template'; d.core_properties.author = 'Cardinal'
     d.save(path)
 
 # ------------------------------------------------------------------ PPTX
@@ -242,7 +242,7 @@ def build_deck(path):
     tb = s.shapes.add_textbox(PEmu(int(.8 * IN)), PEmu(int(5.0 * IN)), PEmu(int(11.7 * IN)), PEmu(int(.8 * IN))); tb.text_frame.text = 'Illustrative layout. Product accents appear on brand surfaces only; ordinary emphasis stays Midnight. Trade and Procurement are provisional.'
     for r in tb.text_frame.paragraphs[0].runs: r.font.size = PPt(12); r.font.color.rgb = prgb(MUT)
     s = sl('Title Slide'); s.shapes.title.text = 'Thank you'; s.placeholders[1].text = '[Contact name \u00b7 name@your-domain]'
-    prs.core_properties.title = 'Cardinal presentation template (release candidate)'; prs.core_properties.author = 'Cardinal'
+    prs.core_properties.title = 'Cardinal presentation template'; prs.core_properties.author = 'Cardinal'
     prs.save(path)
 
 def build_templates():
@@ -250,9 +250,9 @@ def build_templates():
     wm_ready = IMG('cardinal-wordmark-full-colour-960w.png')
     assert os.path.exists(wm_ready) and os.path.exists(IMG('cardinal-wordmark-reversed-960w.png')), 'render the PNGs first'
     note = 'Install the fonts in fonts/static first (Sora Medium, Inter, Inter SemiBold). Every [bracketed] item is a highlighted placeholder. Registered legal name must be verified before use.'
-    for fn, nm, purpose, size in ((build_proposal, 'Cardinal_Proposal_Template_v1.0-rc2.docx', 'Editable proposal template (Word): cover, headings, bullets, table, header and footer with the wordmark.', 'A4'),
-                                  (build_letterhead, 'Cardinal_Letterhead_Template_v1.0-rc2.docx', 'Editable letterhead (Word), A4: wordmark in the header, legal line in the footer.', 'A4'),
-                                  (build_deck, 'Cardinal_Presentation_Template_v1.0-rc2.pptx', 'Editable presentation template (PowerPoint), 16:9: title, content, section, two-column, title-only layouts; Cardinal theme colours and fonts.', '16:9')):
+    for fn, nm, purpose, size in ((build_proposal, 'Cardinal_Proposal_Template_v1.0.docx', 'Editable proposal template (Word): cover, headings, bullets, table, header and footer with the wordmark.', 'A4'),
+                                  (build_letterhead, 'Cardinal_Letterhead_Template_v1.0.docx', 'Editable letterhead (Word), A4: wordmark in the header, legal line in the footer.', 'A4'),
+                                  (build_deck, 'Cardinal_Presentation_Template_v1.0.pptx', 'Editable presentation template (PowerPoint), 16:9: title, content, section, two-column, title-only layouts; Cardinal theme colours and fonts.', '16:9')):
         fn(os.path.join(R, G, nm)); reg(f'{G}/{nm}', purpose, 'White or Midnight', size, 'Placeholder content', 'templates.py', note, G)
 
 if __name__ == '__main__':

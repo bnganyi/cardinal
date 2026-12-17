@@ -3,7 +3,7 @@
     "area": "Inventory",
     "check": "Every registered file exists",
     "result": "pass",
-    "detail": "495 registered"
+    "detail": "478 registered"
   },
   {
     "area": "Inventory",
@@ -13,7 +13,7 @@
   },
   {
     "area": "SVG",
-    "check": "All 126 SVG files parse",
+    "check": "All 117 SVG files parse",
     "result": "pass",
     "detail": ""
   },
@@ -31,7 +31,7 @@
   },
   {
     "area": "PNG",
-    "check": "284 PNG files open and match their documented pixel size",
+    "check": "278 PNG files open and match their documented pixel size",
     "result": "pass",
     "detail": ""
   },
@@ -99,7 +99,7 @@
     "area": "Palette",
     "check": "Every dark-surface product accent is at least 4.5:1 on Midnight",
     "result": "pass",
-    "detail": "people 4.78; accord 4.88; connect 4.7; trade 4.55; procurement 4.72"
+    "detail": "people 4.78; accord 4.88; connect 4.7; trade 4.53; procurement 4.72"
   },
   {
     "area": "Palette",
@@ -110,6 +110,18 @@
   {
     "area": "Palette",
     "check": "Three separate groups present: corporate identity, product accents, operational status",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Trade",
+    "check": "The retired Trade colours (olive #68760F and #7A862C, richer amber #B45309) appear in no text, SVG, CSS, JSON or HTML file of the release",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Trade",
+    "check": "Every light-surface Trade lockup (4 files, including the one-colour files that keep an accent) carries ochre #8B6A00 in its descriptor; the icon, palette and presentation theme use the same value",
     "result": "pass",
     "detail": ""
   },

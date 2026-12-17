@@ -1,4 +1,4 @@
-"""Trade colour comparison: olive (Round 3 reference), richer amber, ochre. Run: python3 trade_compare.py <out_dir>"""
+"""DECISION RECORD ONLY (not part of the v1.0 release build; the founder chose ochre on 17 December 2026). Trade colour comparison: olive (Round 3 reference), richer amber, ochre. Run: python3 trade_compare.py <out_dir>"""
 import sys, json, html
 from rel_common import *
 from r2lib import dE

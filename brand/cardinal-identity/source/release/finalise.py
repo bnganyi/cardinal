@@ -100,6 +100,17 @@ def run_checks():
     add('Palette', 'Every dark-surface product accent is at least 4.5:1 on Midnight', all(v['on_midnight']['contrast_on_midnight'] >= 4.5 for v in P['product_accents'].values()), '; '.join(f'{k} {v["on_midnight"]["contrast_on_midnight"]}' for k, v in P['product_accents'].items()))
     add('Palette', 'Every product accent is at least 4.5:1 as text on white', all(v['on_light']['contrast_on_white'] >= 4.5 for v in P['product_accents'].values()))
     add('Palette', 'Three separate groups present: corporate identity, product accents, operational status', all(k in P for k in ('corporate_identity', 'product_accents', 'operational_status')))
+    # Trade colour: the founder chose ochre; olive and amber must be in no file, and every Trade file must carry ochre
+    old_hex = ('68760F', '7A862C', 'B45309')   # olive, olive lifted on Midnight, richer amber
+    stale = []
+    for f_ in sorted(disk):
+        if f_.endswith(('.svg', '.json', '.css', '.csv', '.html', '.md', '.txt')) and f_ not in ('RELEASE_NOTES.md', 'README.md', 'CHECKS.md', 'checks.json'):
+            t = open(os.path.join(R, f_), errors='ignore').read().upper()
+            if any(h in t for h in old_hex): stale.append(f_)
+    add('Trade', 'The retired Trade colours (olive #68760F and #7A862C, richer amber #B45309) appear in no text, SVG, CSS, JSON or HTML file of the release', not stale, ', '.join(stale[:6]))
+    tr_svgs = [f_ for f_ in disk if f_.endswith('.svg') and re.search(r'(^|/)cardinal-trade-', f_) and 'lockup' in f_ and 'reversed' not in f_ and 'white' not in f_ and 'black' not in f_ and 'neutral-dark' not in f_ and 'neutral-small-dark' not in f_]
+    no_ochre = [f_ for f_ in tr_svgs if '8B6A00' not in open(os.path.join(R, f_)).read().upper()]
+    add('Trade', f'Every light-surface Trade lockup ({len(tr_svgs)} files, including the one-colour files that keep an accent) carries ochre #8B6A00 in its descriptor; the icon, palette and presentation theme use the same value', bool(tr_svgs) and not no_ochre and '8B6A00' in open(os.path.join(R, 'palette/cardinal-palette.json')).read().upper() and '8B6A00' in open(os.path.join(R, 'app-icons/trade/cardinal-trade-icon.svg')).read().upper() and '8B6A00' in zipfile.ZipFile(os.path.join(R, 'templates/Cardinal_Presentation_Template_v1.0.pptx')).read('ppt/theme/theme1.xml').decode().upper(), ', '.join(no_ochre[:6]))
     css = open(os.path.join(R, 'palette/cardinal-tokens.css')).read(); add('Palette', 'CSS tokens contain every JSON colour', all(v['hex'] in css for v in ci.values()) and all(v['on_light']['hex'] in css for v in P['product_accents'].values()))
     # PDFs
     pdfs = [f_ for f_ in disk if f_.endswith('.pdf')]; pbad = []
@@ -114,8 +125,8 @@ def run_checks():
     add('Print', 'Letterhead is one A4 page', 'Pages:           1' in lh and 'A4' in lh)
     # office
     import docx, pptx
-    for f_ in ('templates/Cardinal_Proposal_Template_v1.0-rc2.docx', 'templates/Cardinal_Letterhead_Template_v1.0-rc2.docx'): docx.Document(os.path.join(R, f_))
-    prs = pptx.Presentation(os.path.join(R, 'templates/Cardinal_Presentation_Template_v1.0-rc2.pptx'))
+    for f_ in ('templates/Cardinal_Proposal_Template_v1.0.docx', 'templates/Cardinal_Letterhead_Template_v1.0.docx'): docx.Document(os.path.join(R, f_))
+    prs = pptx.Presentation(os.path.join(R, 'templates/Cardinal_Presentation_Template_v1.0.pptx'))
     add('Templates', 'Word templates open (python-docx) and convert in LibreOffice; deck opens (python-pptx) with 6 slides and 6 layouts', len(prs.slides) == 6 and len(prs.slide_layouts) == 6, f'{len(prs.slides)} slides, {len(prs.slide_layouts)} layouts')
     # email
     h = open(os.path.join(R, 'email/cardinal-email-signature.html')).read()
@@ -173,13 +184,13 @@ Also done by eye: contact sheets of the PNG exports (light and dark), the busine
 def write_readme():
     write(os.path.join(R, 'README.md'), f'''# Cardinal identity assets, v{VERSION}
 
-**Release candidate, pending review.** Prepared {DATE}. The corporate identity itself (master wordmark A1, compact A, palette) is approved and is not reopened here. Everything else in this folder is a candidate until reviewed.
+**Release 1.0.0.** {DATE}. The corporate identity (master wordmark A1, compact A, palette) is approved by the founder, and so is the Trade accent (ochre #8B6A00). Public rollout and the items in `RELEASE_NOTES.md` under Known limits are separate decisions.
 
 ## Start here
 
 | I need | Use |
 |---|---|
-| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf` (editable source: the `.html` beside it) |
+| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0.pdf` (editable source: the `.html` beside it) |
 | The logo on a light page | `wordmark/svg/cardinal-wordmark-full-colour.svg` (PNG: `wordmark/png/`) |
 | The logo on Midnight or a dark page | `wordmark/svg/cardinal-wordmark-reversed.svg` (use `reversed-small` when the cap height is under 20 px) |
 | A one-colour logo | `...-midnight.svg`, `...-black.svg`, `...-white.svg` |
@@ -195,13 +206,12 @@ def write_readme():
 
 ## Folder map
 
-`wordmark/` · `compact-a/` · `favicons/` · `avatars/` · `app-icons/` · `products/` (lockups, icons, glyphs) · `family-20-illustrative/` · `palette/` · `masters/` · `print/` · `templates/` · `email/` · `fonts/` · `guidelines/` · `trade-colour-comparison/`
+`wordmark/` · `compact-a/` · `favicons/` · `avatars/` · `app-icons/` · `products/` (lockups, icons, glyphs) · `family-20-illustrative/` · `palette/` · `masters/` · `print/` · `templates/` · `email/` · `fonts/` · `guidelines/`
 
 ## Status words
 
 - **Approved**: use freely within the guidelines.
-- **Provisional**: usable, but may change. Trade (accent colour pending the founder\u2019s selection; the files use olive #68760F) and Procurement (the name is provisional; the colour is approved).
-- **Candidate**: shown for a decision, not for use (the Trade colour alternatives).
+- **Provisional**: usable, but may change. Procurement (the name is provisional; the colour is approved).
 - **Illustrative**: shows how the family extends; commits Cardinal to nothing.
 - **Placeholder content**: templates and print files whose names, addresses and legal lines are bracketed placeholders. Replace every one; verify the registered legal name first.
 - **Third-party (SIL OFL 1.1)**: fonts, redistributed with their licences.
@@ -231,13 +241,22 @@ See `RELEASE_NOTES.md` and `CHECKS.md`. Trademark, domain and social clearance h
 def write_notes(n_files):
     write(os.path.join(R, 'RELEASE_NOTES.md'), f'''# Release notes, v{VERSION}
 
-**Release candidate 2 (RC2).** {DATE}. Design to Strategy. {n_files} files. RC1 is preserved in `brand/cardinal-identity/archive/rc1/` and in `brand/cardinal-identity/downloads/Cardinal_Brand_Assets_v1.0.0-rc1.zip`.
+**Release 1.0.0.** {DATE}. Design to Strategy. {n_files} files. RC1 and RC2 are preserved in `brand/cardinal-identity/archive/rc1/` and `archive/rc2/`, and as zips in `brand/cardinal-identity/downloads/` (the Trade colour decision record, with the olive, amber and ochre comparison, is in `archive/rc2/trade-colour-comparison/`).
 
 ## What this release is
 
 The production set for the approved Cardinal corporate identity: brand guidelines, an asset library, templates, and the palette in machine-readable form. The adoption guide for the five products is in the handoff folder (`docs/handoffs/20261217/`).
 
 Reference artwork: commit `{ART_COMMIT}`, `brand/cardinal-identity/round-3/artwork`. The released files carry the same path geometry (checked in `CHECKS.md`). Round 1 to 3 studies and the source files are preserved.
+
+## Changed in 1.0.0 (from RC2)
+
+- **Trade is ochre #8B6A00, the only Trade colour.** The founder approved RC2 as the direction with the recommended Trade colour on 17 December 2026. Olive #68760F, which the RC2 files used provisionally, is retired and appears in no file of this release. Every Trade file changed: the lockups (all eleven variants), the app icon, favicons, avatars, Android adaptive background, the Trade tile among the twenty illustrative icons and the three domain tiles that share its hue, the palette files, the presentation theme and the guidelines.
+- **Status.** Trade is Approved. Procurement stays Provisional (the name only).
+- **Guidance.** Ochre is the accent closest to a status colour (18\u00b0 from warning orange). The guidelines now say: never use it for a warning or any status, keep the warning's own orange with icon and words in Trade screens, and check it on real Trade screens and with colour-blind users.
+- **The Trade comparison page is no longer in the library.** It was a decision aid; it is kept as the record in `archive/rc2/trade-colour-comparison/`.
+- **Names.** Version and file names drop `rc2` (1.0.0).
+- Nothing else in the approved identity changed; the lockup rule and the 100-case boundary check are unchanged and re-run against the ochre values.
 
 ## Changed in RC2 (from Strategy's RC1 review)
 
@@ -257,7 +276,6 @@ Reference artwork: commit `{ART_COMMIT}`, `brand/cardinal-identity/round-3/artwo
 - Favicon set, avatars, palette JSON, CSS tokens and CSV.
 - Business card with bleed, letterhead, Word proposal and letterhead templates, a PowerPoint template, and an email signature with a plain-text fallback.
 - Fonts with licences, and static instances for Office.
-- Trade colour comparison with a recommendation (ochre #8B6A00); olive #68760F stays the provisional reference in every file until the founder chooses.
 
 ## Interpretations made
 
@@ -267,7 +285,7 @@ Reference artwork: commit `{ART_COMMIT}`, `brand/cardinal-identity/round-3/artwo
 
 ## Known limits
 
-- Procurement and Trade are provisional (see the manifest). The fifteen glyphs beyond the five products are illustrative.
+- Procurement is provisional by name (see the manifest). The fifteen glyphs beyond the five products are illustrative.
 - RGB artwork only. CMYK values are naive conversions and no printer proof exists. PDFs from Chromium embed variable fonts as Type 3; a printer may ask for outlined PDFs.
 - The Word and PowerPoint templates were verified in LibreOffice, not in Microsoft Office. Headings use the static font \u201cSora Medium\u201d, so install `fonts/static` first.
 - The email signature was rendered in Chromium only.
@@ -277,11 +295,11 @@ Reference artwork: commit `{ART_COMMIT}`, `brand/cardinal-identity/round-3/artwo
 
 def write_manifest():
     for f_ in ('README.md', 'RELEASE_NOTES.md', 'CHECKS.md', 'checks.json'):
-        reg(f_, {'README.md': 'How to use this release.', 'RELEASE_NOTES.md': 'What changed, interpretations and known limits.', 'CHECKS.md': 'Checks completed and checks pending.', 'checks.json': 'Machine-readable check results.'}[f_], 'n/a', 'text', 'Release candidate', 'finalise.py', '', 'docs')
+        reg(f_, {'README.md': 'How to use this release.', 'RELEASE_NOTES.md': 'What changed, interpretations and known limits.', 'CHECKS.md': 'Checks completed and checks pending.', 'checks.json': 'Machine-readable check results.'}[f_], 'n/a', 'text', 'Release', 'finalise.py', '', 'docs')
     seen = {}
     for m in A.MANIFEST: seen[m['file']] = m
     rows = [dict(seen[f_], sha256=sha(f_)) for f_ in sorted(seen) if os.path.exists(os.path.join(R, f_))]
-    write(os.path.join(R, 'MANIFEST.json'), json.dumps(dict(name='Cardinal identity assets', version=VERSION, status='Release candidate 2, pending review', generated=DATE, reference_artwork_commit=ART_COMMIT, file_count=len(rows), files=rows), indent=1))
+    write(os.path.join(R, 'MANIFEST.json'), json.dumps(dict(name='Cardinal identity assets', version=VERSION, status='Release 1.0.0', generated=DATE, reference_artwork_commit=ART_COMMIT, file_count=len(rows), files=rows), indent=1))
     buf = io.StringIO(); w = csv.DictWriter(buf, fieldnames=['file', 'group', 'purpose', 'background', 'size', 'version', 'status', 'source', 'note', 'sha256']); w.writeheader(); w.writerows(rows)
     write(os.path.join(R, 'MANIFEST.csv'), buf.getvalue()); return len(rows)
 

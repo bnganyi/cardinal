@@ -90,13 +90,13 @@ def build_favicons_avatars():
         for s in (1024, 512, 400, 200): png(fn(), f'{G}/cardinal-avatar-{slug}-{s}.png', s, s, purpose, 'Opaque square', source='r3_products.corp_a_svg', group=G, opaque=True)
     for k, label, _, c in PRODUCTS:
         svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cardinal {label.title()}">{tile_bg(c)}{scaled(product_inner(k), .84)}</svg>'
-        st = 'Provisional' if k in ('trade', 'procurement') else 'Approved'
+        st = 'Provisional' if k in ('procurement',) else 'Approved'
         png(svg, f'{G}/cardinal-{k}-avatar-512.png', 512, 512, f'Cardinal {label.title()} avatar: white product glyph on its accent, circle-safe.', 'Opaque square', status=st, source='r3_products.product_icon', note={'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(k, ''), group=G, opaque=True)
 
 def build_app_icons():
     G = 'app-icons'; keys = list(ICONS)
     for key in keys:
-        nm = ICONS[key]['name']; st = 'Provisional' if key in ('trade', 'procurement') else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, '')
+        nm = ICONS[key]['name']; st = 'Provisional' if key in ('procurement',) else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, '')
         # master vector
         put(f'{G}/{key}/cardinal-{key}-icon.svg', icon_svg(key), purpose=f'{nm} app icon master (rounded tile).', background='Any', size='vector (outlined)', status=st, source='r3_products.product_icon', note=note, group=G)
         # rounded PNG ladder
@@ -121,7 +121,7 @@ def build_product_favicons():
     G = 'app-icons'
     for key in ICONS:
         if key == 'corporate': continue
-        st = 'Provisional' if key in ('trade', 'procurement') else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, '') + ' Check the glyph at 16 px in the target browsers; the small cut exists for the corporate A only.'
+        st = 'Provisional' if key in ('procurement',) else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, '') + ' Check the glyph at 16 px in the target browsers; the small cut exists for the corporate A only.'
         nm = ICONS[key]['name']
         put(f'{G}/{key}/favicon/favicon.svg', icon_svg(key), purpose=f'{nm}: SVG favicon for the product application (browser tab).', background='Any', size='vector (outlined)', status=st, source='r3_products.product_icon', note=note, group=G)
         for s_ in (16, 32, 48): png(icon_svg(key), f'{G}/{key}/favicon/favicon-{s_}x{s_}.png', s_, s_, f'{nm}: favicon, {s_} px.', 'Any', status=st, source='r3_products.product_icon', note=note, group=G)
@@ -131,7 +131,7 @@ def build_product_favicons():
 def build_products():
     G = 'products'; S = 'r3_products.lockup_svg'
     for k, label, cat, c in PRODUCTS:
-        st = 'Provisional' if k in ('trade', 'procurement') else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(k, '')
+        st = 'Provisional' if k in ('procurement',) else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(k, '')
         for slug, (svg, W, H), bg, purpose, sizes in (
             ('light', lockup(k), 'Light', f'CARDINAL {label} lockup: master wordmark, hairline, descriptor in the product accent.', (480, 960, 1920)),
             ('reversed', lockup(k, 'dark'), 'Midnight or dark', f'CARDINAL {label} lockup reversed for a wordmark cap height of 20 px or more: first A #BE2E4B, descriptor in the lifted accent ({pcol_dark(k).upper()}).', (480, 960, 1920)),
@@ -155,7 +155,7 @@ def build_products():
         dom = key or None
         from r3_fam import DOMAIN
         col = PCOL[key] if key else PCOL[DOMAIN[nm]]
-        put(f'{G2}/{i+1:02d}-{nm.lower()}.svg', tile(glyph_svg(fn(), WHITE), col, None, title=nm), purpose=f'{nm}: ' + ('approved product icon.' if key else 'illustrative tile showing how the family extends to later products. Not a commitment to a product.'), background='Any', size='vector (outlined)', status=('Provisional' if key in ('trade', 'procurement') else 'Approved') if key else 'Illustrative', source='r3_products.GLYPHS', note='Domain colour shown is a proposal.' if not key else {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, ''), group=G2)
+        put(f'{G2}/{i+1:02d}-{nm.lower()}.svg', tile(glyph_svg(fn(), WHITE), col, None, title=nm), purpose=f'{nm}: ' + ('approved product icon.' if key else 'illustrative tile showing how the family extends to later products. Not a commitment to a product.'), background='Any', size='vector (outlined)', status=('Provisional' if key in ('procurement',) else 'Approved') if key else 'Illustrative', source='r3_products.GLYPHS', note='Domain colour shown is a proposal.' if not key else {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(key, ''), group=G2)
 
 def build_palette():
     p = palette(); G = 'palette'

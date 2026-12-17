@@ -1,4 +1,4 @@
-"""Cardinal Brand Guidelines v1.0 (release candidate). Editable source: this file generates guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.html;
+"""Cardinal Brand Guidelines v1.0. Editable source: this file generates guidelines/Cardinal_Brand_Guidelines_v1.0.html;
 the PDF is that page printed by Chromium.  python3 guidelines.py  (run after the artwork and previews exist)."""
 import shutil, re
 from assets import *
@@ -45,7 +45,7 @@ def tl(key, s, **kw): return svg_sized(icon_svg(key, **kw), s, s)
 def tag(t, k=''): return f'<span class="tag {k}">{t}</span>'
 
 CSS = r"""
-@page{size:A4;margin:17mm 16mm 20mm 16mm;@bottom-left{content:"Cardinal Brand Guidelines v1.0 \00B7  Release candidate 2";font:7pt Inter,sans-serif;color:#667085}@bottom-right{content:counter(page);font:7pt Inter,sans-serif;color:#667085}}
+@page{size:A4;margin:17mm 16mm 20mm 16mm;@bottom-left{content:"Cardinal Brand Guidelines v1.0";font:7pt Inter,sans-serif;color:#667085}@bottom-right{content:counter(page);font:7pt Inter,sans-serif;color:#667085}}
 @page :first{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 body{font-size:9.6pt}
 section.chap{break-before:page} h2,h3,h4{break-after:avoid} h2{font-size:22pt;margin-bottom:2mm} .lede{margin-bottom:6mm}
@@ -69,8 +69,8 @@ def cover():
     big_svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' + corp_a_svg('#13213A') + '</svg>'
     big = '<div class="big">' + svg_sized(big_svg, 150, 150) + '</div>'
     return f'''<div class="cover">{wm_w(230, "a1", WHITE, DK)}{big}
-<div class="k">Brand guidelines</div><h1>Cardinal<br>Brand Guidelines</h1><div class="rc">Version 1.0 \u00b7 Release candidate 2</div>
-<div class="meta">17 December 2026<br>Corporate identity approved by the founder. This candidate is for review; public rollout is a separate decision.<br>Files, palette and templates: the v1.0 release folder.</div></div>'''
+<div class="k">Brand guidelines</div><h1>Cardinal<br>Brand Guidelines</h1><div class="rc">Version 1.0</div>
+<div class="meta">17 December 2026<br>Corporate identity approved by the founder, with ochre as the Trade accent. Public rollout is a separate decision.<br>Files, palette and templates: the v1.0 release folder.</div></div>'''
 
 def intro():
     return f'''<section class="chap"><p class="kick">About this document</p><h2>How to use these guidelines</h2>
@@ -82,8 +82,8 @@ def intro():
 <tr><td>Master wordmark, treatment A1 (first A crimson, second A and all other letters Midnight)</td><td>{tag("Approved","ok2")}</td><td>Do not reopen</td></tr>
 <tr><td>Compact A: white A on Midnight (app icon), crimson A on white (light avatar)</td><td>{tag("Approved","ok2")}</td><td>16 px favicon uses the small cut</td></tr>
 <tr><td>Palette: Midnight Navy and Signature Crimson; product accents; status colours</td><td>{tag("Approved","ok2")}</td><td>Use the exact values in this document</td></tr>
-<tr><td>People, Accord, Connect, Procurement accents</td><td>{tag("Approved","ok2")}</td><td>Procurement colour approved, name provisional</td></tr>
-<tr><td>Trade accent</td><td>{tag("Provisional")}</td><td>Hue open. Olive {PCOL["trade"].upper()} is the reference; ochre #8B6A00 is recommended. See the Trade comparison.</td></tr>
+<tr><td>People, Accord, Connect, Trade, Procurement accents</td><td>{tag("Approved","ok2")}</td><td>Trade is ochre {PCOL["trade"].upper()} (founder decision, 17 December 2026). Procurement colour approved, name provisional</td></tr>
+
 <tr><td>Product name \u201cProcurement\u201d</td><td>{tag("Provisional")}</td><td>Working identity CARDINAL PROCUREMENT. Strategy is assessing KenTender recognition.</td></tr>
 <tr><td>Shared icon family of twenty</td><td>{tag("Approved","ok2")} / {tag("Illustrative")}</td><td>Five product glyphs approved. The other fifteen show how the family extends and commit to no product.</td></tr>
 <tr><td>CMYK and spot values; physical proofs</td><td>{tag("Provisional")}</td><td>Naive conversions only. No physical proof has been checked.</td></tr></table>
@@ -127,7 +127,7 @@ def colour():
     c = [('Midnight Navy', MID, 'Primary. Wordmark letters, compact A tile, ordinary actions, selection, chart emphasis.'), ('Signature Crimson', CRIM, 'Sparse. The first A of the wordmark; the crimson A on white.'), ('Crimson on Midnight', DK, 'Reversed first A (3.17:1 on Midnight).'),
          ('Crimson on Midnight, small', LIFT45, 'Reversed first A below 20 px (4.70:1).'), ('Mist', MIST, 'Light panel background.'), ('White', WHITE, 'Light background; the A on Midnight.')]
     cs = ''.join(sw(n, h, specs(h) + [role]) for n, h, role in c)
-    prod = ''.join(f'<tr><td><span class="dot" style="background:{col};display:inline-block;width:3.4mm;height:3.4mm;border-radius:.8mm;vertical-align:-.5mm;margin-right:2mm"></span><b>{l.title()}</b> {tag("Provisional") if k in ("trade", "procurement") else ""}</td><td class="mono">{col.upper()}</td><td class="mono">{pcol_dark(k).upper()}</td><td>{contrast(col, WHITE):.2f}</td><td>{contrast(col, MIST):.2f}</td><td>{contrast(pcol_dark(k), MID):.2f}</td><td>{contrast(WHITE, col):.2f}</td></tr>' for k, l, cat, col in PRODUCTS)
+    prod = ''.join(f'<tr><td><span class="dot" style="background:{col};display:inline-block;width:3.4mm;height:3.4mm;border-radius:.8mm;vertical-align:-.5mm;margin-right:2mm"></span><b>{l.title()}</b> {tag("Provisional") if k in ('procurement',) else ""}</td><td class="mono">{col.upper()}</td><td class="mono">{pcol_dark(k).upper()}</td><td>{contrast(col, WHITE):.2f}</td><td>{contrast(col, MIST):.2f}</td><td>{contrast(pcol_dark(k), MID):.2f}</td><td>{contrast(WHITE, col):.2f}</td></tr>' for k, l, cat, col in PRODUCTS)
     st = ''.join(f'<tr><td>{pill(k)}</td><td class="mono">{v["c"].upper()}</td><td class="mono">{v["bg"].upper()}</td><td class="mono">{v["tx"].upper()}</td><td>{contrast(v["tx"], v["bg"]):.2f}</td></tr>' for k, v in STATUS.items())
     cm = [(n, h, naive_cmyk(h)) for n, h, _ in c[:2]] + [('Mist', MIST, naive_cmyk(MIST))]
     return f'''<section class="chap"><p class="kick">2 \u00b7 Colour</p><h2>Colour</h2>
@@ -138,7 +138,7 @@ def colour():
 <h3>Product accents</h3>
 <table><tr><th>Product</th><th>On light</th><th>On Midnight</th><th>Text on white</th><th>Text on Mist</th><th>Lifted on Midnight</th><th>White on accent</th></tr>{prod}</table>
 <p>Product accents are used on brand surfaces only: descriptors, app icons, switchers, sign-in identity, headers, product cards, collateral and covers. Never for status or for ordinary controls.</p>
-<p>The accents are not equally far from the status colours. People and Connect are 26\u00b0 and 32\u00b0 from information blue on the colour wheel and need a check on real screens; Accord is 46\u00b0 from error red, Trade 40\u00b0 from warning orange, Procurement 47\u00b0 from success green. Always pair the accent with the product name and a status with its icon and text.</p>
+<p>The accents are not equally far from the status colours. People and Connect are 26\u00b0 and 32\u00b0 from information blue on the colour wheel and need a check on real screens; Accord is 46\u00b0 from error red, Procurement 47\u00b0 from success green. <b>Trade ochre is the closest to a status colour</b>: 18\u00b0 from warning orange on the colour wheel, and under simulated red-green colour blindness its distance to the warning colour is small. So Trade ochre is never used for a warning or any status; a warning inside a Trade screen keeps its own orange, its icon and its words; and the accent is always paired with the product name. Always pair the accent with the product name and a status with its icon and text.</p>
 <h3>Operational status</h3>
 <table><tr><th>Status</th><th>Icon</th><th>Background</th><th>Text</th><th>Text on background</th></tr>{st}</table>
 <h3>Print guidance</h3>
@@ -180,14 +180,14 @@ def typography():
 {fig("descriptor-actual-size.png", "Sora Light descriptors at actual size. At a wordmark cap height of 10 px the Light stem is 0.62 px and greys out; at 12 px it is 0.75 px and holds. Under 12 px use Sora Regular; under 10 px use the wordmark alone.")}</section>'''
 
 def products():
-    rows = ''.join(f'<tr><td><b>{l}</b></td><td>{cat}</td><td class="mono">{round(W/H,2)} : 1</td><td>{round(10*W/H)} px</td><td>{round(12*W/H)} px</td><td>{tag("Provisional") if k in ("trade","procurement") else tag("Approved","ok2")}</td></tr>' for k, l, cat, c in PRODUCTS for svg, W, H in [lockup_svg(k)])
+    rows = ''.join(f'<tr><td><b>{l}</b></td><td>{cat}</td><td class="mono">{round(W/H,2)} : 1</td><td>{round(10*W/H)} px</td><td>{round(12*W/H)} px</td><td>{tag("Provisional") if k in ('procurement',) else tag("Approved","ok2")}</td></tr>' for k, l, cat, c in PRODUCTS for svg, W, H in [lockup_svg(k)])
     lins = ''.join(f'<div class="nb">{stage(lk_w(k, 250), "", "padding:5mm;justify-content:flex-start")}{stage(lk_w(k, 250, "dark"), "mid", "padding:5mm;margin-top:1.5mm;justify-content:flex-start")}</div>' for k, *_ in PRODUCTS[:4])
     lastrow = f'<div class="nb">{stage(lk_w("procurement", 250), "", "padding:5mm;justify-content:flex-start")}{stage(lk_w("procurement", 250, "dark"), "mid", "padding:5mm;margin-top:1.5mm;justify-content:flex-start")}</div>'
-    icons = ''.join(f'<div class="nb" style="text-align:center">{stage(tl(k, 64), "", "padding:4mm")}<p class="cap"><b>{ICONS[k]["name"]}</b>{"<br>" + tag("Provisional") if k in ("trade", "procurement") else ""}</p></div>' for k in ICONS)
+    icons = ''.join(f'<div class="nb" style="text-align:center">{stage(tl(k, 64), "", "padding:4mm")}<p class="cap"><b>{ICONS[k]["name"]}</b>{"<br>" + tag("Provisional") if k in ('procurement',) else ""}</p></div>' for k in ICONS)
     return f'''<section class="chap"><p class="kick">4 \u00b7 Product lockups and icons</p><h2>Product lockups</h2>
 <p class="lede">Every product is the same corporate wordmark, a hairline and a descriptor. The corporate lettering is never changed. The descriptor and the app icon carry the product.</p>
 <h3>Construction</h3><ul><li>CARDINAL, then a hairline (1.7 units, 28% opacity of the wordmark colour), then the product name in Sora Light capitals, tracked +0.2 em, 60% of the wordmark cap height.</li><li>The gap each side of the hairline is 0.62 of the cap height.</li><li>The descriptor is set in the product accent on light surfaces and the lifted accent on Midnight. The first A stays crimson (lifted on dark).</li><li>On working screens the wordmark may be one colour Midnight and the descriptor keeps the accent where it is legible (the \u201cneutral\u201d files).</li></ul>
-<div class="grid g2">{lins}{lastrow}</div><p class="cap">Files: {lnk("products/lockups/svg/", "products/lockups/svg/")}, eleven per product. Trade and Procurement are provisional.</p>
+<div class="grid g2">{lins}{lastrow}</div><p class="cap">Files: {lnk("products/lockups/svg/", "products/lockups/svg/")}, eleven per product. Procurement is provisional (the name).</p>
 <h3>Choosing the file: surface, use and cap height</h3>
 <p>Measure the <b>wordmark cap height</b> (the height of the capital letters of CARDINAL, not the whole lockup). Two thresholds apply and they are the same for every product: <b>20 px</b>, below which the reversed first A is lifted from #BE2E4B to #CD5E74, and <b>12 px</b>, below which the descriptor changes from Sora Light to Sora Regular. Light surfaces keep the first A in #B51232 at every size. Below <b>10 px</b> there is no lockup: use the wordmark alone, or the product icon, and name the product in Inter.</p>
 <table class="lk"><tr><th>Use</th><th>Surface</th><th>Under 12 px</th><th>12 to 19 px</th><th>20 px and over</th></tr>
@@ -286,8 +286,8 @@ def apps():
 <h3>Digital</h3>{fig("app-homepage.png", "Homepage opening in the approved restrained direction: Midnight and light, crimson only as the small signature in the mark. The line \u201cBusiness software, built to last.\u201d is an example, not final copy. A separate website brief will follow.")}
 {fig("app-laptop.png", "A product screen with the working one-colour wordmark and the product identity in the header.")}
 <h3>Stationery and print</h3>{cards}
-<div class="grid g2"><div>{fig("print-letterhead.png", "Letterhead, A4. " , w="100%")}<p class="cap">{lnk("print/cardinal-letterhead-A4.pdf")} and {lnk("templates/Cardinal_Letterhead_Template_v1.0-rc2.docx", "the Word template")}</p></div>
-<div>{fig("print-proposal-cover.png", "Proposal template cover (Word).", w="100%")}<p class="cap">{lnk("templates/Cardinal_Proposal_Template_v1.0-rc2.docx", "Proposal template")}; the presentation template is {lnk("templates/Cardinal_Presentation_Template_v1.0-rc2.pptx", "here")}.</p></div></div>
+<div class="grid g2"><div>{fig("print-letterhead.png", "Letterhead, A4. " , w="100%")}<p class="cap">{lnk("print/cardinal-letterhead-A4.pdf")} and {lnk("templates/Cardinal_Letterhead_Template_v1.0.docx", "the Word template")}</p></div>
+<div>{fig("print-proposal-cover.png", "Proposal template cover (Word).", w="100%")}<p class="cap">{lnk("templates/Cardinal_Proposal_Template_v1.0.docx", "Proposal template")}; the presentation template is {lnk("templates/Cardinal_Presentation_Template_v1.0.pptx", "here")}.</p></div></div>
 <h3>Presentations and email</h3><div class="grid g2"><div>{fig("print-deck-title.png", "Presentation: title slide.")}</div><div>{fig("print-deck-family.png", "Presentation: the family, title-only layout.")}</div></div>
 {fig("email-signature.png", "Email signature. Tables and inline styles only, Arial (the client\u2019s own font) and a 150 px wordmark image at 2x; the plain-text fallback is in the email folder. All personal details are placeholders.", w="62%")}
 <h3>Signage</h3>{fig("app-reception.png", "Reception wall lettering: dimensional letters with a lacquered crimson A on Midnight. A fabricator takes the outline drawings in print/pdf at the size drawn, with the clear space X.")}
@@ -317,24 +317,24 @@ cd release &amp;&amp; python3 make_release.py</pre>
 <p class="small">Requires Python 3 with uharfbuzz, fontTools, Pillow, python-docx, python-pptx; Node with Playwright (Chromium); LibreOffice for the template previews. Details are in the release README.</p>
 <h3>Open items</h3>
 <table><tr><th>Item</th><th>Owner</th></tr>
-<tr><td>Trade accent hue: choose olive, richer amber or ochre (recommendation: ochre #8B6A00)</td><td>Founder</td></tr>
+<tr><td>Check Trade ochre beside the warning status on real Trade screens and with colour-blind users</td><td>Design with the Trade team</td></tr>
 <tr><td>Trademark, domain and social-handle clearance; the similarity flags</td><td>Strategy</td></tr>
 <tr><td>Procurement versus KenTender by Cardinal</td><td>Strategy</td></tr>
 <tr><td>Registered legal name for footers and signatures; real addresses and contact details</td><td>Strategy / Founder</td></tr>
 <tr><td>Printer proofs, CMYK and spot conversion, signage fabrication proofs</td><td>Design with the printer</td></tr>
 <tr><td>Real-device icon checks; accessibility audit of live screens; Word and PowerPoint (not LibreOffice) check of the templates</td><td>Code and QA, as assigned by the owner</td></tr>
 <tr><td>Refinement of the People and Trade glyphs as those products near release</td><td>Design</td></tr></table>
-<h3>Changelog</h3><table><tr><th>Version</th><th>Date</th><th>Change</th></tr><tr><td>1.0.0-rc2</td><td>17 December 2026</td><td>Corrected product lockups after Strategy\u2019s review: eleven variants per product with operational files for dark surfaces and the small sizes, a reversed file for 12 to 19 px cap height, one selection rule (table, JSON), and a 100-case boundary check. The approved identity is unchanged. RC1 is preserved in the repository archive.</td></tr><tr><td>1.0.0-rc1</td><td>17 December 2026</td><td>First release candidate: guidelines, asset library, adoption handoff. Corporate identity approved by the founder (Route 2, Open A, treatment A1).</td></tr></table></section>'''
+<h3>Changelog</h3><table><tr><th>Version</th><th>Date</th><th>Change</th></tr><tr><td>1.0.0</td><td>17 December 2026</td><td>Final release. The founder approved RC2 as the identity direction with ochre #8B6A00 as the only Trade accent; olive is retired and removed from every file. Guidance added for the closeness of Trade ochre to the warning colour. Version names and file names no longer carry rc2. Procurement stays provisional by name.</td></tr><tr><td>1.0.0-rc2</td><td>17 December 2026</td><td>Corrected product lockups after Strategy\u2019s review: eleven variants per product with operational files for dark surfaces and the small sizes, a reversed file for 12 to 19 px cap height, one selection rule (table, JSON), and a 100-case boundary check. The approved identity is unchanged. RC1 is preserved in the repository archive.</td></tr><tr><td>1.0.0-rc1</td><td>17 December 2026</td><td>First release candidate: guidelines, asset library, adoption handoff. Corporate identity approved by the founder (Route 2, Open A, treatment A1).</td></tr></table></section>'''
 
 def page():
     body = cover() + intro() + mark() + colour() + typography() + products() + extend() + access() + prohibited() + apps() + files()
-    return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cardinal Brand Guidelines v1.0 (release candidate 2)</title><style>{FONTS}{BASE}{CSS}</style></head><body>{body}</body></html>'
+    return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cardinal Brand Guidelines v1.0</title><style>{FONTS}{BASE}{CSS}</style></head><body>{body}</body></html>'
 
 def build():
     global LINKMODE
     prepare_figures()
     os.makedirs(os.path.join(R, 'guidelines'), exist_ok=True)
-    LINKMODE = 'relative'; write(os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0-rc2.html'), page())
+    LINKMODE = 'relative'; write(os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0.html'), page())
     LINKMODE = 'github'; stage_html = os.path.join(HERE, '_stage', 'guidelines_pdf.html')
     # the PDF page must sit next to figures/: write it into guidelines/ under a scratch name, render, then remove
     tmp = os.path.join(R, 'guidelines', '_pdf_source.html'); write(tmp, page()); LINKMODE = 'relative'

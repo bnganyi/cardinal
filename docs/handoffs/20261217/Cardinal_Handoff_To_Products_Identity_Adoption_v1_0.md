@@ -1,8 +1,8 @@
 # Cardinal identity adoption guide for the five products — Design and Code
 
-**17 December 2026 · Version 1, release candidate 2 (RC2) · Claude Design → Design and Code for Accord, People, Connect, Trade and Procurement, via Strategy and Requirements (Codex) and the owner**
+**17 December 2026 · Version 1, release 1.0.0 (final) · Claude Design → Design and Code for Accord, People, Connect, Trade and Procurement, via Strategy and Requirements (Codex) and the owner**
 
-**Status** — Release candidate 2, pending review. RC2 corrects the lockup file choice for operational headers and for reversed lockups at 12 to 19 px; see section 3. RC1 is preserved in `brand/cardinal-identity/archive/rc1/`. This is the one authoritative guide for how a product takes on the approved Cardinal identity. Each product repository should link to it and to the versioned assets, not copy it.
+**Status** — **Release 1.0.0 (final).** The founder approved RC2 as the identity direction with ochre as the only Trade colour on 17 December 2026. It keeps RC2's lockup file choice for operational headers and for reversed lockups at 12 to 19 px (section 3) and changes one thing: Trade is ochre #8B6A00, not the provisional olive. RC1 and RC2 are preserved in `brand/cardinal-identity/archive/rc1/` and `archive/rc2/`. This is the one authoritative guide for how a product takes on the approved Cardinal identity. Each product repository should link to it and to the versioned assets, not copy it.
 
 > **No technical renames or cross-repository rollout are authorised here.** This guide says what the public identity is and how to adopt it when the owner assigns the work. It does not rename repositories, packages, APIs or data, and it does not start any product's rollout.
 
@@ -11,7 +11,7 @@
 **Where things are** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Paths below are relative to this file.
 
 - Assets, palette, templates, manifest: [`brand/cardinal-identity/v1.0/`](../../../brand/cardinal-identity/v1.0/) (read its [README](../../../brand/cardinal-identity/v1.0/README.md); every file is in the [manifest](../../../brand/cardinal-identity/v1.0/MANIFEST.csv) with its purpose, background, size, version and status)
-- Rules and drawings: [Brand Guidelines v1.0 (PDF)](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf)
+- Rules and drawings: [Brand Guidelines v1.0 (PDF)](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0.pdf)
 - Colours for code: [`palette/cardinal-tokens.css`](../../../brand/cardinal-identity/v1.0/palette/cardinal-tokens.css) and [`cardinal-palette.json`](../../../brand/cardinal-identity/v1.0/palette/cardinal-palette.json)
 - Pictures below: [`images-v1/`](images-v1/)
 
@@ -31,10 +31,10 @@
 | Accord | Cardinal Accord | ACCORD | #8E2B70 | #B26F9E | Approved | Midas Accord (repository `bnganyi/chama`) |
 | People | Cardinal People | PEOPLE | #0B7285 | #3C8E9D | Approved | Midas HCM (Strategy to confirm this is People's predecessor) |
 | Connect | Cardinal Connect | CONNECT | #4F3FC9 | #8075D8 | Approved | Midas Payments |
-| Trade | Cardinal Trade | TRADE | #68760F (olive, provisional) | #7A862C | **Provisional: hue open.** Ochre #8B6A00 (on Midnight #997C1F) is recommended; see the [Trade comparison](../../../brand/cardinal-identity/v1.0/trade-colour-comparison/Cardinal_Trade_Colour_Comparison_v1.0-rc1.html) | Midas Trading |
+| Trade | Cardinal Trade | TRADE | **#8B6A00 (ochre)** | #997C1F | **Approved colour** (founder, 17 December 2026). It is the closest accent to the warning status colour (18° on the colour wheel): never use it for a warning, and keep the warning's own orange, icon and words inside Trade screens | Midas Trading |
 | Procurement | Cardinal Procurement | PROCUREMENT | #3C7A2A | #5B8F4C | Colour approved; **name provisional** (working identity; Strategy is assessing KenTender recognition) | KenTender (to be confirmed by Strategy) |
 
-Until the founder chooses, ship Trade in olive and keep it flagged provisional in your own notes. Switching later changes one value in the palette file and the Trade exports in the release; nothing else in this guide moves.
+Trade is ochre #8B6A00 in every file of release 1.0.0. If you took the olive files from RC1 or RC2, replace them with the Trade exports and palette from the release; nothing else in this guide moves.
 
 ## 3. Which file for which job
 
@@ -156,12 +156,12 @@ Retire legacy artwork by replacing the files under their existing paths when you
 - [ ] App icon checked at 60, 40, 29 and 20 pt beside the other four and in greyscale
 - [ ] Dark surfaces use the file the table in section 3 gives for the cap height, which carries the lifted accent and, below 20 px, the lifted first A
 - [ ] Reports, documents and templates carry the lockup and a verified legal footer; placeholders replaced
-- [ ] Provisional items are marked (Trade hue; Procurement name) and nothing depends on them
+- [ ] The provisional item is marked (the Procurement name) and nothing depends on it; Trade uses ochre #8B6A00 and warnings in Trade screens keep their own orange, icon and words
 - [ ] Hausa, Yoruba and Akan text, where shown, is set in Inter
 
 **Code team (per product)**
 
-- [ ] Assets consumed from the versioned release path (record the version, `1.0.0-rc2` until final); no hand-edited or redrawn copies
+- [ ] Assets consumed from the versioned release path (record the version, `1.0.0`); no hand-edited or redrawn copies
 - [ ] Colours from the tokens file or JSON, not hard-coded hex; corporate, product and status groups kept separate
 - [ ] Page title, favicon set, `theme-color`, web manifest and store or platform icons updated
 - [ ] Every public string checked: titles, headings, emails, exports, `aria-label`, alt text, error pages; a search for the legacy names finds only internal identifiers and history

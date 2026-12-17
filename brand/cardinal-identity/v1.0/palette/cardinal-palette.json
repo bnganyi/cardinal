@@ -1,8 +1,8 @@
 {
   "_meta": {
     "name": "Cardinal palette",
-    "version": "1.0.0-rc2",
-    "release": "Release candidate, pending review",
+    "version": "1.0.0",
+    "release": "Release 1.0.0, approved by the founder",
     "generated": "2026-12-17",
     "note": "Three separate groups: corporate identity, product accents, operational status. Do not mix them. CMYK values are naive conversions to be replaced by the printer\u2019s proof; no physical proof has been checked."
   },
@@ -281,48 +281,48 @@
       "descriptor": "TRADE",
       "category_line": "Commerce",
       "on_light": {
-        "hex": "#68760F",
+        "hex": "#8B6A00",
         "rgb": [
-          104,
-          118,
-          15
+          139,
+          106,
+          0
         ],
         "hsl": [
-          68,
-          77,
-          26
+          46,
+          100,
+          27
         ],
         "cmyk_starting_point": [
-          12,
           0,
-          87,
-          54
+          24,
+          100,
+          45
         ],
-        "contrast_on_white": 5.02,
-        "contrast_on_mist": 4.63
+        "contrast_on_white": 5.05,
+        "contrast_on_mist": 4.66
       },
       "on_midnight": {
-        "hex": "#7A862C",
+        "hex": "#997C1F",
         "rgb": [
-          122,
-          134,
-          44
+          153,
+          124,
+          31
         ],
         "hsl": [
-          68,
-          51,
-          35
+          46,
+          66,
+          36
         ],
         "cmyk_starting_point": [
-          9,
           0,
-          67,
-          47
+          19,
+          80,
+          40
         ],
-        "contrast_on_midnight": 4.55
+        "contrast_on_midnight": 4.53
       },
-      "status": "provisional",
-      "provisional_reason": "Hue open: olive retained as reference; ochre #8B6A00 recommended (see trade-colour-comparison)."
+      "status": "approved",
+      "provisional_reason": null
     },
     "procurement": {
       "name": "Procurement",

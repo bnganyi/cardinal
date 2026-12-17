@@ -1,4 +1,4 @@
-/* Cardinal identity tokens 1.0.0-rc2 (release candidate). Generated from palette/cardinal-palette.json. */
+/* Cardinal identity tokens 1.0.0. Generated from palette/cardinal-palette.json. */
 :root {
   /* corporate identity */
   --cardinal-midnight-navy: #0B1628;
@@ -14,8 +14,8 @@
   --cardinal-accord-on-midnight: #B26F9E;
   --cardinal-connect: #4F3FC9;
   --cardinal-connect-on-midnight: #8075D8;
-  --cardinal-trade: #68760F;
-  --cardinal-trade-on-midnight: #7A862C;
+  --cardinal-trade: #8B6A00;
+  --cardinal-trade-on-midnight: #997C1F;
   --cardinal-procurement: #3C7A2A;
   --cardinal-procurement-on-midnight: #5B8F4C;
   /* operational status: icon, background, text */

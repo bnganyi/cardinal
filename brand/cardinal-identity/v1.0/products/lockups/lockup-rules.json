@@ -1,5 +1,5 @@
 {
- "version": "1.0.0-rc2",
+ "version": "1.0.0",
  "measure": "wordmark cap height in px (the capital letters of CARDINAL, not the lockup height)",
  "thresholds": {
   "first_a_lifted_below_px": 20,

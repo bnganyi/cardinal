@@ -21,7 +21,7 @@ def build_print():
     items.append(('wordmark-reversed-on-midnight', wm('a1', WHITE, DK, pad=X), MID, 'Wordmark reversed on Midnight (shown with its Midnight panel)'))
     for k, label, cat, c in PRODUCTS:
         svg, W, H = lockup(k)
-        st = 'Provisional' if k in ('trade', 'procurement') else 'Approved'
+        st = 'Provisional' if k in ('procurement',) else 'Approved'
         wide = svg.replace(f'viewBox="0 0 {f(W)} {f(H)}"', f'viewBox="{-X:.2f} {-X:.2f} {f(W+2*X)} {f(H+2*X)}"')
         items.append((f'lockup-{k}-full-colour', wide, '#FFFFFF', f'CARDINAL {label} lockup, full colour', st))
     for it in items:
@@ -68,7 +68,7 @@ def build_email():
     ph = dict(name='[Full name]', title='[Job title]', phone='[+country code number]', mail='[name@your-domain]', web='[website]', legal='[Registered legal name \u2013 confirm before use]')
     td = 'style="padding:0;font-family:Arial,Helvetica,sans-serif;"'
     html = f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Cardinal email signature (release candidate)</title></head>
+<html lang="en"><head><meta charset="utf-8"><title>Cardinal email signature</title></head>
 <body style="margin:16px;font-family:Arial,Helvetica,sans-serif;">
 <!-- Cardinal email signature v{VERSION}. Placeholders are in [square brackets]. Replace every one before use. Host the image on your own server or let your mail client upload it. -->
 <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:{MID};">

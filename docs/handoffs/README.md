@@ -33,9 +33,10 @@ All under [`brand/cardinal-identity/`](../../brand/cardinal-identity/README.md):
 
 | Folder | What | Status |
 |---|---|---|
-| `v1.0/` | **The current release candidate (RC2)**: guidelines (PDF), asset library, templates, palette, manifest. Start at `v1.0/README.md` | Current |
-| `downloads/` | The same library as one zip (`…rc2.zip` is current; `…rc1.zip` is kept for comparison) | Current |
+| `v1.0/` | **The release, version 1.0.0 (final)**: guidelines (PDF), asset library, templates, palette, manifest, checks. Start at `v1.0/README.md`. Trade is ochre #8B6A00 | Current |
+| `downloads/` | The same library as one zip: `…v1.0.0.zip` is current; the `…rc2.zip` and `…rc1.zip` files are kept for comparison | Current |
 | `archive/rc1/` | RC1 as reviewed (guidelines, checks, manifest, its seven lockups per product); the full RC1 library is the rc1 zip in `downloads/` | Superseded by RC2, kept for comparison |
+| `archive/rc2/` | RC2 as reviewed (guidelines, checks, manifest) and the Trade colour comparison that led to the ochre decision; the full RC2 library is the rc2 zip in `downloads/` | Superseded by 1.0.0, kept |
 | `round-3/` | Round 3 review and artwork (reference artwork, commit 2dafe2d) | Superseded by `v1.0/`, kept |
 | `round-2/` and `Cardinal_Corporate_Identity_Review.html` | Round 2 and Round 1 studies | Historical, kept |
 | `source/` | The code that draws and rebuilds everything (`source/release/make_release.py` builds `v1.0/`) | Working |

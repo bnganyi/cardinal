@@ -1,12 +1,12 @@
-# Cardinal identity assets, v1.0.0-rc2
+# Cardinal identity assets, v1.0.0
 
-**Release candidate, pending review.** Prepared 17 December 2026. The corporate identity itself (master wordmark A1, compact A, palette) is approved and is not reopened here. Everything else in this folder is a candidate until reviewed.
+**Release 1.0.0.** 17 December 2026. The corporate identity (master wordmark A1, compact A, palette) is approved by the founder, and so is the Trade accent (ochre #8B6A00). Public rollout and the items in `RELEASE_NOTES.md` under Known limits are separate decisions.
 
 ## Start here
 
 | I need | Use |
 |---|---|
-| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf` (editable source: the `.html` beside it) |
+| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0.pdf` (editable source: the `.html` beside it) |
 | The logo on a light page | `wordmark/svg/cardinal-wordmark-full-colour.svg` (PNG: `wordmark/png/`) |
 | The logo on Midnight or a dark page | `wordmark/svg/cardinal-wordmark-reversed.svg` (use `reversed-small` when the cap height is under 20 px) |
 | A one-colour logo | `...-midnight.svg`, `...-black.svg`, `...-white.svg` |
@@ -22,13 +22,12 @@
 
 ## Folder map
 
-`wordmark/` · `compact-a/` · `favicons/` · `avatars/` · `app-icons/` · `products/` (lockups, icons, glyphs) · `family-20-illustrative/` · `palette/` · `masters/` · `print/` · `templates/` · `email/` · `fonts/` · `guidelines/` · `trade-colour-comparison/`
+`wordmark/` · `compact-a/` · `favicons/` · `avatars/` · `app-icons/` · `products/` (lockups, icons, glyphs) · `family-20-illustrative/` · `palette/` · `masters/` · `print/` · `templates/` · `email/` · `fonts/` · `guidelines/`
 
 ## Status words
 
 - **Approved**: use freely within the guidelines.
-- **Provisional**: usable, but may change. Trade (accent colour pending the founder’s selection; the files use olive #68760F) and Procurement (the name is provisional; the colour is approved).
-- **Candidate**: shown for a decision, not for use (the Trade colour alternatives).
+- **Provisional**: usable, but may change. Procurement (the name is provisional; the colour is approved).
 - **Illustrative**: shows how the family extends; commits Cardinal to nothing.
 - **Placeholder content**: templates and print files whose names, addresses and legal lines are bracketed placeholders. Replace every one; verify the registered legal name first.
 - **Third-party (SIL OFL 1.1)**: fonts, redistributed with their licences.

@@ -49,6 +49,6 @@ pip install fonttools brotli uharfbuzz pillow numpy
 mkdir -p out && python3 round3/r3_build.py out
 ```
 
-## v1.0 release candidate (17 December 2026)
+## v1.0 release (17 December 2026)
 
-The approved identity (Route 2, Open A, treatment A1) is released as a versioned production set in [`v1.0/`](v1.0/README.md): brand guidelines (PDF and editable HTML), the asset library with a manifest, templates, palette tokens and the Trade colour comparison. A single download is in [`downloads/`](downloads/). The shared adoption guide for the five products is in `docs/handoffs/20261217/`. Rebuild everything with `source/release/make_release.py` (see the v1.0 README). The studies in `round-2/` and `round-3/` are preserved unchanged.
+The approved identity (Route 2, Open A, treatment A1, with ochre #8B6A00 as the Trade accent) is released as version 1.0.0 in [`v1.0/`](v1.0/README.md): brand guidelines (PDF and editable HTML), the asset library with a manifest, templates, palette tokens and the check results. A single download is in [`downloads/`](downloads/) (`Cardinal_Brand_Assets_v1.0.0.zip`). The shared adoption guide for the five products is in `docs/handoffs/20261217/`. Release candidates 1 and 2 are kept in [`archive/`](archive/) and as zips in `downloads/`; the Trade colour decision record is in `archive/rc2/trade-colour-comparison/`. Rebuild everything with `source/release/make_release.py` (see the v1.0 README). The studies in `round-2/` and `round-3/` are preserved unchanged.

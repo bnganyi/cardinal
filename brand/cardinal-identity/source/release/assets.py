@@ -1,4 +1,4 @@
-"""Builds the vector artwork, PNG exports, palette and manifest for the v1.0 release candidate.
+"""Builds the vector artwork, PNG exports, palette and manifest for the v1.0 release.
 Run: python3 build_release.py   (see README in this folder). Everything is drawn from the Round 3 modules, so the artwork is the approved A1 drawing."""
 import csv, hashlib, io, struct, datetime
 from rel_common import *
@@ -7,7 +7,7 @@ from r2lib import dE
 R = RELEASE_DIR
 MANIFEST = []          # one dict per delivered file
 JOBS = []              # PNG / PDF render jobs
-PROV_TRADE = 'Trade accent colour is provisional (olive #68760F) pending the founder\u2019s selection; see trade-colour-comparison/.'
+PROV_TRADE = ''
 PROV_PROC = 'The name Procurement is provisional (working identity: CARDINAL PROCUREMENT). Strategy is assessing KenTender recognition.'
 
 def reg(path, purpose, background, size, status='Approved', source='', note='', group=''):
@@ -46,12 +46,12 @@ def palette():
         prod[k] = dict(name=label.title(), descriptor=label, category_line=cat,
             on_light=spec(c, contrast_on_white=round(contrast(c, WHITE), 2), contrast_on_mist=round(contrast(c, MIST), 2)),
             on_midnight=spec(dk, contrast_on_midnight=round(contrast(dk, MID), 2)),
-            status='provisional' if k in ('trade', 'procurement') else 'approved',
-            provisional_reason={'trade': 'Hue open: olive retained as reference; ochre #8B6A00 recommended (see trade-colour-comparison).', 'procurement': 'Name provisional; the colour is approved.'}.get(k))
+            status='provisional' if k in ('procurement',) else 'approved',
+            provisional_reason={'procurement': 'Name provisional; the colour is approved.'}.get(k))
     status = {k: dict(icon=spec(v['c']), background=spec(v['bg']), text=spec(v['tx']), sample_label=v['label'],
                       rule='Always paired with an icon and text. Operational red is for errors and destructive actions only.') for k, v in STATUS.items()}
     return dict(
-        _meta=dict(name='Cardinal palette', version=VERSION, release='Release candidate, pending review', generated=str(datetime.date(2026, 12, 17)),
+        _meta=dict(name='Cardinal palette', version=VERSION, release='Release 1.0.0, approved by the founder', generated=str(datetime.date(2026, 12, 17)),
                    note='Three separate groups: corporate identity, product accents, operational status. Do not mix them. CMYK values are naive conversions to be replaced by the printer\u2019s proof; no physical proof has been checked.'),
         corporate_identity=dict(
             midnight_navy=spec(MID, role='Primary. Wordmark letters, compact A tile, ordinary actions, selection and chart emphasis.'),
@@ -63,7 +63,7 @@ def palette():
         supporting_neutrals=dict(_note='Provisional working neutrals used by the templates and proofs. The application design system will define the final neutral scale.', muted_text=spec('#475467', role='Secondary text'), hairline=spec('#D0D5DD', role='Rules and borders')))
 
 def tokens_css(p):
-    L = ['/* Cardinal identity tokens ' + VERSION + ' (release candidate). Generated from palette/cardinal-palette.json. */', ':root {', '  /* corporate identity */']
+    L = ['/* Cardinal identity tokens ' + VERSION + '. Generated from palette/cardinal-palette.json. */', ':root {', '  /* corporate identity */']
     c = p['corporate_identity']
     for k, v in c.items(): L.append(f'  --cardinal-{k.replace("_", "-")}: {v["hex"]};')
     L.append('  /* product accents: on light surfaces, then lifted for Midnight */')
