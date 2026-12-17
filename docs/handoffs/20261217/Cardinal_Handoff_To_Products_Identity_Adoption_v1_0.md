@@ -29,7 +29,7 @@
 | Product | Public name | Descriptor | Accent (light) | Accent (on Midnight) | Status | Legacy name |
 |---|---|---|---|---|---|---|
 | Accord | Cardinal Accord | ACCORD | #8E2B70 | #B26F9E | Approved | Midas Accord (repository `bnganyi/chama`) |
-| People | Cardinal People | PEOPLE | #0B7285 | #3C8E9D | Approved | Midas HCM (Strategy to confirm this is People's predecessor) |
+| People | Cardinal People | PEOPLE | #0B7285 | #3C8E9D | Approved | Midas HCM |
 | Connect | Cardinal Connect | CONNECT | #4F3FC9 | #8075D8 | Approved | Midas Payments |
 | Trade | Cardinal Trade | TRADE | **#8B6A00 (ochre)** | #997C1F | **Approved colour** (founder, 17 December 2026). It is the closest accent to the warning status colour (18° on the colour wheel): never use it for a warning, and keep the warning's own orange, icon and words inside Trade screens | Midas Trading |
 | Procurement | Cardinal Procurement | PROCUREMENT | #3C7A2A | #5B8F4C | Colour approved; **name provisional** (working identity; Strategy is assessing KenTender recognition) | KenTender (to be confirmed by Strategy) |
@@ -120,7 +120,7 @@ Public text changes; internal identifiers do not, until a separate technical ren
 | Midas Payments | Cardinal Connect | Also “Payments” as a product name |
 | Midas Accord | Cardinal Accord | |
 | Midas Trading | Cardinal Trade | |
-| Midas HCM | Cardinal People | Strategy to confirm the succession |
+| Midas HCM | Cardinal People | Succession confirmed by Strategy (handoff 15) |
 | KenTender | Cardinal Procurement | Provisional; see Strategy's assessment |
 | Midas, the Midas suite | Cardinal | The family. Do not write “Cardinal suite” or invent a family name. |
 | Chama (repository name) | no public use | Internal name of the Accord repository |

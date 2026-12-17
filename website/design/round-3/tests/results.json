@@ -1,0 +1,611 @@
+[
+ {
+  "id": "T01",
+  "area": "Network",
+  "check": "Eight routes load with no script errors and no request to any host (everything is in one file)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 320 px on any route, including the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 390 px on any route, including the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 820 px on any route, including the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T02",
+  "area": "Reflow",
+  "check": "No horizontal scrolling at 1440 px on any route, including the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "Text enlarged to 200% at 390 px: no horizontal scrolling on any route or in the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "Text enlarged to 200% at 1280 px: no horizontal scrolling on any route or in the open Trade example",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T03",
+  "area": "Text size",
+  "check": "A 1280 px window at 200% browser zoom (640 css px) shows every route without horizontal scrolling",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T04",
+  "area": "Structure",
+  "check": "Every route has exactly one h1 and no skipped heading level",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Structure",
+  "check": "Header, main navigation, main, footer and footer navigation landmarks exist; skip link present",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T05",
+  "area": "Structure",
+  "check": "Each route has a unique page title",
+  "result": "pass",
+  "detail": "Cardinal: Run with confidence. | Cardinal People: make the investment in your workforce count | Cardinal | Cardinal Accord: from pooled savings to shared financial infrastructure | Cardinal | Cardinal Connect: one place to manage the work behind every payment | Cardinal | Cardinal Trade: know what you can promise, deliver what you've sold | Cardinal | Cardinal Procurement: keep the award decision connected to what the supplier delivers | Cardinal | Talk to Cardinal | Cardinal | Privacy: outside this study | Cardinal"
+ },
+ {
+  "id": "T05",
+  "area": "Structure (WEB-01)",
+  "check": "The header keeps exactly three choices: Products, Company, Contact",
+  "result": "pass",
+  "detail": "Products,Company,Contact"
+ },
+ {
+  "id": "T06",
+  "area": "Accessibility (automated)",
+  "check": "axe-core (WCAG 2.2 A/AA and best practice) at 390 px on eight routes, both open examples, the Trade refusal and result states, form errors and the receipt: no violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T06",
+  "area": "Accessibility (automated)",
+  "check": "axe-core (WCAG 2.2 A/AA and best practice) at 1440 px on eight routes, both open examples, the Trade refusal and result states, form errors and the receipt: no violations",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T07",
+  "area": "Contrast",
+  "check": "20 designed colour pairs meet 4.5:1 (3:1 for the field border), including Trade ochre and Procurement green as labels",
+  "result": "pass",
+  "detail": "Body text 18.11; Body text on Mist 16.71; Muted text 7.69; Muted text on Mist 7.09; People label 5.15; Accord label 7.10; Connect label 6.71; Trade label (ochre) 4.66; Procurement label 4.83; People label on white 5.59; Accord label on white 7.69; Connect label on white 7.27; Trade label on white 5.05; Procurement label on white 5.24; Button text 18.11; Error text 6.57; Error on tint 6.05; Success text 5.40; Warning text 7.21; Form field border (non-text, 3:1) 4.97"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Tab order on Home follows reading order (skip link, logo, three header links, Explore products, then the five products in order) and every stop shows a visible focus ring",
+  "result": "pass",
+  "detail": "Skip to main content > Cardinal, home > Products > Company > Contact > Explore products > Cardinal People→ > Cardinal Accord→ > Cardinal Connect→ > Cardinal Trade→ > Cardinal Procurement→ > Talk to Cardinal > Cardinal, home"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The skip link moves focus to the main content",
+  "result": "pass",
+  "detail": "main"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Enter on the fourth product name (Trade) opens its page and moves focus to its heading",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The Accord example opens with Enter and closes with Space (aria-expanded follows)",
+  "result": "pass",
+  "detail": "true,false"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The member / treasurer switch works from the keyboard",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "The Trade example can be used from the keyboard alone: a refused sale, then a delivery of five leaves 7 on hand, 3 committed, 4 available, 5 delivered, KES 5,000 invoiced",
+  "result": "pass",
+  "detail": "The counter can offer 4 cases, not 6. The other 8 are commit | 7/3/4/5/5,000"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "Submitting an empty form by keyboard moves focus to an error summary listing every problem; Tab then Enter on an item moves focus to that field",
+  "result": "pass",
+  "detail": "summary, 3 items, then f-name"
+ },
+ {
+  "id": "T08",
+  "area": "Keyboard",
+  "check": "A whole enquiry can be completed and sent without a pointer",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The topic field offers General enquiry and all five products",
+  "result": "pass",
+  "detail": "General enquiry,People,Accord,Connect,Trade,Procurement"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Arriving from each of the five product pages preselects that product in a visible, editable field",
+  "result": "pass",
+  "detail": "people,accord,connect,trade,procurement"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The topic can be changed",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Arriving from Contact preselects General enquiry",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Every \"Ask about\" link on a product page carries that product to the form (two per page: button and closing link)",
+  "result": "pass",
+  "detail": "people:2 accord:2 connect:2 trade:2 procurement:2"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "An invalid email shows an inline error tied to the field, keeps the other entries and sets aria-invalid",
+  "result": "pass",
+  "detail": "Enter an email address in the form name@example.com."
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The error summary uses the specified wording (\"Complete the highlighted fields so we can reply\")",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Correcting the field clears its error as the person types",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Three rapid submits produce one simulated record (duplicate submission is blocked while sending)",
+  "result": "pass",
+  "detail": "records: 1"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "The receipt names the topic, makes no reply-time promise and says it is not an appointment or place",
+  "result": "pass",
+  "detail": "We’ve received your enquiry about ConnectTopic: Cardinal Connect.Our team will review your message and reply by email. This is a received enquiry, not a booked appointmen"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "A definite failure says the message wasn’t sent, keeps every entry and allows another try",
+  "result": "pass",
+  "detail": "Your message wasn’t sentYour answers are still here. Please try again."
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Retrying after a definite failure succeeds with one record",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Offline: the page says it appears to be offline, that nothing was sent, and keeps the entries",
+  "result": "pass",
+  "detail": "Your message wasn’t sentYou appear to be offline. Nothing has reached us. Your answers are still here. Reconnect and try"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Nothing was recorded while offline",
+  "result": "pass",
+  "detail": "records: 0"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Back online, sending again succeeds with one record",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Uncertain delivery is worded differently from a failure (\"couldn’t confirm whether your enquiry arrived\"), says a retry is safe and shows a placeholder for another channel",
+  "result": "pass",
+  "detail": "We couldn’t confirm whether your enquiry arrivedYour answers are still here. Sending again is safe: if the first one arrived, we will recognise it and keep one record.Ano"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Retrying after an uncertain result is recognised as the same enquiry: one record on the simulated receiving side, not two",
+  "result": "pass",
+  "detail": "records after first attempt 1, after retry 1"
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "Entered values never appear in the URL, local or session storage, or cookies",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T09",
+  "area": "Enquiry (AC05)",
+  "check": "No request left the page during any submission",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T10",
+  "area": "Motion",
+  "check": "With reduced motion requested, no element transitions, animates or smooth-scrolls",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T11",
+  "area": "Resilience",
+  "check": "With scripts off, the homepage, all five product pages and the contact page content are present in the page",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T12",
+  "area": "Performance (lab)",
+  "check": "Lab only: 390 px, 4x CPU slowdown, local file. LCP 148 ms, CLS 0.000, file 204 KB with fonts, wordmark and five product icons inlined (no network, so no real-network figure)",
+  "result": "pass",
+  "detail": "{\"cls\":0,\"lcp\":148}"
+ },
+ {
+  "id": "T12",
+  "area": "Performance (lab)",
+  "check": "Lab only: opening the Trade example and pressing \"Try to sell\" paints the answer in 46 ms at 4x CPU slowdown (target for interaction: 200 ms)",
+  "result": "pass",
+  "detail": "46"
+ },
+ {
+  "id": "T14",
+  "area": "Touch",
+  "check": "Standalone links, buttons and fields on Home, Trade (example open), Procurement and Contact are at least 44 px tall at 390 px (inline links in sentences excepted; product names on Home are stretched across the whole entry)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "The header wordmark is the v1.0.0 full-colour file, outline for outline and fill for fill (first A #B51232, other letters #0B1628)",
+  "result": "pass",
+  "detail": "2 paths"
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "Wordmark is above the 80 px minimum and has clear space of one cap height or more above it (header padding)",
+  "result": "pass",
+  "detail": "{\"w\":136.203125,\"h\":15,\"pad\":14}"
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "Each product page header carries that product’s v1.0.0 icon with the same number of shapes as the library file, and the product header is icon and title (no second wordmark)",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "No product page shows a second red A besides the header wordmark",
+  "result": "pass",
+  "detail": "0,0,0,0,0"
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "No crimson anywhere except the first A of the wordmark: no red panels, buttons, links or borders",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T15",
+  "area": "Identity",
+  "check": "Trade is ochre #8B6A00 and olive #68760F appears nowhere on the page",
+  "result": "pass",
+  "detail": "#0B1628,#B51232,#0B7285,#FFFFFF,#8E2B70,#4F3FC9,#8B6A00,#3C7A2A,#000,#FFF"
+ },
+ {
+  "id": "T16",
+  "area": "Content",
+  "check": "No Midas, KenTender, \"coming soon\", testimonial, \"Enquiry only\", \"intelligent\", guarantee, certified, compliant, automatic, real-time or AI wording in any route",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T16",
+  "area": "Content",
+  "check": "All five product names are used exactly as approved, and the tagline \"Run with confidence.\" appears with its final full stop",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T16",
+  "area": "Content",
+  "check": "Company name, address and contact details are bracketed placeholders, not invented facts",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Five peers",
+  "check": "Home lists exactly five products in the approved order, each with one link, a persistent underline, an arrow hidden from screen readers and a category line",
+  "result": "pass",
+  "detail": "[[\"Cardinal People\",1,\"Workforce management and payroll\"],[\"Cardinal Accord\",1,\"Financial services software\"],[\"Cardinal Connect\",1,\"Payments hub\"],[\"Cardinal Trade\",1,\"Commerce and distribution management\"],[\"Cardinal Procurement\",1,\"Enterprise procurement and contracting\"]]"
+ },
+ {
+  "id": "T18",
+  "area": "Five peers",
+  "check": "The five entries have the same structure and icon size, and the tallest entry is no more than 25% taller than the shortest, so the last two do not read as an afterthought (desktop)",
+  "result": "pass",
+  "detail": "159/159/159/159/159 px; 44x44"
+ },
+ {
+  "id": "T18",
+  "area": "Five peers",
+  "check": "On a phone the five entries follow each other in the same order with no entry more than 30% taller than the mean",
+  "result": "pass",
+  "detail": "284/269/294/284/284 px"
+ },
+ {
+  "id": "T18",
+  "area": "Routes",
+  "check": "Every product page links to the other four products, so all five routes are reachable from each other and from Home",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Page anatomy",
+  "check": "Each product page: one h1, a lede, three facts (Who it is for, Status \"In development\", A rule you can check), one button at the top and one inline link at the close (no duplicate closing button), 3 or 4 capability groups, no \"To get started\" row",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Options",
+  "check": "The rule line is shown by default and can be hidden without leaving a gap or breaking the page",
+  "result": "pass",
+  "detail": "on=true off=false"
+ },
+ {
+  "id": "T18",
+  "area": "AC11 (closed)",
+  "check": "With every example closed, each of the five pages still shows its audience, purpose and full scope: heading, lede and all capability groups visible, no example panel open",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Labelling",
+  "check": "Both examples say \"Simulated example\", that the records are invented, and that they are not a product screen",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Start: 12 on hand, 8 committed, 4 available to the counter; 8 ordered, none delivered; nothing invoiced",
+  "result": "pass",
+  "detail": "{\"on\":12,\"res\":8,\"av\":4,\"ord\":8,\"del\":0,\"open\":8,\"inv\":0,\"paid\":0,\"due\":0,\"msg\":\"Start here. Try to sell 6 cases at the counter and see what happens.\"}"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "A counter request for 6 is refused: the counter can offer 4, the other 8 are committed, and no number changes",
+  "result": "pass",
+  "detail": "The counter can offer 4 cases, not 6. The other 8 are committed to the wholesale order, so they are not offered to a sec"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "A request for more than is on the shelf says so and changes nothing",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Selling the 4 available works and leaves 8 on hand, 8 committed, 0 available",
+  "result": "pass",
+  "detail": "[8,8,0]"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Delivering 5 of the 8 leaves 7 on hand, 3 committed, 4 available; 5 delivered, 3 still to deliver; KES 5,000 invoiced and nothing paid",
+  "result": "pass",
+  "detail": "{\"on\":7,\"res\":3,\"av\":4,\"ord\":8,\"del\":5,\"open\":3,\"inv\":5000,\"paid\":0,\"due\":5000,\"msg\":\"Delivered 5 cases. 7 on hand, 3 still committed, 4 available to the counte"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Paying KES 2,500 leaves KES 2,500 to collect and changes no stock or delivery figure (delivery is not payment, payment is not delivery)",
+  "result": "pass",
+  "detail": "[7,3,4,5,2500]"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "A payment larger than the balance is refused and changes nothing",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "A delivery larger than what is still to deliver is refused and changes nothing",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Delivering the last 3 clears the commitment (0 committed, 7−3=4 on hand, all 4 available); another delivery says the order is complete",
+  "result": "pass",
+  "detail": "[4,0,4] The order is fully delivered. Nothing is committed"
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "\"Start again\" restores the starting position",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Payment before any delivery is refused: there is nothing to collect yet",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Over 400 random actions (including refused ones and resets) the figures stay consistent: available = on hand − committed, committed = still to deliver, invoiced = delivered × KES 1,000, to collect = invoiced − paid, nothing negative",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T18",
+  "area": "Trade (AC09)",
+  "check": "Every result is announced to screen readers through a polite status region",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "Every claim marked on the page (49 marks) has an entry in the claims register, and each entry has a status, a source, what is still needed and a fallback",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "Register totals: 53 claims. Approved requirement 26, Simulated 3, Direction 15, Needs evidence 7, Placeholder 2",
+  "result": "info",
+  "detail": "{\"A\":26,\"S\":3,\"D\":15,\"U\":7,\"P\":2}"
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "Every claim marked \"Approved requirement\" names an approved requirements document",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "The review layer on each of the five product pages shows an evidence plan (strongest proof, what exists, what is needed from the team) and outlines the claims",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "Procurement shows its true state: its claims are flagged \"Needs evidence\" because only a README was available",
+  "result": "pass",
+  "detail": "{\"u\":7}"
+ },
+ {
+  "id": "T19",
+  "area": "Evidence",
+  "check": "Participant view hides the controls and the review layer; Escape brings the controls back",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T20",
+  "area": "Options",
+  "check": "The rule-line option renders on all five product pages without horizontal scrolling at 320, 390 and 1440 px, keeps one h1, and axe finds no violation at 390 and 1440 px",
+  "result": "pass",
+  "detail": ""
+ },
+ {
+  "id": "T20",
+  "area": "Phone layout",
+  "check": "The \"Phone, 390 px\" study layout frames the site at 390 px on a desktop window and no route overflows inside it",
+  "result": "pass",
+  "detail": "{\"fw\":390,\"ov\":0}"
+ },
+ {
+  "id": "T20",
+  "area": "Cost",
+  "check": "Page length at 390 px (px): home 2960, people 2829, accord 3087, connect 3308, trade 2833, trade_open 4430, procurement 2762. The Trade example adds 1597 px only when opened",
+  "result": "info",
+  "detail": "{\"home\":2960,\"people\":2829,\"accord\":3087,\"connect\":3308,\"trade\":2833,\"trade_open\":4430,\"procurement\":2762}"
+ },
+ {
+  "id": "T20",
+  "area": "First view",
+  "check": "Phone, 390 px, first screen is 844 px tall. Position of the first \"Ask about\" button on each page: people 649, accord 642, connect 671, trade 649, procurement 713 px (the button follows the lede directly; the three facts come after it)",
+  "result": "info",
+  "detail": "{\"people\":{\"leadBottom\":621,\"ctaTop\":649},\"accord\":{\"leadBottom\":614,\"ctaTop\":642},\"connect\":{\"leadBottom\":643,\"ctaTop\":671},\"trade\":{\"leadBottom\":621,\"ctaTop\":649},\"procurement\":{\"leadBottom\":685,\"ctaTop\":713}}"
+ }
+]
