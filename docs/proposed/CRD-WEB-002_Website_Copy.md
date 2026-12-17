@@ -1,6 +1,6 @@
 # CRD-WEB-002 · Cardinal website copy
 
-**v0.1 · 17 December 2026 · Founder review only**
+**v0.2 · 17 December 2026 · Founder review only**
 
 This is a reading draft for the existing pages. The opening and product descriptions use development language. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
 
@@ -10,32 +10,32 @@ This is a reading draft for the existing pages. The opening and product descript
 
 # Run with confidence.
 
-Cardinal is building enterprise software for Africa, guided by a simple belief. The size of your organisation should never limit what your software can do for you.
+Cardinal is building enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.
 
 **Explore products**
 
 ## Our products
 
 ### Cardinal People
-*HR and payroll*
+*Workforce management and payroll*
 
-Bring hiring, employee development and payroll together. Give managers a way to follow through on commitments to their teams, and employees a clear view of how their work is recognised and their pay calculated.
+Get new hires ready to contribute sooner, help managers improve team performance and keep employment costs in view. People brings HR and payroll together so the work of paying your workforce also prepares you for tax and statutory reporting.
 
 ### Cardinal Accord
-*Chamas and investment groups*
+*Financial services software*
 
-Turn regular contributions into a shared investment plan. Manage membership, savings and welfare, and give every member a clear account of what they’ve contributed and how the group has invested together.
+Accord begins with Kenyan chamas managing savings, welfare and collective investments. Our ambition is to bring shared core banking technology to credit unions and microfinance institutions, connecting lending and accounting with regulatory reporting.
 
 ### Cardinal Connect
-*Payment integration and reconciliation*
+*Payments hub*
 
-Connect incoming payments to the work behind them. Verify provider records, catch duplicates and give finance teams a way to resolve the payments that don’t match.
+Bring payment channels and business applications together through one integration hub. We’re starting with M-Pesa collections, with a wider ambition to give finance teams one place to verify transactions, resolve exceptions and reconcile payments across providers.
 
 ## About Cardinal
 
-A chama investing years of savings in its first piece of land has as much at stake as an employer running payroll for thousands.
+A group buying its first piece of land can have years of savings riding on one decision. An employer running payroll makes a commitment to every household that depends on it.
 
-Based in Kenya, we design software for both. We bring the financial controls and depth of enterprise systems within reach of the people who use them every day, from a newly elected treasurer to an experienced payroll team.
+At Cardinal, we believe both deserve the same depth of financial control. We design software in Kenya that puts that capability in the hands of the people doing the work. When a payroll run also prepares the figures for a tax return, growth can mean more jobs without the same growth in paperwork.
 
 **Talk to Cardinal**
 
@@ -43,64 +43,72 @@ Based in Kenya, we design software for both. We bring the financial controls and
 
 ## Cardinal People
 
-*HR and payroll*
+*Workforce management and payroll*
 
-### From the offer an employee accepts to the pay they take home.
+### Make the investment in your workforce count.
 
-Cardinal People brings HR, managers and employees together through hiring, day-to-day employment, performance and pay. We’re building it around the commitments employers make and the people responsible for keeping them.
+A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. We’re building Cardinal People to help employers improve productivity, control the cost of employment and spend less time on administration.
 
 **Ask about People**
 
-- **Hire and welcome people.** Plan a role, assess candidates and carry an accepted offer into the work of getting someone started.
-- **Manage employment as it changes.** Keep agreed terms, attendance and leave up to date, including when changes take effect.
-- **Follow development beyond the review.** Agree goals, discuss progress and keep track of what manager and employee agreed to do next.
-- **Explain every payslip.** Review the changes behind a payroll run, prepare Kenyan payroll records and give employees a private way to ask about their pay.
+- **Get people ready to work.** Carry an accepted offer through onboarding, with clear responsibility for the tasks that can hold up a new starter.
+- **Improve performance throughout the year.** Give managers and employees a way to agree goals, follow progress and act on development needs while there’s still time to improve results.
+- **See what’s driving payroll costs.** Bring approved changes in terms, attendance and leave into the pay run. Review what changed before approval and help employees understand their payslips.
+- **Reduce the work behind filing.** Reuse approved payroll figures to prepare Kenyan PAYE returns and statutory schedules. Check missing details, record the authority’s response and keep corrections linked to the original return.
 
-[Optional proof] Show an approved change alongside its effect on pay. Use verified, anonymised records. No repeated lifecycle graphic.
+[Optional proof] Show a late payroll adjustment flowing into a corrected return. Label the external filing step and distinguish acknowledgement from remittance. Use verified, anonymised records.
 
-Tell us about your workforce and the parts of HR or payroll you want to improve.
+Tell us where your managers, HR or payroll team spend time they would like to get back.
 
 **Ask about People**
 
 ## Cardinal Accord
 
-*Chamas and investment groups*
+*Financial services software*
 
-### What you build together should outlast any one committee.
+### From pooled savings to shared financial infrastructure.
 
-Cardinal Accord is designed to help a group govern its affairs, account for contributions and follow its investments over time. Members can understand their own position, and incoming officials can pick up where the last committee left off.
+We’re building Accord for organisations that manage money on behalf of members and customers. Our first focus is the Kenyan chama. Our longer-term ambition is to bring shared financial infrastructure to savings groups, credit unions and microfinance institutions.
 
 **Ask about Accord**
 
-- **Run the group.** Record membership, rules and who has authority to act on the group’s behalf.
-- **Account for contributions.** Keep savings, welfare and other obligations distinct. Show each member what has been paid and what is still due.
-- **Invest together.** Keep the decision, funding and supporting documents for an investment together throughout its life.
-- **Report to members.** Prepare individual statements and group reports from the underlying transactions.
+#### Where we’re starting · Chamas and investment groups
 
-[Role comparison] **For members** — Follow your contributions, outstanding amounts and personal statement. **For authorised officials** — Review the group records and reports your responsibilities allow.
+- **Govern the group.** Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions.
+- **Account to members.** Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need.
+- **Manage investments together.** Follow a decision from the members’ approval through funding and acquisition. Keep supporting documents and members’ applicable interests alongside the investment.
 
-[Optional disclosure] **See how a contribution is recorded** — A member owes KES 5,000. The group receives KES 3,000. Until the payment is identified it stays separate from the member’s balance. Once confirmed and allocated to this contribution, KES 2,000 remains due.
+[Optional disclosure] **See how a contribution is recorded** — A member owes KES 5,000. The group receives KES 3,000. Until the payment is identified it stays separate from the member’s balance. Once confirmed and allocated, KES 2,000 remains due.
 
-Tell us about your group and what you’re working towards.
+#### Where we’re headed · Shared financial infrastructure
+
+Our ambition is to give lenders and member-owned institutions access to shared core banking technology while each retains control of its own records. That means supporting the life of a loan, maintaining individual accounts and institutional books, and preparing regulatory reports from the transactions behind them.
+
+Tell us about your group or institution and the people you serve.
 
 **Ask about Accord**
 
 ## Cardinal Connect
 
-*Payment integration and reconciliation*
+*Payments hub*
 
-### Follow a payment from the provider to the right business record.
+### One place to manage the work behind every payment.
 
-A payment can reach your account before your team knows who paid or what it covers. Cardinal Connect is designed to help finance teams verify receipts, investigate differences and reconcile incoming payments with the systems they already use.
+Every new payment channel can add another integration, another statement and another queue of exceptions. We’re building Connect so finance teams can oversee payments across providers and software teams can connect new applications without starting over each time.
 
 **Ask about Connect**
 
-- **Bring in provider records.** Receive transaction information for your organisation’s authorised payment channels.
-- **Verify what arrived.** Check the evidence behind a payment and recognise repeat notifications.
-- **Resolve exceptions.** Give the right person the information needed to investigate a missing reference or a difference in amount.
-- **Reconcile and deliver.** Compare transaction records with provider statements and follow confirmed outcomes into the receiving application.
+#### Where we’re starting · M-Pesa collections
 
-[Boundary illustration] **Your payment provider** handles the funds. **Cardinal Connect** verifies and reconciles transaction records. **Your business application** applies the payment to the right obligation.
+- **Verify the payment.** Check incoming transaction records against the provider’s evidence and recognise repeat notifications.
+- **Investigate differences.** Bring missing references and conflicting amounts to the people who can resolve them.
+- **Close the loop.** Reconcile against provider statements and follow confirmed payment information into the receiving application.
+
+#### Where we’re headed · More channels and applications
+
+The same hub could serve a group collecting contributions, a merchant taking payment for an order and a finance team reconciling several providers. Our aim is to give each organisation a consistent way to follow a transaction across those systems.
+
+[Boundary illustration] **Your provider** handles the funds. **Connect** verifies and reconciles transaction records. **Your application** applies the payment to the right obligation.
 
 Tell us how you receive payments and where your team needs the records to go.
 
@@ -127,7 +135,7 @@ Please leave out personal identification numbers, payroll details and payment re
 
 ## Publication controls
 
-The purpose of this draft is to test the commercial message. It does not approve a live service. In every product view include the verified availability line required by WEB-09. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
+Keep future capabilities clearly labelled. Never depict live core banking, multi-provider coverage, automatic returns, a direct authority connection or an existing partnership without verification. Use the founder’s confirmation for origin wording. The purpose of this draft is to test the commercial message. It does not approve a live service. In every product view include the verified availability line required by WEB-09. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
 
 | Question to close | Required evidence | Responsible party |
 |---|---|---|
