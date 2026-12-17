@@ -1,14 +1,16 @@
 # CRD-WEB-001 · Cardinal corporate website requirements
 
-**Version 0.2 · 17 December 2026 · Proposed by Strategy for founder review**
+**Version 0.3 · 17 December 2026 · Proposed by Strategy for founder review**
 
 **Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. Supporting copy, page priorities and offers remain proposals. This document governs the first design exercise only. It gives no permission to launch, collect real enquiries or announce a product.
+
+**Editorial revision** — [CRD-WEB-002 v0.2](CRD-WEB-002_Website_Copy.md) is the single proposed copy source. [CRD-MSG-002 v0.2](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
 
 ## 1. Purpose and positioning
 
 A prospective customer should be able to tell what Cardinal builds, recognise a problem they have, see how a product handles it and start a relevant conversation. The website must also help a person who receives a product link in a WhatsApp group evaluate it without first visiting the homepage.
 
-**Working positioning** — Cardinal is a Kenyan software company building tools for employers, investment groups and businesses to keep accurate records, resolve discrepancies and explain decisions. Start in Kenya. Describe wider African ambitions only where relevant and avoid implying availability in other countries.
+**Working positioning** — Enterprise software for Africa, beginning in Kenya. Show how organisations can improve productivity, control costs and meet obligations as they grow. Financial services infrastructure and a shared payments hub are product ambitions, not statements of current market coverage.
 
 **Core editorial test** — Can a visitor describe who the product serves, the span of work it covers, the outcome and the next step without opening an example? If the example is removed, the overview must still stand on its own. Each additional section should answer a distinct buying question.
 
@@ -20,9 +22,9 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 |---|---|---|
 | / | Does Cardinal solve my problem? | Product journey or general enquiry |
 | /#products | Which product fits my work? | One overview on the homepage with deep links, audience and availability |
-| /products/accord | How can we manage our group and account to members? | Accord enquiry |
-| /products/people | How does People support HR and payroll? | People enquiry |
-| /products/connect | How does Connect link payment records to our systems? | Connect enquiry or Accord example |
+| /products/accord | Who is Accord designed to serve, starting with groups? | Accord enquiry |
+| /products/people | How can an employer improve productivity and control workforce costs? | People enquiry |
+| /products/connect | How can one hub connect payment channels to business applications? | Connect enquiry or Accord example |
 | /#company | Who builds this software and how can I reach them? | Verified company details and contact |
 | /contact | Can I discuss my situation? | Verified receipt or recoverable failure |
 | /privacy | What happens to my enquiry? | Accurate data-use notice and contact route |
@@ -37,21 +39,11 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 
 **WEB-04** — Give the homepage three editorial sections plus a compact footer. Use a single corporate voice. The tagline gives the promise, the next sentence explains the category, and the product summaries give the scope. Do not run a new tagline comparison or attach the line permanently to the logo.
 
-> **Run with confidence.**
->
-> Cardinal is a Kenyan software company building tools for businesses and investment groups to manage people, money and day-to-day operations.
->
-> **Explore products**
+Use the approved tagline and proposed opening from CRD-WEB-002. Preserve its final full stop.
 
 **WEB-05** — The second section is the portfolio. Show all eligible entries together, with comparable prominence. Each needs a name, plain category and one useful scope sentence. Use the name as the detail link. Avoid repeating three identical buttons. No carousel, featured support question, full case study, tab-dependent summary or separate catalogue on the first release.
 
-| Product | Category | Draft scope for review |
-|---|---|---|
-| Cardinal People | HR and payroll | Manage the employee journey from recruitment and onboarding through leave, performance and payroll. |
-| Cardinal Accord | Chamas and investment groups | Manage membership, contributions, savings and group investments, with records members and officials can follow. |
-| Cardinal Connect | Payment integration and reconciliation | Bring transaction records from payment providers into business systems, match receipts to accounts and resolve discrepancies. |
-
-For design review only. Validate every capability and availability label under WEB-09. When describing work in development, use explicit development wording and avoid suggesting immediate access.
+Use the three descriptions in CRD-WEB-002. People must communicate productivity, cost control and filing support. Accord must distinguish the group entry point from its wider financial services ambition. Connect must communicate the hub proposition separately from its first collections use. Apply WEB-09 to each present-tense claim.
 
 **WEB-06** — Explain product relationships only where helpful. On Accord or Connect, one contextual sentence can explain how a provider transaction becomes a member contribution. The provider handles funds. Connect supports identification and reconciliation. Accord records allocations and balances. Do not imply wallet services, custody, settlement or a requirement to purchase both products.
 
@@ -61,11 +53,7 @@ For design review only. Validate every capability and availability label under W
 
 **WEB-08** — Use one concise page per published product. A visitor arriving from a shared link should see the audience, purpose and overall outcome immediately. Follow with three or four short capability groups covering the main lifecycle. Use one useful visual if it adds information. Provide verified availability and a relevant enquiry action. Avoid module catalogues, individual feature pages, mandatory video and generic FAQs.
 
-| Product | Coverage to communicate together, subject to verification |
-|---|---|
-| People | Hire and onboard · Manage employment records and leave · Develop and review performance · Run payroll and distribute payslips |
-| Accord | Set up and govern the group · Manage membership and contributions · Track savings, welfare and investments · Account to members through statements and reports |
-| Connect | Integrate payment sources · Identify and match transactions · Review exceptions · Reconcile and deliver records to connected systems |
+Use the capability groups in CRD-WEB-002. Present institutional finance and wider payment connectivity explicitly as direction. Place examples beneath current scope. Tell visitors which responsibilities stay with the employer, institution or provider.
 
 **Optional evidence** — A visitor may open a relevant demonstration after understanding the scope. Keep it inline and easy to close. Use neutral labels such as “See a contribution recorded”. No example is required to understand the page or reach Contact. Do not invent a scenario for every capability. Prefer one verified workflow over several superficial examples.
 
@@ -114,9 +102,9 @@ Use only the offers actually supported. Default prototype to enquiry only. A req
 | Check | Pass condition |
 |---|---|
 | AC01 · First impression | A first-time visitor can describe Cardinal’s work and choose the relevant product without knowing the names. |
-| AC02 · Shared Accord link | A visitor understands governance, contributions, investments and reporting without opening a demo. If shown, the optional example correctly distinguishes a partial payment from an unmatched receipt. |
-| AC03 · Employer | A visitor can identify the employment lifecycle and payroll scope and ask about People without navigating a payroll exception. |
-| AC04 · Finance | The visitor understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
+| AC02 · Shared Accord link | A visitor distinguishes the shared financial platform vision from first-release governance, contributions, investments and reporting without opening a demo. If shown, the optional example correctly distinguishes a partial payment from an unmatched receipt. |
+| AC03 · Employer | A visitor can identify the employer benefit, the filing boundary and the employment lifecycle and ask about People without navigating a payroll exception. |
+| AC04 · Finance | The visitor distinguishes present channel coverage from payment hub ambitions and understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
 | AC05 · Contact | Test product preselection, correction, keyboard validation, repeated submit, confirmed receipt, offline failure, uncertain delivery and retry. Verify a single record on the receiving side before launch. |
 | AC06 · Availability | Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
 | AC07 · Access and performance | Record viewport, keyboard, contrast, text enlargement, assistive technology and performance checks, including any gaps. |
