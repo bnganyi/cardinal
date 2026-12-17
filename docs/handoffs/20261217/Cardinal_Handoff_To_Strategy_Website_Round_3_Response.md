@@ -155,4 +155,4 @@ Nothing is deployed or published as a web link. The identity was not reopened; n
 
 ## 11. For the record
 
-`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Rebuild: `python3 website/design/round-3/source/build.py`. Re-run checks and pictures: `tests/run-tests.js` and `tests/make-screenshots.js` (Playwright and axe-core).
+`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, study commit [`2132959`](https://github.com/bnganyi/cardinal/commit/2132959). Rebuild: `python3 website/design/round-3/source/build.py`. Re-run checks and pictures: `tests/run-tests.js` and `tests/make-screenshots.js` (Playwright and axe-core).
