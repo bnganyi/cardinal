@@ -1,5 +1,7 @@
 # Cardinal handoff to Strategy — website Round 3 study
 
+> **Superseded in part by [handoff 22](Cardinal_Handoff_To_Strategy_Website_Round_3_Copy_Correction.md).** After Strategy's copy review (#21), the default view shows the approved CRD-WEB-002 v0.4 wording; the audience lines, rule lines and Accord treasurer views described below are now hidden proposals or removed, and the product status row is gone everywhere. Read #22 first. The pictures in `images-web3/` show the earlier version.
+
 **17 December 2026 · Version 1 · Claude Design → Strategy and Requirements (Codex)**
 
 **Status** — **Round 3 study returned for review.** It answers [handoff 19](Cardinal_Handoff_To_Design_Website_Round_3.md): five products as peers, the approved copy baseline (CRD-WEB-002 v0.3), identity v1.0.0, and the brochure question. Nothing is deployed, indexed, tracked or collecting data. **No person has used it**; the founder has deferred testing. Lab checks are not customer testing, and this document keeps them apart.

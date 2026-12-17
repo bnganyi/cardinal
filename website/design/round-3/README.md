@@ -1,31 +1,40 @@
 # Cardinal website: Round 3 study
 
-An internal, clickable design study. **Not a website.** Nothing is deployed, indexed, tracked or connected to any service. Product scope sentences come from the approved copy baseline (`docs/proposed/CRD-WEB-002`); every name, amount and customer in the examples is invented and labelled as simulated.
+An internal, clickable design study. **Not a website.** Nothing is deployed, indexed, tracked or connected to any service. Every name, amount and customer in the examples is invented and labelled as simulated.
 
-Round 3 answers handoff 19 (`docs/handoffs/20261217/Cardinal_Handoff_To_Design_Website_Round_3.md`). Round 2 stays unchanged in [`../round-2/`](../round-2/README.md) as the reviewed record.
+Round 3 answers handoff 19. It was corrected after Strategy's copy review (handoff 21): **the default view now carries the approved baseline wording (CRD-WEB-002 v0.4) and nothing else of substance; everything I proposed sits behind a switch.** Round 2 stays unchanged in [`../round-2/`](../round-2/README.md) as the reviewed record.
+
+## Two views
+
+| View | How to open | What you see |
+|---|---|---|
+| **Baseline (default)** | Open `index.html` | The approved wording. Optional examples are closed. No audience lines, no rule lines, no product status. |
+| **Proposals shown** | Open `index.html?view=proposals`, or **Study controls > Proposals > Shown** | The same pages plus every proposal, each with a purple "Proposed" label and a purple edge. |
+
+The comparison of both views with the baseline is in [`baseline-comparison.md`](baseline-comparison.md): what is word for word, what is altered, what is added, and every dynamic state, each with its reason and decision status.
 
 ## The question this round answers
 
-"How would you prevent this becoming just a beautifully formatted corporate brochure?" The answer is in the response handoff, section 1. In one line: each product page states **one rule a visitor can check** (a plain sentence, not a promise), and the page offers **one hands-on example** under the capability it supports. The working example is on **Trade**: a visitor tries to sell stock that is already committed to another customer, and the page refuses with the reason. The example is closed by default, so the page is complete without it.
+"How would you prevent this becoming just a beautifully formatted corporate brochure?" The answer is in the response handoff. In one line: the page offers one hands-on example under the capability it supports, closed by default; Trade has a working one (12 units, eight committed, deliver five). Standalone rule lines are only a proposal now: Strategy decided that the interaction, not a slogan, should demonstrate the point.
 
 ## Open it
 
-Open `index.html` in any browser. It is one self-contained file (about 200 KB) and makes no network request. Addresses (after the file name): `#home`, `#people`, `#accord`, `#connect`, `#trade`, `#procurement`, `#contact`, `#contact-people`, `#contact-accord`, `#contact-connect`, `#contact-trade`, `#contact-procurement`, `#privacy`.
+Open `index.html` in any browser. It is one self-contained file (about 207 KB) and makes no network request. Addresses (after the file name): `#home`, `#people`, `#accord`, `#connect`, `#trade`, `#procurement`, `#contact`, `#contact-people`, `#contact-accord`, `#contact-connect`, `#contact-trade`, `#contact-procurement`, `#privacy`.
 
-## What is on each page
+## What is on each page (baseline view)
 
-- **Home:** the tagline, the opening, five products as peers (one link each, underlined, with an arrow), About Cardinal, Talk to Cardinal.
-- **Each product page:** icon and title, category, headline, lead sentence, **"Ask about X"** directly after the lead, three facts (who it is for, status "In development", **a rule you can check**), the capability groups, direction blocks tagged "Direction" where they are not first delivery, one closing link, and links to the other four products.
-- **Trade (working example):** under the stock capability, "Try to sell stock that is already promised". Three boards: Stock, Delivery, Money. Three actions: counter sale, delivery, payment. Refusals explain themselves. "Start again" resets it. It is simulated and says so.
-- **Accord:** the earlier static example, "See how a contribution is recorded" (simulated; treasurer and member views).
-- **Contact:** topic select (General, People, Accord, Connect, Trade, Procurement), preselected from the page you came from. Simulated only; nothing is sent.
+- **Home:** tagline, opening, five products as peers (one link each, underlined, with an arrow), About Cardinal, Talk to Cardinal.
+- **Each product page:** icon and title, category, headline, lead, **Ask about X**, the capability groups (titles with their full stops, as in the baseline), "Where we're starting" and "Where we're headed" blocks on Accord and Connect, the closing sentence with an inline link, links to the other four products. **No product status anywhere.**
+- **Accord:** the optional disclosure "See how a contribution is recorded" shows the approved sentence word for word. The before / after illustration is a proposal.
+- **Trade:** the optional proof (12 units, eight committed; try the counter, deliver five, record a payment). The simulation's labels and messages are drafted for the study and listed in the comparison.
+- **Contact:** the approved fields and states. Extras (form hint, offline detail, the safe-retry promise, receipt extensions) are proposals.
 
 ## Study controls (the dark pill, bottom left)
 
-- **Layout:** Desktop, or **Phone, 390 px** (a frame, for looking at a phone layout on a desktop).
-- **Review notes ("Claims and evidence"):** outlines every claim on the page, coloured by its weakest status, and shows the evidence plan for the product. Statuses: **A** approved requirement, **S** simulated, **D** direction, **U** needs evidence, **P** placeholder.
-- **Examples:** closed (default) or open, for Accord and Trade.
-- **Rule line:** shown (default) or hidden, to compare.
+- **Layout:** Desktop, or **Phone, 390 px**.
+- **Review notes ("Claims and evidence"):** outlines every claim, says whether it is baseline copy, a proposal or an internal note, and gives the source, what is still needed and a fallback. Internal notes (ribbons, footer placeholder) show only here.
+- **Examples:** closed (default) or open.
+- **Proposals:** hidden (baseline, default) or shown.
 - **Contact outcome:** Succeeds, Fails, Delivery uncertain.
 - **Participant view:** hides every control; Escape brings them back.
 
@@ -33,10 +42,11 @@ Open `index.html` in any browser. It is one self-contained file (about 200 KB) a
 
 - `index.html`: the study (generated).
 - `source/page.html` and `source/build.py`: editable source and build (`python3 source/build.py`; needs the v1.0 brand library and the font files).
-- `tests/run-tests.js`: 84 lab checks (Playwright and axe-core); `tests/results.md` is its output. `tests/make-screenshots.js` regenerates `screenshots/`.
-- `screenshots/`: desktop, phone (390) and 320 px pictures.
+- `tests/run-tests.js`: 96 lab checks (Playwright and axe-core); `tests/results.md` is its output. It also runs the comparison below and fails if any visitor-facing line is neither approved copy nor a declared addition.
+- `tests/make-comparison.js`: builds `baseline-comparison.md` from CRD-WEB-002 and the built page. The declared additions and their reasons are in this file.
+- `tests/make-screenshots.js`: regenerates `screenshots/` (`base-` pictures are the baseline view, `prop-` pictures show proposals).
 - `comprehension-test.md`: the script for sessions with people, for when the founder schedules them.
 
 ## What the checks do and do not show
 
-The 84 checks run in headless Chromium on this one file. They cover reflow from 320 to 1440 px, 200% text, axe-core on every route and state, keyboard use of the whole Trade example and the form, the form states, the Trade rules (including a 400-action random run of the stock invariants), the claims register, identity fidelity and content hygiene. **No person has used this study**, no screen reader or other assistive technology has been tried, and no real phone or other browser has been used. Testing with people is deferred by the founder.
+The checks run in headless Chromium on this one file, in both views. They cover reflow from 320 to 1440 px, 200% text, axe-core on every route and state, keyboard use of the Trade example and the form, the form states, the Trade rules (including a 400-action random run of the stock invariants), the claims register, identity fidelity, content hygiene, the comparison with the baseline, and the absence of any product status. **No person has used this study**, no screen reader or other assistive technology has been tried, and no real phone or other browser has been used. Testing with people is deferred by the founder.

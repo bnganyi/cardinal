@@ -204,10 +204,10 @@ body.review .ribbon{display:block}.ribbon{display:none;background:#B54708;color:
 .facts{grid-template-columns:1fr}
 @container site (min-width:760px){.facts{grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr);gap:.75rem 2.5rem}}
 
-body[data-rl="off"] .f-rule{display:none}
 .dir{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
 .dir h2{font-size:clamp(1.375rem,3.6cqw,1.75rem);margin-bottom:1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
 .dir p{max-width:40rem}
+.sub2{display:block;font:600 .75rem/1.3 var(--sora);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
 .tag{display:inline-block;font:600 .6875rem/1 var(--sora);letter-spacing:.12em;text-transform:uppercase;border:1.5px solid var(--mid);padding:.35rem .6rem;border-radius:99px}
 .cover h2 .sub{display:block;font:600 .75rem/1.3 var(--sora);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
 .close{padding-block:clamp(2.5rem,6cqw,4rem);border-top:1px solid var(--line)}
@@ -254,9 +254,22 @@ body.review [data-claim][data-st="A"]{outline-color:#067647}body.review [data-cl
 body.review [data-claim][data-st="S"]{outline-color:#175CD3}body.review [data-claim][data-st="S"]::before{background:#175CD3}
 body.review [data-claim][data-st="D"]{outline-color:#5925DC}body.review [data-claim][data-st="D"]::before{background:#5925DC}
 body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-claim][data-st="P"]::before{background:#B42318}
+
+/* proposals switch (handoff 21): baseline wording is the default view */
+.pchip{display:none}
+body[data-proposals="on"] .pchip{display:inline-block;font:700 .625rem/1 var(--sora);letter-spacing:.1em;text-transform:uppercase;background:#F4F3FF;color:#5925DC;border:1px solid #5925DC;padding:.3rem .5rem;border-radius:99px;margin:0 .5rem .4rem 0;vertical-align:middle}
+body:not([data-proposals="on"]) .prop{display:none!important}
+body[data-proposals="on"] .prop{background:#F4F3FF;box-shadow:-4px 0 0 #5925DC}
+body[data-proposals="on"] div.prop,body[data-proposals="on"] p.prop{padding:.4rem .6rem .4rem .8rem;margin-left:4px}
+body:not(.review):not([data-proposals="on"]) .int{display:none!important}
+.seg.fl{display:flex;width:100%;max-width:34rem}.seg.fl button{flex:1;white-space:normal;line-height:1.25;padding:.6rem .8rem}
+.anote{max-width:40rem;margin:.9rem 0 .6rem}
+#review .kind{display:inline-block;font:700 .625rem/1 var(--sora);letter-spacing:.1em;text-transform:uppercase;padding:.25rem .45rem;border-radius:99px;margin-left:.4rem;border:1px solid #475467;color:#344054;background:#fff}
+#review .kind.P{border-color:#5925DC;color:#5925DC;background:#F4F3FF}
+#review .kind.I{border-style:dashed}
 </style>
 </head>
-<body data-rl="on">
+<body data-proposals="off">
 <a class="skip" href="#main">Skip to main content</a>
 <div class="stagewrap"><div class="frame"><div class="site" id="site">
 <header class="hdr"><div class="wrap">
@@ -308,15 +321,15 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Make the investment in your workforce count.</h1>
   <p class="lead" data-claim="PE1">A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. We&rsquo;re building Cardinal People to help employers improve productivity, control the cost of employment and spend less time on administration.</p>
   <a class="btn" href="#contact-people">Ask about People</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PE2">Employers, with their HR, finance and line managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PE4">A change in payroll cost is explained by approved inputs, and reviewed before the run is approved.</dd></div></dl>
+  <div class="prop"><span class="pchip">Proposed: audience line and rule line</span><dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PE2">Employers, with their HR, finance and line managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PE4">A change in payroll cost is explained by approved inputs, and reviewed before the run is approved.</dd></div></dl></div>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What People covers</h2>
   <ol class="groups">
-   <li data-claim="PE5"><h3>Get people ready to work</h3><p>Carry an accepted offer through onboarding, with clear responsibility for the tasks that can hold up a new starter.</p></li>
-   <li data-claim="PE6"><h3>Improve performance throughout the year</h3><p>Give managers and employees a way to agree goals, follow progress and act on development needs while there&rsquo;s still time to improve results.</p></li>
-   <li data-claim="PE7"><h3>See what&rsquo;s driving payroll costs</h3><p>Bring approved changes in terms, attendance and leave into the pay run. Review what changed before approval and help employees understand their payslips.</p></li>
-   <li data-claim="PE8"><h3>Reduce the work behind filing</h3><p>Reuse approved payroll figures to prepare Kenyan PAYE returns and statutory schedules. Check missing details, record the authority&rsquo;s response and keep corrections linked to the original return.</p></li>
+   <li data-claim="PE5"><h3>Get people ready to work.</h3><p>Carry an accepted offer through onboarding, with clear responsibility for the tasks that can hold up a new starter.</p></li>
+   <li data-claim="PE6"><h3>Improve performance throughout the year.</h3><p>Give managers and employees a way to agree goals, follow progress and act on development needs while there&rsquo;s still time to improve results.</p></li>
+   <li data-claim="PE7"><h3>See what&rsquo;s driving payroll costs.</h3><p>Bring approved changes in terms, attendance and leave into the pay run. Review what changed before approval and help employees understand their payslips.</p></li>
+   <li data-claim="PE8"><h3>Reduce the work behind filing.</h3><p>Reuse approved payroll figures to prepare Kenyan PAYE returns and statutory schedules. Check missing details, record the authority&rsquo;s response and keep corrections linked to the original return.</p></li>
   </ol>
  </div></div>
  <div class="close"><div class="wrap"><p>Tell us where your managers, HR or payroll team spend time they would like to get back. <a href="#contact-people">Ask about People</a></p></div></div>
@@ -332,37 +345,30 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">From pooled savings to shared financial infrastructure.</h1>
   <p class="lead" data-claim="AC1">We&rsquo;re building Accord for organisations that manage money on behalf of members and customers. Our first focus is the Kenyan chama. Our longer-term ambition is to bring shared financial infrastructure to savings groups, credit unions and microfinance institutions.</p>
   <a class="btn" href="#contact-accord">Ask about Accord</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="AC2">Chamas and investment groups first, with credit unions and microfinance institutions as the longer-term direction</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="AC4">A payment that cannot be identified is never applied to a member&rsquo;s balance.</dd></div></dl>
+  <div class="prop"><span class="pchip">Proposed: audience line and rule line</span><dl class="facts"><div><dt>Who it is for</dt><dd data-claim="AC2">Chamas and investment groups first, with credit unions and microfinance institutions as the longer-term direction</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="AC4">A payment that cannot be identified is never applied to a member&rsquo;s balance.</dd></div></dl></div>
  </div>
  <div class="cover"><div class="wrap">
   <h2><span class="sub">Where we&rsquo;re starting</span>Chamas and investment groups</h2>
   <ol class="groups">
-   <li data-claim="AC5"><h3>Govern the group</h3><p>Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions.</p></li>
-   <li data-claim="AC6"><h3>Account to members</h3><p>Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need.</p></li>
-   <li data-claim="AC7"><h3>Manage investments together</h3><p>Follow a decision from the members&rsquo; approval through funding and acquisition. Keep supporting documents and members&rsquo; applicable interests alongside the investment.</p></li>
+   <li data-claim="AC5"><h3>Govern the group.</h3><p>Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions.</p></li>
+   <li data-claim="AC6"><h3>Account to members.</h3><p>Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need.</p></li>
+   <li data-claim="AC7"><h3>Manage investments together.</h3><p>Follow a decision from the members&rsquo; approval through funding and acquisition. Keep supporting documents and members&rsquo; applicable interests alongside the investment.</p></li>
   </ol>
  </div></div>
  <div class="demo"><div class="wrap">
   <button class="dbtn" id="a-btn" data-disc="a" aria-expanded="false" aria-controls="d-a" type="button">See how a contribution is recorded <span class="chev" aria-hidden="true"></span></button>
   <div class="dpanel" id="d-a" hidden data-claim="AC8">
    <p><span class="samp">Simulated example</span> <span style="font-size:.875rem;color:var(--mut)">Invented members and amounts. Not an Accord screen.</span></p>
-   <div class="seg" role="group" aria-label="View"><button type="button" aria-pressed="true" data-view="member">Member A&rsquo;s view</button><button type="button" aria-pressed="false" data-view="treasurer">Treasurer&rsquo;s view</button></div>
-   <div id="dv-member">
-    <ul class="nums"><li><span>Contribution due</span><b>KES 5,000</b></li><li><span>Payment received and confirmed</span><b>KES 3,000</b></li><li class="hl"><span>Still outstanding</span><b>KES 2,000</b></li></ul>
-    <p><b>Where the KES 3,000 went</b></p>
-    <ol class="trail"><li>Received through the payment provider.</li><li>Identified as Member A&rsquo;s, and confirmed.</li><li>Applied to this contribution.</li></ol>
-   </div>
-   <div id="dv-treasurer" hidden>
-    <table class="rows"><caption class="vh">Receipts</caption><thead><tr><th scope="col">Receipt</th><th scope="col">Status</th><th scope="col">Effect on balances</th></tr></thead><tbody>
-     <tr><td data-l="Receipt">KES 3,000, reference matches Member A</td><td data-l="Status"><span class="pill ok">Confirmed</span></td><td data-l="Effect">Applied to Member A&rsquo;s contribution. KES 2,000 still due.</td></tr>
-     <tr><td data-l="Receipt">KES 3,000, no member reference</td><td data-l="Status"><span class="pill hold">Needs review</span></td><td data-l="Effect">Stays separate from every member&rsquo;s balance until it is identified.</td></tr>
-    </tbody></table>
-    <p style="margin-top:.9rem;font-size:.9rem;color:var(--mut)">The treasurer sees every receipt. Each member sees their own position and statement.</p>
+   <p class="anote">A member owes KES 5,000. The group receives KES 3,000. Until the payment is identified it stays separate from the member&rsquo;s balance. Once confirmed and allocated, KES 2,000 remains due.</p>
+   <div class="prop" data-claim="AC8p"><span class="pchip">Proposed illustration</span>
+    <div class="seg fl" role="group" aria-label="Stage"><button type="button" aria-pressed="true" data-stage="before">Before identification</button><button type="button" aria-pressed="false" data-stage="after">After confirmation and allocation</button></div>
+    <div id="ds-before"><ul class="nums"><li><span>Contribution due</span><b>KES 5,000</b></li><li><span>Received, not yet identified</span><b>KES 3,000</b></li><li class="hl"><span>Outstanding on the member&rsquo;s balance</span><b>KES 5,000</b></li></ul><p>The KES 3,000 stays separate from the member&rsquo;s balance until it is identified.</p></div>
+    <div id="ds-after" hidden><ul class="nums"><li><span>Contribution due</span><b>KES 5,000</b></li><li><span>Confirmed and allocated</span><b>KES 3,000</b></li><li class="hl"><span>Outstanding on the member&rsquo;s balance</span><b>KES 2,000</b></li></ul></div>
    </div>
   </div>
  </div></div>
  <div class="dir"><div class="wrap">
-  <h2><span class="tag">Direction</span><span><span class="sr">Where we&rsquo;re headed: </span>Shared financial infrastructure</span></h2>
+  <h2><span class="tag prop">Direction</span><span><span class="sub2">Where we&rsquo;re headed &middot;</span> Shared financial infrastructure</span></h2>
   <p data-claim="AC9">Our ambition is to give lenders and member-owned institutions access to shared core banking technology while each retains control of its own records. That means supporting the life of a loan, maintaining individual accounts and institutional books, and preparing regulatory reports from the transactions behind them.</p>
  </div></div>
  <div class="close"><div class="wrap"><p>Tell us about your group or institution and the people you serve. <a href="#contact-accord">Ask about Accord</a></p></div></div>
@@ -378,20 +384,20 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">One place to manage the work behind every payment.</h1>
   <p class="lead" data-claim="CN1">Every new payment channel can add another integration, another statement and another queue of exceptions. We&rsquo;re building Connect so finance teams can oversee payments across providers and software teams can connect new applications without starting over each time.</p>
   <a class="btn" href="#contact-connect">Ask about Connect</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="CN2">Finance and operations teams, and teams building business applications</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="CN4">A repeated notification never produces a second receipt.</dd></div></dl>
+  <div class="prop"><span class="pchip">Proposed: audience line and rule line</span><dl class="facts"><div><dt>Who it is for</dt><dd data-claim="CN2">Finance and operations teams, and teams building business applications</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="CN4">A repeated notification never produces a second receipt.</dd></div></dl></div>
  </div>
  <div class="cover"><div class="wrap">
   <h2><span class="sub">Where we&rsquo;re starting</span>M-Pesa collections</h2>
   <ol class="groups">
-   <li data-claim="CN5"><h3>Verify the payment</h3><p>Check incoming transaction records against the provider&rsquo;s evidence and recognise repeat notifications.</p></li>
-   <li data-claim="CN6"><h3>Investigate differences</h3><p>Bring missing references and conflicting amounts to the people who can resolve them.</p></li>
-   <li data-claim="CN7"><h3>Close the loop</h3><p>Reconcile against provider statements and follow confirmed payment information into the receiving application.</p></li>
+   <li data-claim="CN5"><h3>Verify the payment.</h3><p>Check incoming transaction records against the provider&rsquo;s evidence and recognise repeat notifications.</p></li>
+   <li data-claim="CN6"><h3>Investigate differences.</h3><p>Bring missing references and conflicting amounts to the people who can resolve them.</p></li>
+   <li data-claim="CN7"><h3>Close the loop.</h3><p>Reconcile against provider statements and follow confirmed payment information into the receiving application.</p></li>
   </ol>
   <div class="vis" data-claim="CN8"><h3>Who does what</h3>
    <ol class="flow"><li class="prov"><b>Your provider</b><span>Handles the funds.</span></li><li class="mid"><b>Connect</b><span>Verifies and reconciles transaction records.</span></li><li><b>Your application</b><span>Applies the payment to the right obligation.</span></li></ol></div>
  </div></div>
  <div class="dir"><div class="wrap">
-  <h2><span class="tag">Direction</span><span><span class="sr">Where we&rsquo;re headed: </span>More channels and applications</span></h2>
+  <h2><span class="tag prop">Direction</span><span><span class="sub2">Where we&rsquo;re headed &middot;</span> More channels and applications</span></h2>
   <p data-claim="CN9">The same hub could serve a group collecting contributions, a merchant taking payment for an order and a finance team reconciling several providers. Our aim is to give each organisation a consistent way to follow a transaction across those systems.</p>
  </div></div>
  <div class="close"><div class="wrap"><p>Tell us how you receive payments and where your team needs the records to go. <a href="#contact-connect">Ask about Connect</a></p></div></div>
@@ -407,34 +413,34 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Know what you can promise. Deliver what you&rsquo;ve sold.</h1>
   <p class="lead" data-claim="TR1">When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. We&rsquo;re building Cardinal Trade to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.</p>
   <a class="btn" href="#contact-trade">Ask about Trade</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="TR2">Retailers and distributors: owners, branch managers, sales, stores and finance</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="TR4">Stock committed to an order is not offered to another customer.</dd></div></dl>
+  <div class="prop"><span class="pchip">Proposed: audience line and rule line</span><dl class="facts"><div><dt>Who it is for</dt><dd data-claim="TR2">Retailers and distributors: owners, branch managers, sales, stores and finance</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="TR4">Stock committed to an order is not offered to another customer.</dd></div></dl></div>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What Trade covers</h2>
   <ol class="groups">
-   <li data-claim="TR5"><h3>Sell across the counter and on account</h3><p>Complete a walk-in sale or prepare a wholesale quotation with quantities and delivery dates the business can honour.</p></li>
-   <li data-claim="TR6"><h3>Plan around available stock</h3><p>See what is on hand, what is committed and what can still be offered to another customer.</p></li>
-   <li data-claim="TR7"><h3>Follow each delivery through to payment</h3><p>Track orders delivered in parts, returns, invoices, credit notes and the balance still collectible.</p></li>
-   <li data-claim="TR8"><h3>Close the day with fewer loose ends</h3><p>Reconcile the till and follow up on fiscal documents that need correction or confirmation.</p></li>
+   <li data-claim="TR5"><h3>Sell across the counter and on account.</h3><p>Complete a walk-in sale or prepare a wholesale quotation with quantities and delivery dates the business can honour.</p></li>
+   <li data-claim="TR6"><h3>Plan around available stock.</h3><p>See what is on hand, what is committed and what can still be offered to another customer.</p></li>
+   <li data-claim="TR7"><h3>Follow each delivery through to payment.</h3><p>Track orders delivered in parts, returns, invoices, credit notes and the balance still collectible.</p></li>
+   <li data-claim="TR8"><h3>Close the day with fewer loose ends.</h3><p>Reconcile the till and follow up on fiscal documents that need correction or confirmation.</p></li>
   </ol>
  </div></div>
  <div class="demo"><div class="wrap">
   <button class="dbtn" id="t-btn" data-disc="t" aria-expanded="false" aria-controls="d-t" type="button">Try it: what can the counter still sell? <span class="chev" aria-hidden="true"></span></button>
   <div class="dpanel" id="d-t" hidden data-claim="TR9">
-   <p><span class="samp">Simulated example</span> <span style="font-size:.875rem;color:var(--mut)">A fictional parts merchant. Invented stock, prices and customer. Not a Trade screen.</span></p>
-   <p class="tnote">A distributor has 12 cases on hand. A wholesale customer has an order for 8, so those are committed. The counter and the warehouse both draw on the same shelf. Try to sell, deliver and collect, in any order.</p>
+   <p><span class="samp">Simulated example</span> <span style="font-size:.875rem;color:var(--mut)">A fictional distributor. Invented stock, prices and customer. Not a Trade screen.</span></p>
+   <p class="tnote">A distributor has 12 units, eight committed to a wholesale order. Use the counter, the warehouse and the till in any order.</p>
    <div class="tboard">
     <section class="tgrp" aria-labelledby="tg1"><h4 id="tg1">Stock</h4><dl><div><dt>On hand</dt><dd id="v-on">12</dd></div><div><dt>Committed to the order</dt><dd id="v-res">8</dd></div><div class="hl"><dt>Available to the counter</dt><dd id="v-av">4</dd></div></dl></section>
     <section class="tgrp" aria-labelledby="tg2"><h4 id="tg2">Delivery</h4><dl><div><dt>Ordered</dt><dd id="v-ord">8</dd></div><div><dt>Delivered</dt><dd id="v-del">0</dd></div><div class="hl"><dt>Still to deliver</dt><dd id="v-open">8</dd></div></dl></section>
-    <section class="tgrp" aria-labelledby="tg3"><h4 id="tg3">Money (KES 1,000 a case)</h4><dl><div><dt>Invoiced</dt><dd id="v-inv">0</dd></div><div><dt>Paid</dt><dd id="v-paid">0</dd></div><div class="hl"><dt>To collect</dt><dd id="v-due">0</dd></div></dl></section>
+    <section class="tgrp" aria-labelledby="tg3"><h4 id="tg3">Money <span class="prop">(<span class="pchip">Proposed price</span>KES 1,000 a unit)</span></h4><dl><div><dt>Invoiced</dt><dd id="v-inv">0</dd></div><div><dt>Paid</dt><dd id="v-paid">0</dd></div><div class="hl"><dt>To collect</dt><dd id="v-due">0</dd></div></dl></section>
    </div>
    <div class="tact">
-    <div class="tcard"><h4>At the counter</h4><p>A walk-in customer asks for some cases.</p><div class="ctl"><label for="t-q">Cases</label><input id="t-q" type="number" inputmode="numeric" min="1" max="12" value="6"><button class="btn" type="button" id="t-sell">Try to sell</button></div></div>
-    <div class="tcard"><h4>Deliver to the wholesale customer</h4><p>Send part of the order from the warehouse.</p><div class="ctl"><label for="t-d">Cases</label><input id="t-d" type="number" inputmode="numeric" min="1" max="8" value="5"><button class="btn" type="button" id="t-del">Record delivery</button></div></div>
+    <div class="tcard"><h4>At the counter</h4><p>A walk-in customer asks for some units.</p><div class="ctl"><label for="t-q">Units</label><input id="t-q" type="number" inputmode="numeric" min="1" max="12" value="6"><button class="btn" type="button" id="t-sell">Try to sell</button></div></div>
+    <div class="tcard"><h4>Deliver to the wholesale customer</h4><p>Send part of the order from the warehouse.</p><div class="ctl"><label for="t-d">Units</label><input id="t-d" type="number" inputmode="numeric" min="1" max="8" value="5"><button class="btn" type="button" id="t-del">Record delivery</button></div></div>
     <div class="tcard"><h4>Customer pays</h4><p>Record money received against the invoice.</p><div class="ctl"><label for="t-p">KES</label><input id="t-p" type="number" inputmode="numeric" min="500" step="500" value="2500"><button class="btn" type="button" id="t-pay">Record payment</button></div></div>
    </div>
-   <p class="tmsg" id="t-msg" role="status" aria-live="polite" tabindex="-1"><b>Start here.</b> Try to sell 6 cases at the counter and see what happens.</p>
-   <div class="tfoot"><div><h4>What has happened</h4><ol class="tlog" id="t-log"><li>12 cases on hand. 8 are committed to a wholesale order.</li></ol></div><button class="btn sec" type="button" id="t-reset">Start again</button></div>
+   <p class="tmsg" id="t-msg" role="status" aria-live="polite" tabindex="-1"><b>Start here.</b> Try to sell 6 units at the counter and see what happens.</p>
+   <div class="tfoot"><div><h4>What has happened</h4><ol class="tlog" id="t-log"><li>12 units on hand. 8 are committed to a wholesale order.</li></ol></div><button class="btn sec" type="button" id="t-reset">Start again</button></div>
   </div>
  </div></div>
  <div class="close"><div class="wrap"><p>Tell us how your customers buy and where stock, deliveries or collections are hardest to manage. <a href="#contact-trade">Ask about Trade</a></p></div></div>
@@ -450,15 +456,15 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
   <h1 tabindex="-1">Keep the award decision connected to what the supplier delivers.</h1>
   <p class="lead" data-claim="PR1">A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. We&rsquo;re building Cardinal Procurement to carry that knowledge from the original request through tendering, evaluation and award into contract management.</p>
   <a class="btn" href="#contact-procurement">Ask about Procurement</a>
-  <dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PR2">Procurement teams and committees, requesting departments and contract managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PR4">An award is recorded against the published criteria, with the evidence considered and who approved it.</dd></div></dl>
+  <div class="prop"><span class="pchip">Proposed: audience line and rule line</span><dl class="facts"><div><dt>Who it is for</dt><dd data-claim="PR2">Procurement teams and committees, requesting departments and contract managers</dd></div><div class="f-rule"><dt>A rule you can check</dt><dd data-claim="PR4">An award is recorded against the published criteria, with the evidence considered and who approved it.</dd></div></dl></div>
  </div>
  <div class="cover"><div class="wrap">
   <h2>What Procurement covers</h2>
   <ol class="groups">
-   <li data-claim="PR5"><h3>Define the need</h3><p>Bring requirements, budgets and approvals together before inviting bids.</p></li>
-   <li data-claim="PR6"><h3>Run the tender</h3><p>Keep suppliers&rsquo; submissions, clarifications and opening records with the terms of the competition.</p></li>
-   <li data-claim="PR7"><h3>Explain the award</h3><p>Record how evaluators applied the published criteria, the evidence they considered and who approved the outcome.</p></li>
-   <li data-claim="PR8"><h3>Carry commitments forward</h3><p>Give contract managers a record of agreed deliverables and responsibilities. Preserve the supporting documents for oversight and reporting.</p></li>
+   <li data-claim="PR5"><h3>Define the need.</h3><p>Bring requirements, budgets and approvals together before inviting bids.</p></li>
+   <li data-claim="PR6"><h3>Run the tender.</h3><p>Keep suppliers&rsquo; submissions, clarifications and opening records with the terms of the competition.</p></li>
+   <li data-claim="PR7"><h3>Explain the award.</h3><p>Record how evaluators applied the published criteria, the evidence they considered and who approved the outcome.</p></li>
+   <li data-claim="PR8"><h3>Carry commitments forward.</h3><p>Give contract managers a record of agreed deliverables and responsibilities. Preserve the supporting documents for oversight and reporting.</p></li>
   </ol>
  </div></div>
  <div class="close"><div class="wrap"><p>Tell us how your organisation buys and what your teams need to manage after award. <a href="#contact-procurement">Ask about Procurement</a></p></div></div>
@@ -479,7 +485,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
    <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" aria-describedby="e-name" required><div id="e-name"></div></div>
    <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email" required><div id="e-email"></div></div>
    <div class="fld"><label for="f-org">Organisation or group <span class="opt">(optional)</span></label><input id="f-org" name="org" autocomplete="organization"></div>
-   <div class="fld"><label for="f-msg">Message</label><textarea id="f-msg" name="message" aria-describedby="h-msg e-msg" required></textarea><p class="hint" id="h-msg">A few sentences is enough.</p><div id="e-msg"></div></div>
+   <div class="fld"><label for="f-msg">Message</label><textarea id="f-msg" name="message" aria-describedby="h-msg e-msg" required></textarea><p class="hint prop" id="h-msg"><span class="pchip">Proposed</span>A few sentences is enough.</p><div id="e-msg"></div></div>
    <p class="avoid" id="avoid" data-claim="CT2">Please leave out personal identification numbers, payroll details and payment references. <a href="#privacy">How we use your information</a>.</p>
    <div class="actions"><button class="btn" id="send" type="submit">Send enquiry</button></div>
    <p class="vh" id="live" role="status"></p>
@@ -497,7 +503,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
 <footer class="ftr"><div class="wrap">
  <a class="logo" href="#home" aria-label="Cardinal, home">{{WORDMARK}}</a>
  <nav aria-label="Footer"><ul><li><a href="#products">Products</a></li><li><a href="#company">Company</a></li><li><a href="#contact">Contact</a></li><li><a href="#privacy">Privacy</a></li></ul></nav>
- <p class="ph" data-claim="H08">[Registered company name, address and contact details to be verified and inserted by Strategy before any public use.]</p>
+ <p class="ph int" data-claim="H08">[Registered company name, address and contact details to be verified and inserted by Strategy before any public use.]</p>
 </div></footer>
 </div></div></div>
 
@@ -506,7 +512,7 @@ body.review [data-claim][data-st="P"]{outline-color:#B42318}body.review [data-cl
  <div class="row"><span>Layout</span><div class="grp"><button type="button" data-layout="desktop" aria-pressed="true">Desktop</button><button type="button" data-layout="phone" aria-pressed="false">Phone, 390 px</button></div></div>
  <div class="row"><span>Review notes</span><div class="grp"><button type="button" id="b-review" aria-pressed="false">Claims and evidence</button></div></div>
  <div class="row"><span>Examples (Accord, Trade)</span><div class="grp"><button type="button" data-demo="closed" aria-pressed="true">Closed</button><button type="button" data-demo="open" aria-pressed="false">Open</button></div></div>
- <div class="row"><span>Rule line on product pages</span><div class="grp"><button type="button" data-opt="rl" data-val="on" aria-pressed="true">Shown</button><button type="button" data-opt="rl" data-val="off" aria-pressed="false">Hidden</button></div></div>
+ <div class="row"><span>Proposals (not approved copy)</span><div class="grp"><button type="button" data-opt="proposals" data-val="off" aria-pressed="true">Hidden: baseline</button><button type="button" data-opt="proposals" data-val="on" aria-pressed="false">Shown</button></div></div>
  <div class="row"><label for="s-out"><span>Contact outcome</span></label><select id="s-out"><option value="ok">Succeeds</option><option value="fail">Fails: not sent</option><option value="unk">Delivery uncertain</option></select></div>
  <div class="row"><span>Participant view</span><div class="grp"><button type="button" id="b-part">Hide controls</button></div></div>
  <p>Study prototype. Sample content. Press Escape to bring the controls back from participant view.</p>
@@ -522,6 +528,9 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
    Status: A approved requirement covers it; S simulated in this study; D direction (ambition, not current scope);
            U no approved evidence read yet; P placeholder. Sources are documents in the product repositories. */
 var ST={A:'Approved requirement',S:'Simulated',D:'Direction',U:'Needs evidence',P:'Placeholder'};
+var PROPOSED={PE2:1,PE4:1,AC2:1,AC4:1,CN2:1,CN4:1,TR2:1,TR4:1,PR2:1,PR4:1,AC8p:1,TR9:1,CT4:1},INTERNAL={H08:1};
+function kind(id){return INTERNAL[id]?'I':PROPOSED[id]?'P':'B'}
+var KN={B:'Baseline copy',P:'Proposal',I:'Internal'};
 var CL=[];function C(id,page,st,text,src,need,fb){CL.push({id:id,page:page,st:st,text:text,src:src,need:need,fb:fb})}
 
 C('H01','home','D','Opening: Cardinal is building enterprise software for Africa; size of organisation should not limit the quality of systems.','CRD-MSG-001 v0.3 section 2 (vision, category, first market). Founder-approved wording.','Founder confirms origin and "for Africa" as ambition. First market is Kenya; geography follows verified localisation.','"Cardinal is building enterprise software in Kenya."');
@@ -549,7 +558,8 @@ C('AC4','accord','A','Rule: a payment that cannot be identified is never applied
 C('AC5','accord','A','Govern the group: membership, rules, authority, history of decisions for a new committee.','CHM BRSD 001 v1.16 section 1.1 ("change officials, recover accounts, leave the service or close a cycle without losing financial history"); MEM 01.','None beyond release status.','Keep.');
 C('AC6','accord','A','Account to members: contributions, savings and welfare kept distinct; personal statement; authorised officials get reports.','BRSD v1.16 section 1.1 and UX 01 (member home), section on IAM/permissions (member sees own details and permitted summaries; all three officials can read the full individual financial position), RPT 01\u201303.','Accord owner confirms the member statement.','Keep.');
 C('AC7','accord','A','Manage investments together: members\u2019 approval, funding and acquisition; supporting documents and members\u2019 applicable interests with the investment.','BRSD v1.16 INV 07/10 (P1a: land bought from verified, unrestricted group cash under an approved mandate; cost attribution); INV 001 (a member\u2019s amount is recorded original cost, "not a title percentage, market value, unit balance").','Never imply that contributing confers title. Land is one illustration; wider assets are later phases.','"Keep supporting documents and each member\u2019s recorded contribution with the investment."');
-C('AC8','accord','S','Example: member owes KES 5,000; KES 3,000 confirmed and applied; KES 2,000 still due; an unidentified KES 3,000 receipt stays separate. Treasurer and member views.','Sequence from CRD-WEB-001 section 4 and Round 2. Behaviour consistent with CON 05 and PAY 05. Invented members and amounts.','Accord owner verifies sequence, labels and permissions (CRD-WEB-001).','Label the whole sequence as a concept, or remove it.');
+C('AC8','accord','S','Optional disclosure: the CRD-WEB-002 sentence, word for word. A member owes KES 5,000; the group receives KES 3,000; until identified it stays separate from the member\u2019s balance; once confirmed and allocated KES 2,000 remains due.','CRD-WEB-002 v0.4 optional disclosure. Behaviour consistent with CHM BRSD 001 v1.16 CON 05 and PAY 05. Invented members and amounts.','Accord owner verifies the sentence against a real screen.','Keep the sentence, labelled as a concept.');
+C('AC8p','accord','S','Proposed illustration: before identification KES 5,000 is outstanding while KES 3,000 is received and not yet identified; after confirmation and allocation KES 2,000 is outstanding.','Handoff 21 correction of the Round 3 example. CRD-WEB-002 disclosure sentence; CHM BRSD 001 v1.16 CON 05 (unidentified money remains in suspense) and PAY 05.','Accord owner verifies the two stages and their labels. Founder approval of any added wording.','Remove the illustration; keep the sentence.');
 C('AC9','accord','D','Direction: shared core banking for lenders and member-owned institutions; loans, accounts, institutional books, regulatory reports; each keeps its own records.','CRD-MSG-002 section 2 institutional rows (Tanzania, Liberia references). Not in BRSD v1.16.','An institutional requirements document. Shared software must never imply pooled money, shared books or a banking role for Cardinal.','Remove the section.');
 C('CN1','connect','D','Lede: each new channel adds an integration, a statement and a queue of exceptions; finance oversees payments across providers; software teams connect new applications without starting over.','CRD-MSG-002 section 3. "Across providers" and "new applications" go beyond the first delivery in MPS 001 section 2.','Connect owner scopes further channels and applications.','"Connect verifies and reconciles M-Pesa collections for Accord."');
 C('CN2','connect','D','Audience: finance and operations teams, and teams building business applications.','CRD-MSG-002 section 3 (buyer).','Connect owner confirms.','"For finance teams."');
@@ -566,7 +576,7 @@ C('TR5','trade','A','Sell across the counter and on account: walk-in sale; whole
 C('TR6','trade','A','Plan around available stock: on hand, committed, still offerable.','SFC-006, SFC-007.','Release status.','Keep.');
 C('TR7','trade','A','Follow each delivery through to payment: partial delivery, returns, invoices, credit notes, balance collectible.','SFC-008 (partial dispatch), SFC-009 (billing), SFC-012 (allocate receipts, explain balances), SFC-014 (return, credit, refund); worked fixture W2.','Release status.','Keep.');
 C('TR8','trade','A','Close the day: reconcile the till; follow up on fiscal documents needing correction or confirmation.','SFC 001 v0.10 T11 (till close), SFC-009 (fiscal identity and responses; accepted, rejected and unknown outcomes).','Fiscal integration environment unverified (SFC-009 says demonstrate it in the selected environment). No authority integration or compliance claim.','"Reconcile the till."');
-C('TR9','trade','S','Working example: 12 cases on hand, 8 committed to a wholesale order; counter sale, partial delivery and part payment at KES 1,000 a case.','Scenario from CRD-WEB-001 section 4; money fixture from SFC 001 W2 (KES 1,000 a case, receipt KES 2,500). Stock rule from SFC-006/007. All records invented.','Trade owner verifies labels (the product says "reservation"), the sequence, and what happens if a counter sale asks for reserved stock.','Label the whole sequence as a concept, or remove it.');
+C('TR9','trade','S','Proposed working example: 12 units on hand, 8 committed to a wholesale order; counter sale, partial delivery and part payment at an invented KES 1,000 a unit.','Scenario from CRD-WEB-001 section 4; money fixture from SFC 001 W2 (KES 1,000 a unit, receipt KES 2,500). Stock rule from SFC-006/007. All records invented.','Trade owner verifies labels (the product says "reservation"), the sequence, and what happens if a counter sale asks for reserved stock.','Label the whole sequence as a concept, or remove it.');
 C('PR1','procurement','U','Lede: explain why a supplier was chosen; contract managers know what was promised; carry knowledge from request through tender, evaluation and award into contract management.','CRD-MSG-002 section 5. KenTender README only, "lower evidence confidence".','Current specifications for tender, evaluation, award and contract; which stages exist today.','"Cardinal Procurement is for procurement teams."');
 C('PR2','procurement','D','Audience: procurement teams and committees, requesting departments, contract managers.','CRD-MSG-002 section 5.','Product owner confirms.','"For procurement teams."');
 C('PR4','procurement','U','Rule: an award is recorded against the published criteria, with the evidence considered and who approved it.','CRD-WEB-002 wording only. No approved requirement read.','The evaluation and award requirement, and a screen.','Hide the rule line on this page.');
@@ -577,12 +587,13 @@ C('PR8','procurement','D','Carry commitments forward: agreed deliverables and re
 C('CT1','contact','A','Form: topic preselected from the page, name, email, optional organisation, message; no attachments, phone, payroll or payment references.','CRD-WEB-001 WEB-10.','Server-side validation, monitored destination, backup owner (WEB-12).','Do not switch the form on without them.');
 C('CT2','contact','P','Avoid list and the privacy link.','CRD-WEB-001 WEB-10/12. The notice does not exist yet.','Strategy writes the notice and checks it against the implemented flow.','Do not switch the form on without it.');
 C('CT3','contact','S','Everything on the page is simulated. Nothing is sent, stored or tracked. "Reply by email" appears in the confirmation only because CRD-WEB-002 specifies it.','CRD-WEB-002 enquiry states; CRD-WEB-001 WEB-11 (never claim a reply time without an agreed commitment).','Verified email follow-up before the confirmed state is used for real.','Remove "reply by email".');
+C('CT4','contact','U','Proposed customer-facing additions to the enquiry states: form hint ("A few sentences is enough"), "Nothing you typed has been lost", offline detail, the safe-retry promise, the topic line and "not a booked appointment or a place on any programme" in the receipt, and the recognised-earlier-attempt sentence.','Not in CRD-WEB-002 v0.4. CRD-WEB-001 WEB-11 (never claim a reply time without an agreed commitment).','Strategy decides each addition. The safe-retry promise and the recognised-attempt sentence need a verified idempotent receiving side.','Remove every addition; keep the approved states.');
 /* ---------- evidence plans (review notes) ---------- */
 var PLAN={
  people:{best:'Compare two payroll summaries: a KES 20,000 rise in gross pay explained by a KES 15,000 new-starter amount and KES 5,000 overtime, each linked to its record, with a missing approval flagged. Or: a late adjustment flowing into a corrected return, with the external filing step labelled (CRD-WEB-001, CRD-MSG-002).',have:'Approved requirements KPR v0.2, HOR v0.2, PMR v0.1. An approved design prototype of 62 screens (DX-0.9, synthetic records, still using the Midas name).',need:'People team: which DX-0.9 screens show the variance and return steps; permission to publish re-skinned captures; anonymised synthetic records; confirmation of release scope (SCP 001 says payroll scope and country are a separate decision).'},
- accord:{best:'The built example (a contribution recorded) is the strongest and cheapest. Next: the same event from two roles with a denied-access case (CRD-MSG-001 accountability test).',have:'Approved CHM BRSD v1.16; an approved design prototype.',need:'Accord owner: verify the sequence, labels and permissions; confirm the member statement screen; confirm what the institutional direction rests on.'},
+ accord:{best:'The approved disclosure (a contribution recorded) is the strongest and cheapest. The proposed illustration adds the two stages, before identification and after confirmation and allocation. Next, with the Accord team: the same event from two roles, once their access rules are verified (CRD-MSG-001 accountability test).',have:'Approved CHM BRSD v1.16; an approved design prototype.',need:'Accord owner: verify the sequence, labels and permissions; confirm the member statement screen; confirm what the institutional direction rests on.'},
  connect:{best:'Send the same provider notification twice and show one receipt, then remove the member reference and show it held for investigation. This is the rule line, made tangible.',have:'MPS 001 v0.10; the Payments\u2013Accord interface contract; a build kit whose first handoff uses a synthetic KES 2,200 receipt. I found no interface design in the repositories I can read.',need:'Connect team: a synthetic run with evidence, or a design of the investigation view. Live-use gates stay open.'},
- trade:{best:'Built in this study: reserve, sell, deliver and collect against one shelf of 12 cases. A visitor can try to sell committed stock and see the answer.',have:'Approved SFC 001 v0.10 and its worked fixtures; an approved design export DX-T1 with 46 screens ("Proposed" status lines, Midas name).',need:'Trade owner: verify labels and sequence; confirm counter versus reservation behaviour; fiscal handling before any claim.'},
+ trade:{best:'Built in this study: reserve, sell, deliver and collect against one shelf of 12 units. A visitor can try to sell committed stock and see the answer.',have:'Approved SFC 001 v0.10 and its worked fixtures; an approved design export DX-T1 with 46 screens ("Proposed" status lines, Midas name).',need:'Trade owner: verify labels and sequence; confirm counter versus reservation behaviour; fiscal handling before any claim.'},
  procurement:{best:'Follow one published criterion through a fictional evaluation to the award and the resulting milestone; keep confidential bids role-limited (CRD-WEB-001 section 4).',have:'The KenTender README and programme direction only (lower evidence confidence).',need:'Procurement team: current tender, evaluation, award and contract specifications; which stages exist; one fictional award reconstruction; confirmation of the contract stage.'}
 };
 /* ---------- routing ---------- */
@@ -600,13 +611,13 @@ window.addEventListener('hashchange',show);
 /* ---------- optional examples (closed by default) ---------- */
 function setDisc(id,open){var b=$('[data-disc="'+id+'"]'),p=$('#d-'+id);if(!b)return;b.setAttribute('aria-expanded',String(open));p.hidden=!open}
 $$('[data-disc]').forEach(function(b){b.addEventListener('click',function(){setDisc(b.dataset.disc,b.getAttribute('aria-expanded')!=='true')})});
-$$('[data-view]').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.view;$$('[data-view]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});$('#dv-member').hidden=v!=='member';$('#dv-treasurer').hidden=v!=='treasurer'})});
+$$('[data-stage]').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.stage;$$('[data-stage]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});$('#ds-before').hidden=v!=='before';$('#ds-after').hidden=v!=='after'})});
 function setDemos(open){setDisc('a',open);setDisc('t',open);$$('[data-demo]').forEach(function(b){b.setAttribute('aria-pressed',String((b.dataset.demo==='open')===open))})}
 $$('[data-demo]').forEach(function(b){b.addEventListener('click',function(){var open=b.dataset.demo==='open';setDemos(open);if(open&&cur!=='accord'&&cur!=='trade')location.hash='#trade'})});
 /* ---------- Trade example: one shelf, three separate facts ---------- */
 var T,price=1000;
 function money(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
-function tInit(){T={on:12,res:8,ord:8,del:0,paid:0,log:['12 cases on hand. 8 are committed to a wholesale order.']}}
+function tInit(){T={on:12,res:8,ord:8,del:0,paid:0,log:['12 units on hand. 8 are committed to a wholesale order.']}}
 function tAvail(){return T.on-T.res}
 function tRender(){var inv=T.del*price;
  $('#v-on').textContent=T.on;$('#v-res').textContent=T.res;$('#v-av').textContent=tAvail();
@@ -615,16 +626,16 @@ function tRender(){var inv=T.del*price;
  $('#t-log').innerHTML=T.log.map(function(l){return'<li>'+esc(l)+'</li>'}).join('');
  $('#t-d').max=Math.max(1,T.res);$('#t-q').max=Math.max(1,T.on)}
 function tSay(html,no){var m=$('#t-msg');m.className='tmsg'+(no?' no':'');m.innerHTML=html}
-function cs(n){return n+' case'+(n===1?'':'s')}
+function cs(n){return n+' unit'+(n===1?'':'s')}
 function num(el){var v=el.value.trim();return /^\d+$/.test(v)?parseInt(v,10):NaN}
 $('#t-sell').addEventListener('click',function(){var q=num($('#t-q')),av=tAvail();
- if(!(q>=1)){tSay('<b>Enter a whole number of cases, 1 or more.</b>',true);return}
+ if(!(q>=1)){tSay('<b>Enter a whole number of units, 1 or more.</b>',true);return}
  if(q>T.on){tSay('<b>Only '+cs(T.on)+' are on the shelf.</b> Nothing was sold.',true);return}
  if(q>av){tSay('<b>The counter can offer '+cs(av)+', not '+q+'.</b> The other '+T.res+' are committed to the wholesale order, so they are not offered to a second customer. Nothing was sold.',true);T.log.push('Counter asked for '+cs(q)+'. Only '+av+' could be offered. Nothing sold.');tRender();return}
  T.on-=q;T.log.push('Counter sold '+cs(q)+'.');tRender();tSay('<b>Sold '+cs(q)+'.</b> '+T.on+' on hand, '+T.res+' still committed, '+tAvail()+' available to the counter.')});
 $('#t-del').addEventListener('click',function(){var d=num($('#t-d')),open=T.res;
  if(open===0){tSay('<b>The order is fully delivered.</b> Nothing is committed any more.',true);return}
- if(!(d>=1)||d>open){tSay('<b>Enter 1 to '+open+' cases.</b> Only '+cs(open)+' of the order are still to deliver.',true);return}
+ if(!(d>=1)||d>open){tSay('<b>Enter 1 to '+open+' units.</b> Only '+cs(open)+' of the order are still to deliver.',true);return}
  T.on-=d;T.res-=d;T.del+=d;T.log.push('Delivered '+cs(d)+' to the wholesale customer. Invoiced KES '+money(d*price)+'.');tRender();
  tSay('<b>Delivered '+cs(d)+'.</b> '+T.on+' on hand, '+T.res+' still committed, '+tAvail()+' available to the counter. Invoiced so far: KES '+money(T.del*price)+'. Delivery is not payment: KES '+money(T.del*price-T.paid)+' is still to collect.')});
 $('#t-pay').addEventListener('click',function(){var p=num($('#t-p')),inv=T.del*price,due=inv-T.paid;
@@ -632,7 +643,7 @@ $('#t-pay').addEventListener('click',function(){var p=num($('#t-p')),inv=T.del*p
  if(!(p>=1)||p>due){tSay('<b>Enter an amount from KES 1 to KES '+money(due)+'.</b> That is the balance on the invoice.',true);return}
  T.paid+=p;T.log.push('Customer paid KES '+money(p)+'.');tRender();
  tSay('<b>Recorded KES '+money(p)+'.</b> KES '+money(due-p)+' is still to collect. Stock and delivery are unchanged: '+T.on+' on hand, '+T.res+' committed, '+tAvail()+' available.')});
-$('#t-reset').addEventListener('click',function(){tInit();tRender();tSay('<b>Start here.</b> Try to sell 6 cases at the counter and see what happens.');$('#t-q').value=6;$('#t-d').value=5;$('#t-p').value=2500});
+$('#t-reset').addEventListener('click',function(){tInit();tRender();tSay('<b>Start here.</b> Try to sell 6 units at the counter and see what happens.');$('#t-q').value=6;$('#t-d').value=5;$('#t-p').value=2500});
 tInit();tRender();
 window.__trade={state:function(){return JSON.parse(JSON.stringify(T))}};
 /* ---------- contact form (simulated) ---------- */
@@ -645,7 +656,7 @@ function setErr(k,m){var f=$('#f-'+k);f.setAttribute('aria-invalid','true');$('#
 function clearErr(k){var f=$('#f-'+k);f.removeAttribute('aria-invalid');$('#e-'+k).innerHTML=''}
 form.addEventListener('submit',function(e){e.preventDefault();if(sending)return;
  var bad=[];['name','email','msg'].forEach(function(k){var m=validate(k);if(m){setErr(k,m);bad.push([k,m])}else clearErr(k)});
- if(bad.length){summary.hidden=false;summary.className='sumbox';summary.innerHTML='<h2>Complete the highlighted fields so we can reply</h2><ul>'+bad.map(function(b){return'<li><a href="#f-'+b[0]+'" data-f="'+b[0]+'">'+esc(b[1])+'</a></li>'}).join('')+'</ul><p style="margin-top:.5rem">Nothing you typed has been lost.</p>';summary.focus();return}
+ if(bad.length){summary.hidden=false;summary.className='sumbox';summary.innerHTML='<h2>Complete the highlighted fields so we can reply</h2><ul>'+bad.map(function(b){return'<li><a href="#f-'+b[0]+'" data-f="'+b[0]+'">'+esc(b[1])+'</a></li>'}).join('')+'</ul><p class="prop" style="margin-top:.5rem"><span class="pchip">Proposed</span>Nothing you typed has been lost.</p>';summary.focus();return}
  summary.hidden=true;submit()});
 summary.addEventListener('click',function(e){var a=e.target.closest('a[data-f]');if(a){e.preventDefault();$('#f-'+a.dataset.f).focus()}});
 function setBusy(b){sending=b;$('#live').textContent=b?'Sending your enquiry':'';send.setAttribute('aria-disabled',String(b));send.textContent=b?'Sending your enquiry\u2026':'Send enquiry';form.setAttribute('aria-busy',String(b))}
@@ -655,13 +666,13 @@ function note(cls,h,body){status.hidden=false;status.className='msgbox '+cls;sta
 function submit(){attempts++;var d=data();if(!keyOf)keyOf='k'+Date.now()+Math.random().toString(36).slice(2,7);setBusy(true);status.hidden=true;
  var out=$('#s-out').value,latency=reduce?150:900;
  setTimeout(function(){setBusy(false);
-  if(!navigator.onLine){note('bad','Your message wasn\u2019t sent','<p>You appear to be offline. Nothing has reached us. Your answers are still here. Reconnect and try again.</p>');return}
+  if(!navigator.onLine){note('bad','Your message wasn\u2019t sent','<p>Your answers are still here. Please try again.</p><p class="prop"><span class="pchip">Proposed: offline detail</span>You appear to be offline. Nothing has reached us. Reconnect before you try again.</p>');return}
   if(out==='fail'){note('bad','Your message wasn\u2019t sent','<p>Your answers are still here. Please try again.</p>');return}
-  if(out==='unk'&&attempts===1){receive(d);note('unk','We couldn\u2019t confirm whether your enquiry arrived','<p>Your answers are still here. Sending again is safe: if the first one arrived, we will recognise it and keep one record.</p><p><b>Another way to reach us:</b> <span data-claim="H08">[verified alternative channel to be supplied by Strategy]</span></p>');return}
+  if(out==='unk'&&attempts===1){receive(d);note('unk','We couldn\u2019t confirm whether your enquiry arrived','<p>Your answers are still here.</p><p class="prop"><span class="pchip">Proposed: retry promise</span>Sending again is safe: if the first one arrived, we will recognise it and keep one record.</p><p class="int"><b>Another way to reach us:</b> <span data-claim="H08">[verified alternative channel to be supplied by Strategy]</span></p>');return}
   var dup=receive(d);done(d,dup)},out==='unk'&&attempts===1?(reduce?200:1600):latency)}
 function receive(d){var ex=records.filter(function(r){return r.key===keyOf})[0];if(ex)return true;records.push({key:keyOf,product:d.product});return false}
 function done(d,dup){form.hidden=true;var back=d.product==='general'?'#home':'#'+d.product;
- note('ok','We\u2019ve received your enquiry'+(d.product==='general'?'':' about '+esc(PN[d.product].replace('Cardinal ',''))),'<p>Topic: '+esc(PN[d.product])+'.</p><p>'+(dup?'This matched your earlier attempt, so we hold one record, not two. ':'')+'Our team will review your message and reply by email. This is a received enquiry, not a booked appointment or a place on any programme.</p><div class="actions" style="margin-top:1rem"><a class="btn sec" href="'+back+'">'+(d.product==='general'?'Back to the homepage':'Back to '+esc(PN[d.product]))+'</a></div>');
+ note('ok','We\u2019ve received your enquiry'+(d.product==='general'?'':' about '+esc(PN[d.product].replace('Cardinal ',''))),'<p class="prop"><span class="pchip">Proposed</span>Topic: '+esc(PN[d.product])+'.</p><p>'+(dup?'<span class="prop"><span class="pchip">Proposed</span>This matched your earlier attempt, so we hold one record, not two.</span> ':'')+'Our team will review your message and reply by email.<span class="prop"> <span class="pchip">Proposed</span>This is a received enquiry, not a booked appointment or a place on any programme.</span></p><div class="actions" style="margin-top:1rem"><a class="btn sec" href="'+back+'">'+(d.product==='general'?'Back to the homepage':'Back to '+esc(PN[d.product]))+'</a></div>');
  keyOf=null;attempts=0;form.reset()}
 /* ---------- study controls ---------- */
 function setLayout(l){document.body.classList.toggle('phone',l==='phone');$$('[data-layout]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.layout===l))})}
@@ -670,14 +681,15 @@ var bRev=$('#b-review');
 function setReview(on){document.body.classList.toggle('review',on);document.body.classList.toggle('review-open',on);bRev.setAttribute('aria-pressed',String(on));$('#review').hidden=!on;renderReview()}
 bRev.addEventListener('click',function(){setReview(bRev.getAttribute('aria-pressed')!=='true')});
 function counts(rows){var c={A:0,S:0,D:0,U:0,P:0};rows.forEach(function(r){c[r.st]++});return c}
-function renderReview(){var p=$('#review');if(p.hidden)return;var r=cur;var rows=CL.filter(function(c){return c.page===r||c.page==='all'});var k=counts(rows);
+function renderReview(){var p=$('#review');if(p.hidden)return;var r=cur;var rows=CL.filter(function(c){return c.page===r||c.page==='all'});var k=counts(rows);var kc={B:0,P:0,I:0};rows.forEach(function(c){kc[kind(c.id)]++});
  var st={home:'Built for this study.',contact:'Built: simulated form, nothing is sent.',privacy:'Outside this study.'}[r]||'Built: complete page.';
  var pl=PLAN[r];
  p.innerHTML='<button class="x" type="button" id="rv-x">Close</button><h2>Claims and evidence</h2><p><b>This page:</b> '+esc(st)+'</p>'+
  '<p style="margin-top:.4rem">Outlined boxes mark claims. The label says what supports each: an approved requirement, a simulation made for this study, a direction (ambition), or nothing read yet. Nothing here is approved public wording and none of it is a release statement.</p>'+
+ '<p style="margin-top:.4rem"><b>Baseline copy (CRD-WEB-002 v0.4):</b> '+kc.B+' &middot; <b>Proposals:</b> '+kc.P+' &middot; <b>Internal notes:</b> '+kc.I+' (not counted as customer copy). Proposals show only when <b>Proposals</b> is switched on in Study controls.</p>'+
  '<table><caption class="vh">Claims by status</caption><tr><th scope="col">'+ST.A+'</th><th scope="col">'+ST.S+'</th><th scope="col">'+ST.D+'</th><th scope="col">'+ST.U+'</th><th scope="col">'+ST.P+'</th></tr><tr><td>'+k.A+'</td><td>'+k.S+'</td><td>'+k.D+'</td><td>'+k.U+'</td><td>'+k.P+'</td></tr></table>'+
  (pl?'<h3>Evidence plan</h3><dl class="plan"><dt>Strongest proof</dt><dd>'+esc(pl.best)+'</dd><dt>What exists</dt><dd>'+esc(pl.have)+'</dd><dt>What I need from the team</dt><dd>'+esc(pl.need)+'</dd></dl>':'')+
- '<h3>Claims on this page ('+rows.length+')</h3>'+rows.map(function(c){return'<div class="cl s-'+c.st+'"><b>'+c.id+'</b> <span class="st '+c.st+'">'+ST[c.st]+'</span><p>'+esc(c.text)+'</p><dl><dt>Source</dt><dd>'+esc(c.src)+'</dd><dt>Still needed</dt><dd>'+esc(c.need)+'</dd><dt>If it is not confirmed</dt><dd>'+esc(c.fb)+'</dd></dl></div>'}).join('');
+ '<h3>Claims on this page ('+rows.length+')</h3>'+rows.map(function(c){return'<div class="cl s-'+c.st+'"><b>'+c.id+'</b> <span class="st '+c.st+'">'+ST[c.st]+'</span><span class="kind '+kind(c.id)+'">'+KN[kind(c.id)]+'</span><p>'+esc(c.text)+'</p><dl><dt>Source</dt><dd>'+esc(c.src)+'</dd><dt>Still needed</dt><dd>'+esc(c.need)+'</dd><dt>If it is not confirmed</dt><dd>'+esc(c.fb)+'</dd>'+(kind(c.id)==='P'?'<dt>Decision</dt><dd>Proposed only. Needs founder approval and an amendment to CRD-WEB-002 before it can be public copy. A requirement can support a demonstration but cannot itself approve wording.</dd>':'')+'</dl></div>'}).join('');
  $('#rv-x').addEventListener('click',function(){setReview(false)});}
 var RANK={A:0,S:1,D:2,U:3,P:4};
 function weakest(id){var best=null;CL.forEach(function(x){if(x.id===id||(x.id.indexOf(id)===0&&/^[a-z]$/.test(x.id.slice(id.length)))){if(best===null||RANK[x.st]>RANK[best])best=x.st}});return best}
@@ -688,6 +700,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.bo
 function setOpt(k,v){document.body.setAttribute('data-'+k,v);$$('[data-opt="'+k+'"]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.val===v))})}
 $$('[data-opt]').forEach(function(b){b.addEventListener('click',function(){setOpt(b.dataset.opt,b.dataset.val)})});
 window.__study={setLayout:setLayout,setReview:setReview,setOpt:setOpt,setDemos:setDemos,claims:CL};
+if(/[?&]view=proposals(&|$)/.test(location.search))setOpt('proposals','on');
 show();
 })();
 </script>
