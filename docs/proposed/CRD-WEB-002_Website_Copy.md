@@ -1,8 +1,8 @@
 # CRD-WEB-002 · Cardinal website copy
 
-**v0.4 · 17 December 2026 · Founder-approved five-product development baseline**
+**v0.5 · 17 December 2026 · Founder-approved five-product development baseline**
 
-Use this copy across the homepage, five product pages and enquiry journey. The opening and product descriptions use development language. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
+Use this copy across the homepage, five product pages and enquiry journey. Describe customer needs and product purpose without revealing release stages or sequence. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
 
 ## Home
 
@@ -10,7 +10,7 @@ Use this copy across the homepage, five product pages and enquiry journey. The o
 
 # Run with confidence.
 
-Cardinal is building enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.
+Cardinal designs enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.
 
 **Explore products**
 
@@ -24,12 +24,12 @@ Get new hires ready to contribute sooner, help managers improve team performance
 ### Cardinal Accord
 *Financial services software*
 
-Accord begins with Kenyan chamas managing savings, welfare and collective investments. Our ambition is to bring shared core banking technology to credit unions and microfinance institutions, connecting lending and accounting with regulatory reporting.
+Cardinal Accord is designed around how chamas save and invest together and how credit unions and microfinance institutions manage loans, maintain accounts and meet reporting obligations.
 
 ### Cardinal Connect
 *Payments hub*
 
-Bring payment channels and business applications together through one integration hub. We’re starting with M-Pesa collections, with a wider ambition to give finance teams one place to verify transactions, resolve exceptions and reconcile payments across providers.
+Bring payment channels and business applications together through one payments hub. Cardinal Connect is designed to help finance teams verify transactions, resolve exceptions and reconcile receipts across providers.
 
 ### Cardinal Trade
 *Commerce and distribution management*
@@ -57,7 +57,7 @@ At Cardinal, we believe both deserve the same depth of financial control. We des
 
 ### Make the investment in your workforce count.
 
-A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. We’re building Cardinal People to help employers improve productivity, control the cost of employment and spend less time on administration.
+A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. Cardinal People is designed to help employers improve productivity, control employment costs and spend less time on administration.
 
 **Ask about People**
 
@@ -78,11 +78,11 @@ Tell us where your managers, HR or payroll team spend time they would like to ge
 
 ### From pooled savings to shared financial infrastructure.
 
-We’re building Accord for organisations that manage money on behalf of members and customers. Our first focus is the Kenyan chama. Our longer-term ambition is to bring shared financial infrastructure to savings groups, credit unions and microfinance institutions.
+A chama investing its members’ savings and a credit union managing a loan portfolio share a responsibility. Each must account for the money entrusted to it. Cardinal Accord is designed around that responsibility.
 
 **Ask about Accord**
 
-#### Where we’re starting · Chamas and investment groups
+#### Chamas and investment groups
 
 - **Govern the group.** Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions.
 - **Account to members.** Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need.
@@ -90,9 +90,9 @@ We’re building Accord for organisations that manage money on behalf of members
 
 [Optional disclosure] **See how a contribution is recorded** — A member owes KES 5,000. The group receives KES 3,000. Until the payment is identified it stays separate from the member’s balance. Once confirmed and allocated, KES 2,000 remains due.
 
-#### Where we’re headed · Shared financial infrastructure
+#### Credit unions and microfinance institutions
 
-Our ambition is to give lenders and member-owned institutions access to shared core banking technology while each retains control of its own records. That means supporting the life of a loan, maintaining individual accounts and institutional books, and preparing regulatory reports from the transactions behind them.
+Credit unions and microfinance institutions need to follow each loan from application to repayment, keep individual accounts in balance and prepare regulatory reports from the same transactions. Shared core banking infrastructure offers a way to share technology while each institution retains control of its own records.
 
 Tell us about your group or institution and the people you serve.
 
@@ -104,19 +104,19 @@ Tell us about your group or institution and the people you serve.
 
 ### One place to manage the work behind every payment.
 
-Every new payment channel can add another integration, another statement and another queue of exceptions. We’re building Connect so finance teams can oversee payments across providers and software teams can connect new applications without starting over each time.
+Every new payment channel can add another integration, another statement and another queue of exceptions. Cardinal Connect is designed to give finance teams a common view of payments and software teams a consistent way to connect their applications.
 
 **Ask about Connect**
 
-#### Where we’re starting · M-Pesa collections
+#### M-Pesa collections
 
 - **Verify the payment.** Check incoming transaction records against the provider’s evidence and recognise repeat notifications.
 - **Investigate differences.** Bring missing references and conflicting amounts to the people who can resolve them.
 - **Close the loop.** Reconcile against provider statements and follow confirmed payment information into the receiving application.
 
-#### Where we’re headed · More channels and applications
+#### Payments across business applications
 
-The same hub could serve a group collecting contributions, a merchant taking payment for an order and a finance team reconciling several providers. Our aim is to give each organisation a consistent way to follow a transaction across those systems.
+A chama needs to match a contribution to a member. A distributor needs to match a receipt to an invoice. In both cases, the payment provider handles the money and the business application determines how to apply it.
 
 [Boundary illustration] **Your provider** handles the funds. **Connect** verifies and reconciles transaction records. **Your application** applies the payment to the right obligation.
 
@@ -130,7 +130,7 @@ Tell us how you receive payments and where your team needs the records to go.
 
 ### Know what you can promise. Deliver what you’ve sold.
 
-When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. We’re building Cardinal Trade to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.
+When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. Cardinal Trade is designed to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.
 
 **Ask about Trade**
 
@@ -151,7 +151,7 @@ Tell us how your customers buy and where stock, deliveries or collections are ha
 
 ### Keep the award decision connected to what the supplier delivers.
 
-A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. We’re building Cardinal Procurement to carry that knowledge from the original request through tendering, evaluation and award into contract management.
+A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. Cardinal Procurement is designed to carry that knowledge from the original request through tendering, evaluation and award into contract management.
 
 **Ask about Procurement**
 
@@ -187,7 +187,7 @@ Please leave out personal identification numbers, payroll details and payment re
 
 ## Publication controls
 
-Keep future capabilities clearly labelled. Never depict live core banking, multi-provider coverage, automatic returns, a direct authority connection or an existing partnership without verification. Use the founder’s confirmation for origin wording. The purpose of this draft is to test the commercial message. It does not approve a live service. Never display product status or availability labels. WEB-09 keeps readiness internal. Retain the approved enquiry actions. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
+Keep the roadmap internal. Describe unverified scope through customer needs or omit it. Never depict live core banking, multi-provider coverage, automatic returns, a direct authority connection or an existing partnership without verification. Use the founder’s confirmation for origin wording. The purpose of this draft is to test the commercial message. It does not approve a live service. Never display product status or availability labels. WEB-09 keeps readiness internal. Retain the approved enquiry actions. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
 
 | Question to close | Required evidence | Responsible party |
 |---|---|---|
@@ -196,4 +196,4 @@ Keep future capabilities clearly labelled. Never depict live core banking, multi
 | What is the real next step? | Availability, named queue owner and successful delivery and reply test | Founder and operations |
 | What belongs in the footer and privacy page? | Verified legal identity, location, actual contact, data flow, recipients, retention, rights channel and approved notice | Company and implementation owners |
 
-Do not invent a final privacy notice or address. Include all five products. Verify Trade’s fiscal integration and Procurement’s contract stage separately. Show their intended scope in development language until verified. Do not imply government affiliation, automatic filing or compliance certification. Preserve the current routes, mobile arrangements and contact behaviour in CRD-WEB-001. Review design and copy together in the next study.
+Do not invent a final privacy notice or address. Include all five products. Verify Trade’s fiscal integration and Procurement’s contract stage separately. Never imply either release timing or unsupported live capability. Do not imply government affiliation, automatic filing or compliance certification. Preserve the current routes, mobile arrangements and contact behaviour in CRD-WEB-001. Review design and copy together in the next study.
