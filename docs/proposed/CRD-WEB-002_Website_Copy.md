@@ -1,8 +1,8 @@
 # CRD-WEB-002 · Cardinal website copy
 
-**v0.2 · 17 December 2026 · Founder review only**
+**v0.3 · 17 December 2026 · Founder-approved five-product development baseline**
 
-This is a reading draft for the existing pages. The opening and product descriptions use development language. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
+Use this copy across the homepage, five product pages and enquiry journey. The opening and product descriptions use development language. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
 
 ## Home
 
@@ -30,6 +30,16 @@ Accord begins with Kenyan chamas managing savings, welfare and collective invest
 *Payments hub*
 
 Bring payment channels and business applications together through one integration hub. We’re starting with M-Pesa collections, with a wider ambition to give finance teams one place to verify transactions, resolve exceptions and reconcile payments across providers.
+
+### Cardinal Trade
+*Commerce and distribution management*
+
+Give sales, stores and finance a common view of what you can promise a customer, what has left the warehouse and what you’re still owed. Trade brings counter sales and wholesale orders together, from the first quotation to the last payment.
+
+### Cardinal Procurement
+*Enterprise procurement and contracting*
+
+Keep the reasons behind a purchase connected to the contract that follows. Cardinal Procurement brings requesting teams, suppliers and evaluators into one process, from identifying a need and inviting bids to awarding and managing the contract.
 
 ## About Cardinal
 
@@ -114,11 +124,53 @@ Tell us how you receive payments and where your team needs the records to go.
 
 **Ask about Connect**
 
+## Cardinal Trade
+
+*Commerce and distribution management*
+
+### Know what you can promise. Deliver what you’ve sold.
+
+When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. We’re building Cardinal Trade to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.
+
+**Ask about Trade**
+
+- **Sell across the counter and on account.** Complete a walk-in sale or prepare a wholesale quotation with quantities and delivery dates the business can honour.
+- **Plan around available stock.** See what is on hand, what is committed and what can still be offered to another customer.
+- **Follow each delivery through to payment.** Track orders delivered in parts, returns, invoices, credit notes and the balance still collectible.
+- **Close the day with fewer loose ends.** Reconcile the till and follow up on fiscal documents that need correction or confirmation.
+
+[Optional proof] A distributor has 12 units, eight committed to a wholesale order. Show what the counter can offer, then show how delivering five of the eight changes the remaining commitment. Keep availability, delivery and payment distinct.
+
+Tell us how your customers buy and where stock, deliveries or collections are hardest to manage.
+
+**Ask about Trade**
+
+## Cardinal Procurement
+
+*Enterprise procurement and contracting*
+
+### Keep the award decision connected to what the supplier delivers.
+
+A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. We’re building Cardinal Procurement to carry that knowledge from the original request through tendering, evaluation and award into contract management.
+
+**Ask about Procurement**
+
+- **Define the need.** Bring requirements, budgets and approvals together before inviting bids.
+- **Run the tender.** Keep suppliers’ submissions, clarifications and opening records with the terms of the competition.
+- **Explain the award.** Record how evaluators applied the published criteria, the evidence they considered and who approved the outcome.
+- **Carry commitments forward.** Give contract managers a record of agreed deliverables and responsibilities. Preserve the supporting documents for oversight and reporting.
+
+[Optional proof] Follow an agreed delivery requirement from a tender document through the evaluation record to the contract milestone. Respect role boundaries and use fictional bids. Label planned contract functions explicitly.
+
+Tell us how your organisation buys and what your teams need to manage after award.
+
+**Ask about Procurement**
+
 ## Contact and enquiry states
 
 **Talk to Cardinal** — What would you like to make easier for your organisation?
 
-**Topic** — People · Accord · Connect · General enquiry
+**Topic** — People · Accord · Connect · Trade · Procurement · General enquiry
 
 **Your name** · **Email** · **Organisation or group (optional)** · **Message**
 
@@ -144,4 +196,4 @@ Keep future capabilities clearly labelled. Never depict live core banking, multi
 | What is the real next step? | Availability, named queue owner and successful delivery and reply test | Founder and operations |
 | What belongs in the footer and privacy page? | Verified legal identity, location, actual contact, data flow, recipients, retention, rights channel and approved notice | Company and implementation owners |
 
-Do not invent a final privacy notice or address. Keep Trade and Procurement out of this release. Preserve the current routes, mobile arrangements and contact behaviour in CRD-WEB-001. Review the language without mockups first.
+Do not invent a final privacy notice or address. Include all five products. Verify Trade’s fiscal integration and Procurement’s contract stage separately. Show their intended scope in development language until verified. Do not imply government affiliation, automatic filing or compliance certification. Preserve the current routes, mobile arrangements and contact behaviour in CRD-WEB-001. Review design and copy together in the next study.
