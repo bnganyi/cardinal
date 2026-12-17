@@ -1,7 +1,7 @@
 {
   "_meta": {
     "name": "Cardinal palette",
-    "version": "1.0.0-rc1",
+    "version": "1.0.0-rc2",
     "release": "Release candidate, pending review",
     "generated": "2026-12-17",
     "note": "Three separate groups: corporate identity, product accents, operational status. Do not mix them. CMYK values are naive conversions to be replaced by the printer\u2019s proof; no physical proof has been checked."

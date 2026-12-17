@@ -104,7 +104,7 @@ body{{font-size:11pt}}.wrap{{max-width:1120px;margin:0 auto;padding:10mm 8mm 16m
 if __name__ == '__main__':
     out = sys.argv[1] if len(sys.argv) > 1 else '.'
     os.makedirs(out, exist_ok=True)
-    write(os.path.join(out, 'Cardinal_Trade_Colour_Comparison_v1.0-rc1.html'), page())
+    write(os.path.join(out, 'Cardinal_Trade_Colour_Comparison_v1.0-rc2.html'), page())
     write(os.path.join(out, 'trade-colour-comparison.json'), json.dumps(dict(candidates=[dict(c, **measures(c)) for c in CANDS], recommended=RECOMMENDED,
         closest_existing_pair_dE=benchmark()[0], method='CIELAB dE76; CVD via Machado et al. 2009 severity 1.0'), indent=2, default=str))
     print('ok')

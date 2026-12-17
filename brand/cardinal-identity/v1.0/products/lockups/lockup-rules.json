@@ -1,0 +1,121 @@
+{
+ "version": "1.0.0-rc2",
+ "measure": "wordmark cap height in px (the capital letters of CARDINAL, not the lockup height)",
+ "thresholds": {
+  "first_a_lifted_below_px": 20,
+  "descriptor_regular_below_px": 12,
+  "no_lockup_below_px": 10,
+  "header_preferred_px": 14
+ },
+ "choose": {
+  "full-colour/light": [
+   {
+    "min_cap_px": 12,
+    "file": "cardinal-<product>-lockup-light.svg"
+   },
+   {
+    "min_cap_px": 0,
+    "file": "cardinal-<product>-lockup-small-light.svg"
+   }
+  ],
+  "full-colour/dark": [
+   {
+    "min_cap_px": 20,
+    "file": "cardinal-<product>-lockup-reversed.svg"
+   },
+   {
+    "min_cap_px": 12,
+    "file": "cardinal-<product>-lockup-reversed-lifted.svg"
+   },
+   {
+    "min_cap_px": 0,
+    "file": "cardinal-<product>-lockup-small-reversed.svg"
+   }
+  ],
+  "operational/light": [
+   {
+    "min_cap_px": 12,
+    "file": "cardinal-<product>-lockup-neutral-light.svg"
+   },
+   {
+    "min_cap_px": 0,
+    "file": "cardinal-<product>-lockup-neutral-small-light.svg"
+   }
+  ],
+  "operational/dark": [
+   {
+    "min_cap_px": 12,
+    "file": "cardinal-<product>-lockup-neutral-dark.svg"
+   },
+   {
+    "min_cap_px": 0,
+    "file": "cardinal-<product>-lockup-neutral-small-dark.svg"
+   }
+  ]
+ },
+ "contents": {
+  "light": {
+   "first_a": "CRIM",
+   "other_letters": "MID",
+   "descriptor": "ACC",
+   "descriptor_weight": "Light",
+   "surface": "light"
+  },
+  "reversed": {
+   "first_a": "DK",
+   "other_letters": "WHITE",
+   "descriptor": "ACCD",
+   "descriptor_weight": "Light",
+   "surface": "dark"
+  },
+  "reversed-lifted": {
+   "first_a": "LIFT",
+   "other_letters": "WHITE",
+   "descriptor": "ACCD",
+   "descriptor_weight": "Light",
+   "surface": "dark"
+  },
+  "small-light": {
+   "first_a": "CRIM",
+   "other_letters": "MID",
+   "descriptor": "ACC",
+   "descriptor_weight": "Regular",
+   "surface": "light"
+  },
+  "small-reversed": {
+   "first_a": "LIFT",
+   "other_letters": "WHITE",
+   "descriptor": "ACCD",
+   "descriptor_weight": "Regular",
+   "surface": "dark"
+  },
+  "neutral-light": {
+   "first_a": "MID",
+   "other_letters": "MID",
+   "descriptor": "ACC",
+   "descriptor_weight": "Light",
+   "surface": "light"
+  },
+  "neutral-dark": {
+   "first_a": "WHITE",
+   "other_letters": "WHITE",
+   "descriptor": "ACCD",
+   "descriptor_weight": "Light",
+   "surface": "dark"
+  },
+  "neutral-small-light": {
+   "first_a": "MID",
+   "other_letters": "MID",
+   "descriptor": "ACC",
+   "descriptor_weight": "Regular",
+   "surface": "light"
+  },
+  "neutral-small-dark": {
+   "first_a": "WHITE",
+   "other_letters": "WHITE",
+   "descriptor": "ACCD",
+   "descriptor_weight": "Regular",
+   "surface": "dark"
+  }
+ }
+}

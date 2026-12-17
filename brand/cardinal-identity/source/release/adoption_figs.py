@@ -49,15 +49,15 @@ def f2():
     return page(f'<div class="row">{b}{a}</div>')
 def f3():
     rows = '<div><span>[Reference]</span><span>[Amount]</span></div>' * 3
-    bd = f'<div class="doc">{legacy_logo(22)}<h5>Statement of settlements</h5><p>[Organisation name] \u00b7 [Period]</p><div class="tbl">{rows}</div><div class="foot">Midas Payments</div></div>'
-    ad = f'<div class="doc"><div style="display:flex;align-items:center;gap:12px">{lk("connect", 16, neutral=False)}</div><div style="height:3px;background:#4F3FC9;width:44px;margin-top:18px"></div><h5 style="margin-top:14px">Statement of settlements</h5><p>[Organisation name] \u00b7 [Period]</p><div class="tbl">{rows}</div><div class="foot">[Registered legal name \u2013 confirm before use] \u00b7 [website]</div></div>'
-    mb = f'<div class="mail"><div class="sub">From: Midas Payments</div><div>{legacy_logo(20)}</div><p>A payment of [amount] has been received for [member].</p></div>'
-    ma = f'<div class="mail"><div class="sub">From: Cardinal Connect</div><div>{lk("connect", 14, neutral=False)}</div><p>A payment of [amount] has been received for [member].</p></div>'
-    return page(f'<div class="row">{panel("Statement, legacy", "b", bd)}{panel("Statement, Cardinal Connect", "a", ad)}</div><div class="row" style="margin-top:24px">{panel("Email notification, legacy", "b", mb)}{panel("Email notification, Cardinal Connect", "a", ma)}</div>')
+    bd = f'<div class="doc">{legacy_logo(22)}<h5>[Document title]</h5><p>[Organisation name] \u00b7 [Period]</p><div class="tbl">{rows}</div><div class="foot">Midas Payments</div></div>'
+    ad = f'<div class="doc"><div style="display:flex;align-items:center;gap:12px">{lk("connect", 16, neutral=False)}</div><div style="height:3px;background:#4F3FC9;width:44px;margin-top:18px"></div><h5 style="margin-top:14px">[Document title]</h5><p>[Organisation name] \u00b7 [Period]</p><div class="tbl">{rows}</div><div class="foot">[Registered legal name \u2013 confirm before use] \u00b7 [website]</div></div>'
+    mb = f'<div class="mail"><div class="sub">From: Midas Payments</div><div>{legacy_logo(20)}</div><p>[Notification text. The content of Connect’s outbound messages is for the Connect team to confirm.]</p></div>'
+    ma = f'<div class="mail"><div class="sub">From: Cardinal Connect</div><div>{lk("connect", 14, neutral=False)}</div><p>[Notification text. The content of Connect’s outbound messages is for the Connect team to confirm.]</p></div>'
+    return page(f'<div class="row">{panel("Outbound document, legacy", "b", bd)}{panel("Outbound document, Cardinal Connect", "a", ad)}</div><div class="row" style="margin-top:24px">{panel("Email notification, legacy", "b", mb)}{panel("Email notification, Cardinal Connect", "a", ma)}</div>')
 
 def main():
     os.makedirs(OUT, exist_ok=True); st = os.path.join(HERE, '_stage'); jobs = []
-    for nm, html, h in (('01-browser-tab-and-header-before-after', f1()[0], 330), ('02-sign-in-before-after', f2(), 470), ('03-statement-and-email-before-after', f3(), 880)):
+    for nm, html, h in (('01-browser-tab-and-header-before-after', f1()[0], 330), ('02-sign-in-before-after', f2(), 470), ('03-document-and-email-before-after', f3(), 880)):
         hp = os.path.join(st, nm + '.html'); write(hp, html); jobs.append(dict(type='shot', html=hp, out=os.path.join(OUT, nm + '.png'), w=1290, h=h, sel='.wrap'))
     json.dump(jobs, open(os.path.join(HERE, '_jobs_adopt.json'), 'w'))
     r = subprocess.run(['node', os.path.join(HERE, 'render.js'), os.path.join(HERE, '_jobs_adopt.json')], env=NODE_ENV, capture_output=True, text=True); print(r.stdout, r.stderr[-400:]); os.remove(os.path.join(HERE, '_jobs_adopt.json'))

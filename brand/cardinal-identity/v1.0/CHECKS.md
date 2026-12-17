@@ -1,20 +1,24 @@
-# Checks, v1.0.0-rc1
+# Checks, v1.0.0-rc2
 
-Run by `source/release/finalise.py` on 17 December 2026. **25 passed, 0 failed.**
+Run by `source/release/finalise.py` on 17 December 2026. **29 passed, 0 failed.**
 
 ## Completed checks
 
 | Area | Check | Result | Detail |
 |---|---|---|---|
-| Inventory | Every registered file exists | Pass | 428 registered |
+| Inventory | Every registered file exists | Pass | 495 registered |
 | Inventory | Every file on disk is in the manifest | Pass |  |
-| SVG | All 106 SVG files parse | Pass |  |
+| SVG | All 126 SVG files parse | Pass |  |
 | SVG | No external references or embedded rasters | Pass |  |
 | SVG | Artwork is outlined (no live text; the construction aid is exempt) | Pass |  |
-| PNG | 244 PNG files open and match their documented pixel size | Pass |  |
+| PNG | 284 PNG files open and match their documented pixel size | Pass |  |
 | PNG | Transparent files have transparent pixels; opaque files (iOS, Play, avatars, maskable, touch icon) have none | Pass |  |
 | Fidelity | 19 released vector files carry the same path geometry as the approved Round 3 artwork (commit 2dafe2d) | Pass |  |
 | Fidelity | Corporate app icon geometry matches Round 3 | Pass |  |
+| Lockups | Every product has all 11 lockup files (5 products, 55 SVG files) | Pass |  |
+| Lockups | Boundary check: 100 cases (5 products, cap heights 11, 12, 16, 19, 20 px, light and dark, full-colour and operational): the file the rule chooses has the expected first-A fill, letter fill, descriptor fill and descriptor weight | Pass |  |
+| Lockups | In every boundary case the descriptor is at least 4.5:1 and the first A at least 3:1 (4.5:1 under 20 px) on the surface the file is for | Pass |  |
+| Lockups | The wordmark outlines are identical in every full-colour lockup variant; only fills and descriptor weight differ | Pass |  |
 | Favicons | favicon.ico holds 16, 32 and 48 px images | Pass | [16, 32, 48] |
 | Favicons | 16 px favicon uses the small cut | Pass |  |
 | Palette | Corporate values match the approved brief (#0B1628, #B51232, #BE2E4B, #CD5E74) | Pass |  |

@@ -1,4 +1,4 @@
-# Cardinal identity assets, v1.0.0-rc1
+# Cardinal identity assets, v1.0.0-rc2
 
 **Release candidate, pending review.** Prepared 17 December 2026. The corporate identity itself (master wordmark A1, compact A, palette) is approved and is not reopened here. Everything else in this folder is a candidate until reviewed.
 
@@ -6,11 +6,11 @@
 
 | I need | Use |
 |---|---|
-| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf` (editable source: the `.html` beside it) |
+| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf` (editable source: the `.html` beside it) |
 | The logo on a light page | `wordmark/svg/cardinal-wordmark-full-colour.svg` (PNG: `wordmark/png/`) |
 | The logo on Midnight or a dark page | `wordmark/svg/cardinal-wordmark-reversed.svg` (use `reversed-small` when the cap height is under 20 px) |
 | A one-colour logo | `...-midnight.svg`, `...-black.svg`, `...-white.svg` |
-| A product lockup | `products/lockups/svg/cardinal-<product>-lockup-<light|reversed|neutral-light|small-light|small-reversed|black|white>.svg` |
+| A product lockup | `products/lockups/svg/cardinal-<product>-lockup-<variant>.svg`. Eleven variants; choose by surface, use and wordmark cap height with `products/lockups/lockup-rules.json` (the table is in the guidelines, chapter 4). Working screens: `neutral-light`, `neutral-dark`, `neutral-small-light`, `neutral-small-dark`. |
 | An app icon for a store or device | `app-icons/<product or corporate>/` (`ios/`, `android/`, `pwa/`) |
 | A favicon set | `favicons/` (copy the files and `favicon-snippet.html`) |
 | Colours in code | `palette/cardinal-tokens.css` or `palette/cardinal-palette.json` |

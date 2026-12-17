@@ -1,0 +1,45 @@
+# Checks, v1.0.0-rc1
+
+Run by `source/release/finalise.py` on 17 December 2026. **25 passed, 0 failed.**
+
+## Completed checks
+
+| Area | Check | Result | Detail |
+|---|---|---|---|
+| Inventory | Every registered file exists | Pass | 428 registered |
+| Inventory | Every file on disk is in the manifest | Pass |  |
+| SVG | All 106 SVG files parse | Pass |  |
+| SVG | No external references or embedded rasters | Pass |  |
+| SVG | Artwork is outlined (no live text; the construction aid is exempt) | Pass |  |
+| PNG | 244 PNG files open and match their documented pixel size | Pass |  |
+| PNG | Transparent files have transparent pixels; opaque files (iOS, Play, avatars, maskable, touch icon) have none | Pass |  |
+| Fidelity | 19 released vector files carry the same path geometry as the approved Round 3 artwork (commit 2dafe2d) | Pass |  |
+| Fidelity | Corporate app icon geometry matches Round 3 | Pass |  |
+| Favicons | favicon.ico holds 16, 32 and 48 px images | Pass | [16, 32, 48] |
+| Favicons | 16 px favicon uses the small cut | Pass |  |
+| Palette | Corporate values match the approved brief (#0B1628, #B51232, #BE2E4B, #CD5E74) | Pass |  |
+| Palette | Every dark-surface product accent is at least 4.5:1 on Midnight | Pass | people 4.78; accord 4.88; connect 4.7; trade 4.55; procurement 4.72 |
+| Palette | Every product accent is at least 4.5:1 as text on white | Pass |  |
+| Palette | Three separate groups present: corporate identity, product accents, operational status | Pass |  |
+| Palette | CSS tokens contain every JSON colour | Pass |  |
+| PDF | 12 PDFs open, and every font in them is embedded | Pass |  |
+| Print | Business card is two pages at 91 × 61 mm (85 × 55 trim plus 3 mm bleed) | Pass | 258 x 173.04 pts |
+| Print | Letterhead is one A4 page | Pass |  |
+| Templates | Word templates open (python-docx) and convert in LibreOffice; deck opens (python-pptx) with 6 slides and 6 layouts | Pass | 6 slides, 6 layouts |
+| Email | Signature is table-based with inline styles only (no <style>, <script>, web fonts or remote images) | Pass |  |
+| Email | Plain-text fallback present | Pass |  |
+| Placeholders | No sample person, domain, phone or address from the Round 3 proofs in templates, print or email files | Pass |  |
+| Confidentiality | No financial, personnel or internal-discussion terms from the strategy document in text files (keyword scan; not a substitute for review) | Pass |  |
+| Confidentiality | Same keyword scan over the visible text of the HTML files | Pass |  |
+
+Also done by eye: contact sheets of the PNG exports (light and dark), the business card and letterhead rendered from their PDFs, the three Office templates rendered in LibreOffice, the email signature rendered in Chromium, and the guidelines PDF (all pages as thumbnails, the colour, mark and misuse pages at reading size).
+
+## Pending (not done)
+
+- **Printer proofs and CMYK or spot conversion.** No physical proof has been seen. CMYK values are naive conversions.
+- **Real-device checks of app icons.** iOS, Android (adaptive masks, themed icons) and PWA installs have not been tried on devices.
+- **Accessibility testing.** Contrast is calculated. No testing with colour-blind users; no audit of live screens.
+- **Word and PowerPoint.** Templates were opened with python-docx and python-pptx and rendered in LibreOffice. They have not been opened in Microsoft Office.
+- **Real email clients.** The signature was rendered in Chromium only, not in Outlook, Gmail or Apple Mail.
+- **Trademark, domain and social clearance.** Strategy owns it. Nothing has been cleared.
+- **Fabrication and signage proofs.** Reception and conference drawings are mockups.

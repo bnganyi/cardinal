@@ -69,6 +69,25 @@ def run_checks():
     # compact app icon: compare path/polygon geometry
     ot = old('compact-a/cardinal-a-midnight-white.svg'); nw = open(os.path.join(R, 'compact-a/svg/cardinal-a-app-icon-midnight-white.svg')).read()
     add('Fidelity', 'Corporate app icon geometry matches Round 3', ot is not None and re.findall(r'(?:points|d)="([^"]+)"', ot) == re.findall(r'(?:points|d)="([^"]+)"', nw))
+    # product lockups: eleven per product, one rule, boundary cases read from the SVG
+    import lockup_rules as LR
+    slugs = list(LR.EXPECT) + ['neutral-light', 'black', 'white']
+    slugs = sorted(set(slugs) | {'light', 'reversed', 'small-light', 'small-reversed', 'neutral-light'})
+    miss = [f'{k}-{sl}' for k, *_ in PRODUCTS for sl in slugs if not os.path.exists(os.path.join(R, f'products/lockups/svg/cardinal-{k}-lockup-{sl}.svg'))]
+    add('Lockups', f'Every product has all {len(slugs)} lockup files ({len(PRODUCTS)} products, {len(PRODUCTS) * len(slugs)} SVG files)', len(slugs) == 11 and not miss, ', '.join(miss[:5]))
+    lb = list(csv.DictReader(open(os.path.join(R, 'products/lockups/lockup-boundary-checks.csv'))))
+    failed = [f'{r["product"]} {r["usage"]} {r["surface"]} {r["cap_px"]} px: {r["problems"]}' for r in lb if r['result'] != 'pass']
+    add('Lockups', f'Boundary check: {len(lb)} cases (5 products, cap heights 11, 12, 16, 19, 20 px, light and dark, full-colour and operational): the file the rule chooses has the expected first-A fill, letter fill, descriptor fill and descriptor weight', len(lb) == 100 and not failed, '; '.join(failed[:3]))
+    add('Lockups', 'In every boundary case the descriptor is at least 4.5:1 and the first A at least 3:1 (4.5:1 under 20 px) on the surface the file is for', all(float(r['descriptor_contrast']) >= 4.5 for r in lb) and all(float(r['a_contrast']) >= 3 for r in lb))
+    def wm_sig(path):
+        t = open(path).read(); cut = t.index('<rect'); return sorted(re.findall(r'<path d="([^"]+)"', t[:cut]), key=len)
+    drift = []
+    for k, *_ in PRODUCTS:
+        base = wm_sig(os.path.join(R, f'products/lockups/svg/cardinal-{k}-lockup-light.svg'))
+        for sl in slugs:
+            if sl in ('black', 'white') or sl.startswith('neutral'): continue
+            if wm_sig(os.path.join(R, f'products/lockups/svg/cardinal-{k}-lockup-{sl}.svg')) != base: drift.append(f'{k}-{sl}')
+    add('Lockups', 'The wordmark outlines are identical in every full-colour lockup variant; only fills and descriptor weight differ', not drift, ', '.join(drift[:5]))
     # ICO
     b = open(os.path.join(R, 'favicons/favicon.ico'), 'rb').read(); import struct
     n_ = struct.unpack('<H', b[4:6])[0]; sizes = [b[6 + 16 * i] for i in range(n_)]
@@ -95,8 +114,8 @@ def run_checks():
     add('Print', 'Letterhead is one A4 page', 'Pages:           1' in lh and 'A4' in lh)
     # office
     import docx, pptx
-    for f_ in ('templates/Cardinal_Proposal_Template_v1.0-rc1.docx', 'templates/Cardinal_Letterhead_Template_v1.0-rc1.docx'): docx.Document(os.path.join(R, f_))
-    prs = pptx.Presentation(os.path.join(R, 'templates/Cardinal_Presentation_Template_v1.0-rc1.pptx'))
+    for f_ in ('templates/Cardinal_Proposal_Template_v1.0-rc2.docx', 'templates/Cardinal_Letterhead_Template_v1.0-rc2.docx'): docx.Document(os.path.join(R, f_))
+    prs = pptx.Presentation(os.path.join(R, 'templates/Cardinal_Presentation_Template_v1.0-rc2.pptx'))
     add('Templates', 'Word templates open (python-docx) and convert in LibreOffice; deck opens (python-pptx) with 6 slides and 6 layouts', len(prs.slides) == 6 and len(prs.slide_layouts) == 6, f'{len(prs.slides)} slides, {len(prs.slide_layouts)} layouts')
     # email
     h = open(os.path.join(R, 'email/cardinal-email-signature.html')).read()
@@ -160,11 +179,11 @@ def write_readme():
 
 | I need | Use |
 |---|---|
-| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf` (editable source: the `.html` beside it) |
+| To know the rules | `guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf` (editable source: the `.html` beside it) |
 | The logo on a light page | `wordmark/svg/cardinal-wordmark-full-colour.svg` (PNG: `wordmark/png/`) |
 | The logo on Midnight or a dark page | `wordmark/svg/cardinal-wordmark-reversed.svg` (use `reversed-small` when the cap height is under 20 px) |
 | A one-colour logo | `...-midnight.svg`, `...-black.svg`, `...-white.svg` |
-| A product lockup | `products/lockups/svg/cardinal-<product>-lockup-<light|reversed|neutral-light|small-light|small-reversed|black|white>.svg` |
+| A product lockup | `products/lockups/svg/cardinal-<product>-lockup-<variant>.svg`. Eleven variants; choose by surface, use and wordmark cap height with `products/lockups/lockup-rules.json` (the table is in the guidelines, chapter 4). Working screens: `neutral-light`, `neutral-dark`, `neutral-small-light`, `neutral-small-dark`. |
 | An app icon for a store or device | `app-icons/<product or corporate>/` (`ios/`, `android/`, `pwa/`) |
 | A favicon set | `favicons/` (copy the files and `favicon-snippet.html`) |
 | Colours in code | `palette/cardinal-tokens.css` or `palette/cardinal-palette.json` |
@@ -212,7 +231,7 @@ See `RELEASE_NOTES.md` and `CHECKS.md`. Trademark, domain and social clearance h
 def write_notes(n_files):
     write(os.path.join(R, 'RELEASE_NOTES.md'), f'''# Release notes, v{VERSION}
 
-**Release candidate.** {DATE}. Design to Strategy. {n_files} files.
+**Release candidate 2 (RC2).** {DATE}. Design to Strategy. {n_files} files. RC1 is preserved in `brand/cardinal-identity/archive/rc1/` and in `brand/cardinal-identity/downloads/Cardinal_Brand_Assets_v1.0.0-rc1.zip`.
 
 ## What this release is
 
@@ -220,11 +239,20 @@ The production set for the approved Cardinal corporate identity: brand guideline
 
 Reference artwork: commit `{ART_COMMIT}`, `brand/cardinal-identity/round-3/artwork`. The released files carry the same path geometry (checked in `CHECKS.md`). Round 1 to 3 studies and the source files are preserved.
 
+## Changed in RC2 (from Strategy's RC1 review)
+
+- **Operational lockups.** Neutral dark, neutral small light and neutral small dark files for every product (all-Midnight or all-white wordmark; descriptor in the accent for the surface, with the matching Sora weight). Sign-in and header instructions now say what to do below the preferred 14 px header size.
+- **Reversed full-colour lockups.** A new `reversed-lifted` file (first A #CD5E74, Sora Light) covers wordmark cap heights of 12 to 19 px, so the A lifts at 20 px and the descriptor weight changes at 12 px in separate files. `reversed` is now for 20 px and over.
+- **One rule.** `lockup-rules.json`, a table in the guidelines and the adoption guide state which file to use by surface, use and cap height.
+- **Boundary proof.** 100 cases (every product at 11, 12, 16, 19 and 20 px, light and dark, full-colour and operational) checked against the SVG fills and the descriptor outline; Connect and Procurement proofs in `guidelines/figures/`.
+- **Wording.** The sample paragraph in the typography page and the document specimen no longer describe any Connect output; whether Connect produces outbound documents is for the Connect team to confirm.
+- Nothing else in the approved identity changed.
+
 ## New since Round 3
 
 - Reversed wordmark in two values: #BE2E4B at normal sizes and #CD5E74 (`reversed-small`) under 20 px cap height.
 - Clear-space versions of the master, an editable master with one named path per letter, and a construction aid.
-- Product lockups in seven variants each, including the two small-size versions with the Sora Regular descriptor.
+- Product lockups in eleven variants each (RC2), including operational files for dark surfaces and the small sizes, and a lifted-A reversed file for cap heights of 12 to 19 px.
 - Platform app-icon exports: iOS, Android adaptive foreground and monochrome, Play, PWA any and maskable.
 - Favicon set, avatars, palette JSON, CSS tokens and CSV.
 - Business card with bleed, letterhead, Word proposal and letterhead templates, a PowerPoint template, and an email signature with a plain-text fallback.
@@ -253,7 +281,7 @@ def write_manifest():
     seen = {}
     for m in A.MANIFEST: seen[m['file']] = m
     rows = [dict(seen[f_], sha256=sha(f_)) for f_ in sorted(seen) if os.path.exists(os.path.join(R, f_))]
-    write(os.path.join(R, 'MANIFEST.json'), json.dumps(dict(name='Cardinal identity assets', version=VERSION, status='Release candidate, pending review', generated=DATE, reference_artwork_commit=ART_COMMIT, file_count=len(rows), files=rows), indent=1))
+    write(os.path.join(R, 'MANIFEST.json'), json.dumps(dict(name='Cardinal identity assets', version=VERSION, status='Release candidate 2, pending review', generated=DATE, reference_artwork_commit=ART_COMMIT, file_count=len(rows), files=rows), indent=1))
     buf = io.StringIO(); w = csv.DictWriter(buf, fieldnames=['file', 'group', 'purpose', 'background', 'size', 'version', 'status', 'source', 'note', 'sha256']); w.writeheader(); w.writerows(rows)
     write(os.path.join(R, 'MANIFEST.csv'), buf.getvalue()); return len(rows)
 

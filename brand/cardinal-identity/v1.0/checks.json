@@ -3,7 +3,7 @@
     "area": "Inventory",
     "check": "Every registered file exists",
     "result": "pass",
-    "detail": "428 registered"
+    "detail": "495 registered"
   },
   {
     "area": "Inventory",
@@ -13,7 +13,7 @@
   },
   {
     "area": "SVG",
-    "check": "All 106 SVG files parse",
+    "check": "All 126 SVG files parse",
     "result": "pass",
     "detail": ""
   },
@@ -31,7 +31,7 @@
   },
   {
     "area": "PNG",
-    "check": "244 PNG files open and match their documented pixel size",
+    "check": "284 PNG files open and match their documented pixel size",
     "result": "pass",
     "detail": ""
   },
@@ -50,6 +50,30 @@
   {
     "area": "Fidelity",
     "check": "Corporate app icon geometry matches Round 3",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Lockups",
+    "check": "Every product has all 11 lockup files (5 products, 55 SVG files)",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Lockups",
+    "check": "Boundary check: 100 cases (5 products, cap heights 11, 12, 16, 19, 20 px, light and dark, full-colour and operational): the file the rule chooses has the expected first-A fill, letter fill, descriptor fill and descriptor weight",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Lockups",
+    "check": "In every boundary case the descriptor is at least 4.5:1 and the first A at least 3:1 (4.5:1 under 20 px) on the surface the file is for",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "area": "Lockups",
+    "check": "The wordmark outlines are identical in every full-colour lockup variant; only fills and descriptor weight differ",
     "result": "pass",
     "detail": ""
   },

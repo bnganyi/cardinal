@@ -134,10 +134,14 @@ def build_products():
         st = 'Provisional' if k in ('trade', 'procurement') else 'Approved'; note = {'trade': PROV_TRADE, 'procurement': PROV_PROC}.get(k, '')
         for slug, (svg, W, H), bg, purpose, sizes in (
             ('light', lockup(k), 'Light', f'CARDINAL {label} lockup: master wordmark, hairline, descriptor in the product accent.', (480, 960, 1920)),
-            ('reversed', lockup(k, 'dark'), 'Midnight or dark', f'CARDINAL {label} lockup reversed, accent lifted for Midnight ({pcol_dark(k).upper()}).', (480, 960, 1920)),
+            ('reversed', lockup(k, 'dark'), 'Midnight or dark', f'CARDINAL {label} lockup reversed for a wordmark cap height of 20 px or more: first A #BE2E4B, descriptor in the lifted accent ({pcol_dark(k).upper()}).', (480, 960, 1920)),
             ('neutral-light', lockup(k, neutral=True), 'Light', f'CARDINAL {label} lockup with a one-colour Midnight wordmark and an accent descriptor, for working screens.', (480, 960)),
+            ('reversed-lifted', lockup(k, 'dark', lifted=True), 'Midnight or dark', f'CARDINAL {label} reversed for a wordmark cap height of 12 to 19 px: first A lifted to #CD5E74 (4.5:1), descriptor Sora Light in the lifted accent ({pcol_dark(k).upper()}).', (480, 960)),
+            ('neutral-dark', lockup(k, 'dark', neutral=True), 'Midnight or dark', f'CARDINAL {label} for working screens on Midnight or dark: all-white wordmark, descriptor in the lifted accent ({pcol_dark(k).upper()}), Sora Light. Cap height 12 px or more.', (480, 960)),
+            ('neutral-small-light', lockup(k, neutral=True, small=True), 'Light', f'CARDINAL {label} for working screens, light, under 12 px cap height: Midnight wordmark, descriptor in the accent, Sora Regular.', (240, 480)),
+            ('neutral-small-dark', lockup(k, 'dark', neutral=True, small=True), 'Midnight or dark', f'CARDINAL {label} for working screens, dark, under 12 px cap height: all-white wordmark, descriptor in the lifted accent ({pcol_dark(k).upper()}), Sora Regular.', (240, 480)),
             ('small-light', lockup(k, small=True), 'Light', f'CARDINAL {label} lockup with a Sora Regular descriptor, for a wordmark cap height under 12 px.', (240, 480)),
-            ('small-reversed', lockup(k, 'dark', small=True), 'Midnight or dark', f'CARDINAL {label} reversed, Sora Regular descriptor and #CD5E74 first A, for a wordmark cap height under 12 px.', (240, 480)),
+            ('small-reversed', lockup(k, 'dark', small=True), 'Midnight or dark', f'CARDINAL {label} reversed for a wordmark cap height under 12 px: first A #CD5E74, descriptor Sora Regular in the lifted accent.', (240, 480)),
             ('black', lockup(k, mono='#000000'), 'Light', f'CARDINAL {label} in one colour, black.', (960,)),
             ('white', lockup(k, mono=WHITE), 'Dark', f'CARDINAL {label} in one colour, white.', (960,))):
             put(f'{G}/lockups/svg/cardinal-{k}-lockup-{slug}.svg', svg, purpose=purpose, background=bg, size=f'vector (outlined), aspect {W/H:.2f}:1', status=st, source=S, note=note, group=G)

@@ -1,4 +1,4 @@
-"""Cardinal Brand Guidelines v1.0 (release candidate). Editable source: this file generates guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.html;
+"""Cardinal Brand Guidelines v1.0 (release candidate). Editable source: this file generates guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.html;
 the PDF is that page printed by Chromium.  python3 guidelines.py  (run after the artwork and previews exist)."""
 import shutil, re
 from assets import *
@@ -45,7 +45,7 @@ def tl(key, s, **kw): return svg_sized(icon_svg(key, **kw), s, s)
 def tag(t, k=''): return f'<span class="tag {k}">{t}</span>'
 
 CSS = r"""
-@page{size:A4;margin:17mm 16mm 20mm 16mm;@bottom-left{content:"Cardinal Brand Guidelines v1.0 \00B7  Release candidate";font:7pt Inter,sans-serif;color:#667085}@bottom-right{content:counter(page);font:7pt Inter,sans-serif;color:#667085}}
+@page{size:A4;margin:17mm 16mm 20mm 16mm;@bottom-left{content:"Cardinal Brand Guidelines v1.0 \00B7  Release candidate 2";font:7pt Inter,sans-serif;color:#667085}@bottom-right{content:counter(page);font:7pt Inter,sans-serif;color:#667085}}
 @page :first{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 body{font-size:9.6pt}
 section.chap{break-before:page} h2,h3,h4{break-after:avoid} h2{font-size:22pt;margin-bottom:2mm} .lede{margin-bottom:6mm}
@@ -69,7 +69,7 @@ def cover():
     big_svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' + corp_a_svg('#13213A') + '</svg>'
     big = '<div class="big">' + svg_sized(big_svg, 150, 150) + '</div>'
     return f'''<div class="cover">{wm_w(230, "a1", WHITE, DK)}{big}
-<div class="k">Brand guidelines</div><h1>Cardinal<br>Brand Guidelines</h1><div class="rc">Version 1.0 \u00b7 Release candidate</div>
+<div class="k">Brand guidelines</div><h1>Cardinal<br>Brand Guidelines</h1><div class="rc">Version 1.0 \u00b7 Release candidate 2</div>
 <div class="meta">17 December 2026<br>Corporate identity approved by the founder. This candidate is for review; public rollout is a separate decision.<br>Files, palette and templates: the v1.0 release folder.</div></div>'''
 
 def intro():
@@ -159,7 +159,7 @@ def typography():
 <tr><td><b>Inter</b></td><td>Product screens, body text, tables, forms, documents</td><td>Regular 400, Medium 500, SemiBold 600</td><td>0 (use the font\u2019s own spacing)</td><td class="mono">Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif</td></tr>
 <tr><td><b>IBM Plex Mono</b></td><td>Amounts in tables, references, code, identifiers</td><td>Regular 400, Medium 500</td><td>0</td><td class="mono">"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace</td></tr></table>
 <div class="grid g2"><div>{stack(f'<span style="font:500 26pt Sora;color:{MID}">Business software, built to last.</span>')}<p class="cap">Sora Medium, display. The line is a homepage example, not final copy.</p></div>
-<div>{stack(f'<span style="font:10pt/1.5 Inter;color:{MID}">Inter Regular for body text. A statement of account lists each payment against the member it was received for, and flags what needs review.</span>')}<p class="cap">Inter Regular, 10 pt on 15 pt.</p></div></div>
+<div>{stack(f'<span style="font:10pt/1.5 Inter;color:{MID}">Inter Regular for body text. Sample paragraph: names, amounts and dates set in a clear, even rhythm, with the most important figure first.</span>')}<p class="cap">Inter Regular, 10 pt on 15 pt.</p></div></div>
 <h3>African-language coverage</h3>
 <p>Only Inter, of the three families, contains the Hausa, Yoruba and Akan letters we checked. Sora and IBM Plex Mono do not.</p>
 <table><tr><th>Letters checked</th><th>Inter</th><th>Sora</th><th>IBM Plex Mono</th></tr>
@@ -187,13 +187,31 @@ def products():
     return f'''<section class="chap"><p class="kick">4 \u00b7 Product lockups and icons</p><h2>Product lockups</h2>
 <p class="lede">Every product is the same corporate wordmark, a hairline and a descriptor. The corporate lettering is never changed. The descriptor and the app icon carry the product.</p>
 <h3>Construction</h3><ul><li>CARDINAL, then a hairline (1.7 units, 28% opacity of the wordmark colour), then the product name in Sora Light capitals, tracked +0.2 em, 60% of the wordmark cap height.</li><li>The gap each side of the hairline is 0.62 of the cap height.</li><li>The descriptor is set in the product accent on light surfaces and the lifted accent on Midnight. The first A stays crimson (lifted on dark).</li><li>On working screens the wordmark may be one colour Midnight and the descriptor keeps the accent where it is legible (the \u201cneutral\u201d files).</li></ul>
-<div class="grid g2">{lins}{lastrow}</div><p class="cap">Files: {lnk("products/lockups/svg/", "products/lockups/svg/")} (light, reversed, neutral-light, small-light, small-reversed, black, white). Trade and Procurement are provisional.</p>
+<div class="grid g2">{lins}{lastrow}</div><p class="cap">Files: {lnk("products/lockups/svg/", "products/lockups/svg/")}, eleven per product. Trade and Procurement are provisional.</p>
+<h3>Choosing the file: surface, use and cap height</h3>
+<p>Measure the <b>wordmark cap height</b> (the height of the capital letters of CARDINAL, not the whole lockup). Two thresholds apply and they are the same for every product: <b>20 px</b>, below which the reversed first A is lifted from #BE2E4B to #CD5E74, and <b>12 px</b>, below which the descriptor changes from Sora Light to Sora Regular. Light surfaces keep the first A in #B51232 at every size. Below <b>10 px</b> there is no lockup: use the wordmark alone, or the product icon, and name the product in Inter.</p>
+<table class="lk"><tr><th>Use</th><th>Surface</th><th>Under 12 px</th><th>12 to 19 px</th><th>20 px and over</th></tr>
+<tr><td rowspan="2"><b>Full colour</b><br><span class="small">marketing, documents, covers, anywhere the red A belongs</span></td><td>Light</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-small-light.svg", "small-light")}</td><td colspan="2">{lnk("products/lockups/svg/cardinal-people-lockup-light.svg", "light")}</td></tr>
+<tr><td>Midnight or dark</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-small-reversed.svg", "small-reversed")}</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-reversed-lifted.svg", "reversed-lifted")}</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-reversed.svg", "reversed")}</td></tr>
+<tr><td rowspan="2"><b>Operational</b><br><span class="small">sign-in, application headers, switchers, working screens: one-colour wordmark, accent descriptor</span></td><td>Light</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-neutral-small-light.svg", "neutral-small-light")}</td><td colspan="2">{lnk("products/lockups/svg/cardinal-people-lockup-neutral-light.svg", "neutral-light")}</td></tr>
+<tr><td>Midnight or dark</td><td>{lnk("products/lockups/svg/cardinal-people-lockup-neutral-small-dark.svg", "neutral-small-dark")}</td><td colspan="2">{lnk("products/lockups/svg/cardinal-people-lockup-neutral-dark.svg", "neutral-dark")}</td></tr></table>
+<p class="small">File names above use People as the example; every product has all eleven. {lnk("products/lockups/lockup-rules.json", "lockup-rules.json")} states the same rule for code.</p>
+<h3>What is in each file</h3>
+<table class="lk"><tr><th>File</th><th>First A</th><th>Other letters</th><th>Descriptor colour</th><th>Descriptor weight</th></tr>
+<tr><td>light</td><td>#B51232</td><td>Midnight</td><td>accent</td><td>Light</td></tr><tr><td>small-light</td><td>#B51232</td><td>Midnight</td><td>accent</td><td>Regular</td></tr>
+<tr><td>reversed</td><td>#BE2E4B</td><td>White</td><td>lifted accent</td><td>Light</td></tr><tr><td>reversed-lifted</td><td>#CD5E74</td><td>White</td><td>lifted accent</td><td>Light</td></tr><tr><td>small-reversed</td><td>#CD5E74</td><td>White</td><td>lifted accent</td><td>Regular</td></tr>
+<tr><td>neutral-light</td><td>Midnight</td><td>Midnight</td><td>accent</td><td>Light</td></tr><tr><td>neutral-small-light</td><td>Midnight</td><td>Midnight</td><td>accent</td><td>Regular</td></tr>
+<tr><td>neutral-dark</td><td>White</td><td>White</td><td>lifted accent</td><td>Light</td></tr><tr><td>neutral-small-dark</td><td>White</td><td>White</td><td>lifted accent</td><td>Regular</td></tr></table>
+<p class="small">The accent is the product colour on light surfaces. The lifted accent is the same hue lightened to 4.5:1 on Midnight (the value is in the palette). The black and white one-colour files carry no accent and are for print, engraving and single-colour reproduction only; do not use them on screens where the product accent is available.</p>
+{fig("lockup-proof-connect-full-colour-enlarged.png", "Cardinal Connect, full colour, at wordmark cap heights 11, 12, 16, 19 and 20 px, enlarged 2\u00d7. The reversed A changes at 20 px and the descriptor weight at 12 px; each row is labelled with the file used.")}
+{fig("lockup-proof-procurement-operational-enlarged.png", "Cardinal Procurement, operational, the same five cap heights. The wordmark stays all Midnight or all white; only the descriptor carries the accent and its weight changes at 12 px.")}
+<p class="small">Both pairs for each product, an actual-size sheet and the machine-readable results of the 100-case boundary check are in the release: {lnk("guidelines/figures/", "guidelines/figures/")} and {lnk("products/lockups/lockup-boundary-checks.csv", "lockup-boundary-checks.csv")}.</p>
 <h3>Descriptor exceptions and long names</h3>
 <table><tr><th>Product</th><th>Category line</th><th>Lockup aspect</th><th>Min width, cap 10 px</th><th>Width, cap 12 px</th><th>Status</th></tr>{rows}</table>
-<ul><li><b>Under 12 px cap height</b> (about 105 px wordmark width): use the Sora Regular descriptor ({lnk("products/lockups/svg/cardinal-people-lockup-small-light.svg", "-small-light")} and {lnk("products/lockups/svg/cardinal-people-lockup-small-reversed.svg", "-small-reversed")}). In the reversed small file the first A is #CD5E74.</li>
-<li><b>Under 10 px cap height:</b> use the wordmark alone and name the product in Inter beside it.</li>
+<ul><li><b>Under 12 px cap height</b> (about 105 px wordmark width): the Sora Regular descriptor, in the small files above. The Light stem is 0.62 px at a 10 px cap height and greys out.</li>
+<li><b>Under 10 px cap height:</b> no lockup. Use the wordmark alone (not below 80 px wide) or the product icon, and name the product in Inter beside it.</li>
 <li><b>Long names.</b> PROCUREMENT (11 letters) is the longest lockup proven (18.6 : 1). A new name longer than that needs a design review before it is adopted.</li>
-<li><b>Mobile headers.</b> At 390 px wide, PEOPLE and PROCUREMENT both fit a header at cap height 14 px.</li></ul>
+<li><b>Headers.</b> The preferred header lockup is the operational file at cap height 14 px. If space is short, step down to 12 px with the same file; below 12 px switch to the neutral-small file; below 10 px replace the lockup with the product icon and the product name as text. At 390 px wide, PEOPLE and PROCUREMENT both fit at cap height 14 px.</li></ul>
 <h3>App icons</h3><div class="grid g6">{icons}</div>
 <ul><li>Tile 100 units, corner radius 22.4, white glyph on the accent. The corporate icon is a white A on Midnight.</li><li>Glyphs are flat-ended, built from discs, rectangles and polygons at 90\u00b0 and 45\u00b0, and sit inside a 56-unit safe zone.</li><li>Shape carries recognition, colour is secondary: in greyscale the tiles converge, so shapes are kept distinct. The closest pair among the twenty overlaps by 66% (Inventory and Compliance); among the five products and the corporate A it is lower.</li><li>Platform exports are in {lnk("app-icons/", "app-icons/")}: iOS 1024 (opaque square; the system rounds it), Android adaptive foreground and monochrome (glyph inside the 66 dp safe zone), Play 512, PWA any and maskable.</li></ul>
 {fig("installed-apps.png", "Installed apps at phone sizes beside the corporate A. The shapes, not only the colours, tell them apart.")}
@@ -268,8 +286,8 @@ def apps():
 <h3>Digital</h3>{fig("app-homepage.png", "Homepage opening in the approved restrained direction: Midnight and light, crimson only as the small signature in the mark. The line \u201cBusiness software, built to last.\u201d is an example, not final copy. A separate website brief will follow.")}
 {fig("app-laptop.png", "A product screen with the working one-colour wordmark and the product identity in the header.")}
 <h3>Stationery and print</h3>{cards}
-<div class="grid g2"><div>{fig("print-letterhead.png", "Letterhead, A4. " , w="100%")}<p class="cap">{lnk("print/cardinal-letterhead-A4.pdf")} and {lnk("templates/Cardinal_Letterhead_Template_v1.0-rc1.docx", "the Word template")}</p></div>
-<div>{fig("print-proposal-cover.png", "Proposal template cover (Word).", w="100%")}<p class="cap">{lnk("templates/Cardinal_Proposal_Template_v1.0-rc1.docx", "Proposal template")}; the presentation template is {lnk("templates/Cardinal_Presentation_Template_v1.0-rc1.pptx", "here")}.</p></div></div>
+<div class="grid g2"><div>{fig("print-letterhead.png", "Letterhead, A4. " , w="100%")}<p class="cap">{lnk("print/cardinal-letterhead-A4.pdf")} and {lnk("templates/Cardinal_Letterhead_Template_v1.0-rc2.docx", "the Word template")}</p></div>
+<div>{fig("print-proposal-cover.png", "Proposal template cover (Word).", w="100%")}<p class="cap">{lnk("templates/Cardinal_Proposal_Template_v1.0-rc2.docx", "Proposal template")}; the presentation template is {lnk("templates/Cardinal_Presentation_Template_v1.0-rc2.pptx", "here")}.</p></div></div>
 <h3>Presentations and email</h3><div class="grid g2"><div>{fig("print-deck-title.png", "Presentation: title slide.")}</div><div>{fig("print-deck-family.png", "Presentation: the family, title-only layout.")}</div></div>
 {fig("email-signature.png", "Email signature. Tables and inline styles only, Arial (the client\u2019s own font) and a 150 px wordmark image at 2x; the plain-text fallback is in the email folder. All personal details are placeholders.", w="62%")}
 <h3>Signage</h3>{fig("app-reception.png", "Reception wall lettering: dimensional letters with a lacquered crimson A on Midnight. A fabricator takes the outline drawings in print/pdf at the size drawn, with the clear space X.")}
@@ -285,7 +303,7 @@ def files():
 <tr><td>{lnk("favicons/", "favicons/")}</td><td>favicon.ico, SVG, PNGs, Apple touch icon, web manifest and head snippet</td></tr>
 <tr><td>{lnk("avatars/", "avatars/")}</td><td>Light and dark avatars, product avatars</td></tr>
 <tr><td>{lnk("app-icons/", "app-icons/")}</td><td>Per product: SVG master, PNG ladder, iOS, Android adaptive and monochrome, Play, PWA any and maskable</td></tr>
-<tr><td>{lnk("products/", "products/")}</td><td>Product lockups (7 variants each), icons, glyphs</td></tr>
+<tr><td>{lnk("products/", "products/")}</td><td>Product lockups (11 variants each), icons, glyphs</td></tr>
 <tr><td>{lnk("palette/", "palette/")}</td><td>Palette as JSON, CSS tokens and CSV</td></tr>
 <tr><td>{lnk("print/", "print/")}</td><td>Vector PDFs, business card, letterhead</td></tr>
 <tr><td>{lnk("templates/", "templates/")}</td><td>Proposal and letterhead (Word), presentation (PowerPoint)</td></tr>
@@ -306,17 +324,17 @@ cd release &amp;&amp; python3 make_release.py</pre>
 <tr><td>Printer proofs, CMYK and spot conversion, signage fabrication proofs</td><td>Design with the printer</td></tr>
 <tr><td>Real-device icon checks; accessibility audit of live screens; Word and PowerPoint (not LibreOffice) check of the templates</td><td>Code and QA, as assigned by the owner</td></tr>
 <tr><td>Refinement of the People and Trade glyphs as those products near release</td><td>Design</td></tr></table>
-<h3>Changelog</h3><table><tr><th>Version</th><th>Date</th><th>Change</th></tr><tr><td>1.0.0-rc1</td><td>17 December 2026</td><td>First release candidate: guidelines, asset library, adoption handoff. Corporate identity approved by the founder (Route 2, Open A, treatment A1).</td></tr></table></section>'''
+<h3>Changelog</h3><table><tr><th>Version</th><th>Date</th><th>Change</th></tr><tr><td>1.0.0-rc2</td><td>17 December 2026</td><td>Corrected product lockups after Strategy\u2019s review: eleven variants per product with operational files for dark surfaces and the small sizes, a reversed file for 12 to 19 px cap height, one selection rule (table, JSON), and a 100-case boundary check. The approved identity is unchanged. RC1 is preserved in the repository archive.</td></tr><tr><td>1.0.0-rc1</td><td>17 December 2026</td><td>First release candidate: guidelines, asset library, adoption handoff. Corporate identity approved by the founder (Route 2, Open A, treatment A1).</td></tr></table></section>'''
 
 def page():
     body = cover() + intro() + mark() + colour() + typography() + products() + extend() + access() + prohibited() + apps() + files()
-    return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cardinal Brand Guidelines v1.0 (release candidate)</title><style>{FONTS}{BASE}{CSS}</style></head><body>{body}</body></html>'
+    return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cardinal Brand Guidelines v1.0 (release candidate 2)</title><style>{FONTS}{BASE}{CSS}</style></head><body>{body}</body></html>'
 
 def build():
     global LINKMODE
     prepare_figures()
     os.makedirs(os.path.join(R, 'guidelines'), exist_ok=True)
-    LINKMODE = 'relative'; write(os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0-rc1.html'), page())
+    LINKMODE = 'relative'; write(os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0-rc2.html'), page())
     LINKMODE = 'github'; stage_html = os.path.join(HERE, '_stage', 'guidelines_pdf.html')
     # the PDF page must sit next to figures/: write it into guidelines/ under a scratch name, render, then remove
     tmp = os.path.join(R, 'guidelines', '_pdf_source.html'); write(tmp, page()); LINKMODE = 'relative'

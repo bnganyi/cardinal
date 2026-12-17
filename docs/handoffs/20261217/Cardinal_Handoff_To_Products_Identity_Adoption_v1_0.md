@@ -1,8 +1,8 @@
 # Cardinal identity adoption guide for the five products — Design and Code
 
-**17 December 2026 · Version 1 (release candidate) · Claude Design → Design and Code for Accord, People, Connect, Trade and Procurement, via Strategy and Requirements (Codex) and the owner**
+**17 December 2026 · Version 1, release candidate 2 (RC2) · Claude Design → Design and Code for Accord, People, Connect, Trade and Procurement, via Strategy and Requirements (Codex) and the owner**
 
-**Status** — Release candidate, pending review. This is the one authoritative guide for how a product takes on the approved Cardinal identity. Each product repository should link to it and to the versioned assets, not copy it.
+**Status** — Release candidate 2, pending review. RC2 corrects the lockup file choice for operational headers and for reversed lockups at 12 to 19 px; see section 3. RC1 is preserved in `brand/cardinal-identity/archive/rc1/`. This is the one authoritative guide for how a product takes on the approved Cardinal identity. Each product repository should link to it and to the versioned assets, not copy it.
 
 > **No technical renames or cross-repository rollout are authorised here.** This guide says what the public identity is and how to adopt it when the owner assigns the work. It does not rename repositories, packages, APIs or data, and it does not start any product's rollout.
 
@@ -11,7 +11,7 @@
 **Where things are** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Paths below are relative to this file.
 
 - Assets, palette, templates, manifest: [`brand/cardinal-identity/v1.0/`](../../../brand/cardinal-identity/v1.0/) (read its [README](../../../brand/cardinal-identity/v1.0/README.md); every file is in the [manifest](../../../brand/cardinal-identity/v1.0/MANIFEST.csv) with its purpose, background, size, version and status)
-- Rules and drawings: [Brand Guidelines v1.0 (PDF)](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf)
+- Rules and drawings: [Brand Guidelines v1.0 (PDF)](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf)
 - Colours for code: [`palette/cardinal-tokens.css`](../../../brand/cardinal-identity/v1.0/palette/cardinal-tokens.css) and [`cardinal-palette.json`](../../../brand/cardinal-identity/v1.0/palette/cardinal-palette.json)
 - Pictures below: [`images-v1/`](images-v1/)
 
@@ -22,7 +22,7 @@
 3. **Crimson is a signature.** Signature Crimson #B51232 is the first A of the wordmark and nothing else. It is not a button, panel, hero or error colour.
 4. **Midnight carries the product.** Ordinary actions, selection and chart emphasis stay Midnight #0B1628. Operational red (#D92D20) is only for errors and destructive actions, and a destructive action is labelled in words. Every status pairs an icon with text.
 5. **Product accents are brand surfaces only**: descriptors, app icons, switchers, sign-in identity, headers, product cards, collateral and document covers. Not status, not ordinary controls.
-6. **Dark surfaces use the lifted values.** Reversed first A #BE2E4B (#CD5E74 when the wordmark cap height is under 20 px); each accent has a lifted value in the palette file.
+6. **Dark surfaces use the lifted values.** Reversed first A #BE2E4B at a wordmark cap height of 20 px or more, #CD5E74 below 20 px; each accent has a lifted value in the palette file. Use the file table in section 3 rather than choosing a colour by hand.
 
 ## 2. The five products
 
@@ -42,11 +42,8 @@ Link to the versioned path; do not copy a variant into your repository and edit 
 
 | Need | File (under `brand/cardinal-identity/v1.0/`) |
 |---|---|
-| Product lockup, light | `products/lockups/svg/cardinal-<product>-lockup-light.svg` |
-| Product lockup on Midnight | `...-lockup-reversed.svg` |
-| Working screens: one-colour wordmark, accent descriptor | `...-lockup-neutral-light.svg` |
-| Small sizes (wordmark cap height under 12 px) | `...-lockup-small-light.svg`, `...-lockup-small-reversed.svg` |
-| One colour (print, stamps) | `...-lockup-black.svg`, `...-lockup-white.svg` |
+| **Choose the lockup file** | By surface, use and **wordmark cap height** (the capital letters of CARDINAL, in px, not the whole lockup): table below and `products/lockups/lockup-rules.json` |
+| One colour (print, stamps) | `products/lockups/svg/cardinal-<product>-lockup-black.svg`, `...-lockup-white.svg` (no accent; never on screens where the accent is available) |
 | Corporate wordmark | `wordmark/svg/cardinal-wordmark-{full-colour,reversed,reversed-small,midnight,black,white}.svg` |
 | Product icon | `app-icons/<product>/cardinal-<product>-icon.svg`, PNG ladder in `png/` |
 | Browser-tab icon | `app-icons/<product>/favicon/` (`favicon.svg`, 16, 32, 48 px PNG, `favicon.ico`) |
@@ -59,19 +56,31 @@ Link to the versioned path; do not copy a variant into your repository and edit 
 | Email signature | `email/` |
 | Document templates | `templates/` and `print/` |
 
+**Lockup files** (`products/lockups/svg/cardinal-<product>-lockup-<variant>.svg`; every product has all eleven variants)
+
+| Use | Surface | Under 12 px | 12 to 19 px | 20 px and over |
+|---|---|---|---|---|
+| Full colour (documents, covers, marketing) | Light | `small-light` | `light` | `light` |
+| Full colour | Midnight or dark | `small-reversed` | `reversed-lifted` | `reversed` |
+| Operational (sign-in, header, switcher, working screens) | Light | `neutral-small-light` | `neutral-light` | `neutral-light` |
+| Operational | Midnight or dark | `neutral-small-dark` | `neutral-dark` | `neutral-dark` |
+
+Below 10 px cap height there is no lockup: use the product icon and the product name as text in Inter. The first A is #B51232 on light at every size; on dark it is #BE2E4B at 20 px and over and #CD5E74 below 20 px. The descriptor is Sora Light from 12 px, Sora Regular below. Operational files keep the wordmark entirely Midnight (light) or white (dark) and put the accent in the descriptor only (lifted to 4.5:1 on dark).
+
+
 The corporate set (`app-icons/corporate`, `favicons/`) is for the Cardinal website and the corporate app, not for a product.
 
 ## 4. Where it goes: surface by surface
 
 | Surface | What to use | Rules and acceptance |
 |---|---|---|
-| **Sign-in** | Neutral lockup (Midnight wordmark, accent descriptor) at cap height 16 px or more; the product name as text beneath or in the title | No crimson control. Primary button Midnight. Dark mode uses the reversed lockup. |
-| **Application header** | Neutral lockup, cap height 14 px or more (small variants below 12 px); avatar on the right | The accent appears only in the descriptor and icon. At 390 px wide PEOPLE and PROCUREMENT both fit at cap height 14 px. |
+| **Sign-in** | Operational lockup at cap height 16 px or more (`neutral-light`; `neutral-dark` in dark mode); the product name as text beneath or in the title | No crimson control. Primary button Midnight. Dark mode uses `neutral-dark`, not `reversed`, so the wordmark stays all white. |
+| **Application header** | Operational lockup at the preferred cap height of 14 px (`neutral-light` or `neutral-dark`); avatar on the right | The accent appears only in the descriptor and icon. At 390 px wide PEOPLE and PROCUREMENT both fit at 14 px. If space is short, step down to 12 px with the same file; below 12 px use `neutral-small-light` or `neutral-small-dark`; below 10 px drop the lockup for the product icon and the product name as text. |
 | **Product switcher** | Icon tile (or white glyph on the accent) plus the product name; current product marked by text weight and a Midnight indicator | Do not rely on colour to show which is current. Provisional products keep the same treatment. |
 | **Browser tab** | `<title>Cardinal <Product></title>`; the product favicon set | Check the glyph at 16 px in Chrome, Safari and Firefox. Set `theme-color` to Midnight unless the product chooses its accent. |
 | **Phone home screen** | Platform icon exports; label “<Product>” or “Cardinal <Product>” per platform length limits | Check at 60, 40, 29 and 20 pt beside the other four. Shapes, not only colours, tell the products apart. |
 | **Reports, statements, exports (PDF and print)** | Light lockup at the top left; a short accent rule under it; title in Sora Medium or Inter Medium; footer carrying the verified registered legal name | The footer text in the templates is a placeholder; replace it with the exact registered name Strategy confirms. Cardinal ICT is legal use only. |
-| **Email** | Plain-text first; if branded, the light lockup at 150 px wide (2x image) in a table layout, with alt text | Test with images off. Use the signature files for people; system notifications use the product lockup. |
+| **Email** | Plain-text first; if branded, the light lockup at 150 px wide (2x image; cap height 10 px or more) in a table layout, with alt text | Test with images off. Use the signature files for people; system notifications use the product lockup. |
 | **Product cards and marketing** | Icon tile, descriptor, category line; Midnight and light surfaces | No red panels or heroes. Website work follows a separate brief. |
 | **Error and empty states, system messages** | Wordmark in one colour; status colours with icon and text | Product accents are not status colours. |
 | **Documents and templates** | The Word and PowerPoint templates; install `fonts/static` first | All bracketed items are placeholders. |
@@ -98,9 +107,9 @@ These are illustrative reconstructions of Connect, not screenshots. The “befor
 
 ![Sign-in, before and after](images-v1/02-sign-in-before-after.png)
 
-**Statement and email.** In the Payments repository “statements” are inbound bank and provider statements, so whether Connect produces an outbound statement is for the Connect team to confirm. The specimen shows how any outbound document or notification carries the identity.
+**Outbound documents and email.** Which documents or messages Cardinal Connect sends is for the Connect team to confirm; in the Payments repository “statements” are inbound bank and provider statements, so this guide does not say that Connect produces statements or any particular notification. The specimen uses placeholder titles and text to show how any outbound document or notification carries the identity.
 
-![Statement and email, before and after](images-v1/03-statement-and-email-before-after.png)
+![Outbound document and email, before and after](images-v1/03-document-and-email-before-after.png)
 
 ## 6. Legacy names
 
@@ -142,17 +151,17 @@ Retire legacy artwork by replacing the files under their existing paths when you
 **Design team (per product)**
 
 - [ ] Wordmark and lockups come from the v1.0 files, unmodified, with clear space X and above the minimum sizes
-- [ ] Sign-in, header and switcher use the neutral lockup and the accent only for descriptor and icon; no red panels or buttons
+- [ ] Sign-in, header and switcher use the operational lockup for the surface (`neutral-light` or `neutral-dark`, small variants below 12 px) and the accent only for descriptor and icon; no red panels or buttons
 - [ ] Status screens use icon plus text; Midnight primary actions; destructive actions labelled in words; the Connect example is reproduced where the product has the same states
 - [ ] App icon checked at 60, 40, 29 and 20 pt beside the other four and in greyscale
-- [ ] Dark surfaces use the lifted accent and the lifted first A
+- [ ] Dark surfaces use the file the table in section 3 gives for the cap height, which carries the lifted accent and, below 20 px, the lifted first A
 - [ ] Reports, documents and templates carry the lockup and a verified legal footer; placeholders replaced
 - [ ] Provisional items are marked (Trade hue; Procurement name) and nothing depends on them
 - [ ] Hausa, Yoruba and Akan text, where shown, is set in Inter
 
 **Code team (per product)**
 
-- [ ] Assets consumed from the versioned release path (record the version, `1.0.0-rc1` until final); no hand-edited or redrawn copies
+- [ ] Assets consumed from the versioned release path (record the version, `1.0.0-rc2` until final); no hand-edited or redrawn copies
 - [ ] Colours from the tokens file or JSON, not hard-coded hex; corporate, product and status groups kept separate
 - [ ] Page title, favicon set, `theme-color`, web manifest and store or platform icons updated
 - [ ] Every public string checked: titles, headings, emails, exports, `aria-label`, alt text, error pages; a search for the legacy names finds only internal identifiers and history

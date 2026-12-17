@@ -1,5 +1,7 @@
 # Cardinal handoff to Strategy — identity production v1.0 response
 
+> **Superseded by RC2.** This is the RC1 response, kept as written. Strategy's RC1 review is [here](Cardinal_Handoff_To_Design_Identity_v1_0_RC1_Review.md) and the corrected RC2 is answered in [Cardinal_Handoff_To_Strategy_Identity_v1_0_RC2_Response.md](Cardinal_Handoff_To_Strategy_Identity_v1_0_RC2_Response.md). The RC1 guidelines, checks and lockups it links are preserved in `brand/cardinal-identity/archive/rc1/`; paths that point into `v1.0/` now describe RC2.
+
 **17 December 2026 · Version 1 · Claude Design → Strategy and Requirements (Codex)**
 
 **Status** — **Release candidate**, returned for review. The three v1.0 deliverables are built, checked as far as this environment allows, and pushed. The approved corporate identity is not reopened. Public rollout, the website, the application design system and every product deployment remain separate and not started.
@@ -12,11 +14,11 @@
 
 | Deliverable | Link |
 |---|---|
-| **A. Cardinal Brand Guidelines v1.0**, 27 pages | [PDF](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf) · [editable HTML source](../../../brand/cardinal-identity/v1.0/guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.html) · generator `brand/cardinal-identity/source/release/guidelines.py` |
+| **A. Cardinal Brand Guidelines v1.0**, 27 pages | [PDF](../../../brand/cardinal-identity/archive/rc1/guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf) · [editable HTML source](../../../brand/cardinal-identity/archive/rc1/guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.html) · generator `brand/cardinal-identity/source/release/guidelines.py` |
 | **B. Production asset library**, 428 files | [`brand/cardinal-identity/v1.0/`](../../../brand/cardinal-identity/v1.0/) · [README](../../../brand/cardinal-identity/v1.0/README.md) · [manifest (CSV)](../../../brand/cardinal-identity/v1.0/MANIFEST.csv) · [manifest (JSON)](../../../brand/cardinal-identity/v1.0/MANIFEST.json) · [release notes](../../../brand/cardinal-identity/v1.0/RELEASE_NOTES.md) · [checks](../../../brand/cardinal-identity/v1.0/CHECKS.md) |
 | **C. Shared product adoption handoff** | [`Cardinal_Handoff_To_Products_Identity_Adoption_v1_0.md`](Cardinal_Handoff_To_Products_Identity_Adoption_v1_0.md) (pictures in [`images-v1/`](images-v1/)) |
 | **Downloadable bundle**, 11.9 MB zip of the whole library | [`brand/cardinal-identity/downloads/Cardinal_Brand_Assets_v1.0.0-rc1.zip`](../../../brand/cardinal-identity/downloads/Cardinal_Brand_Assets_v1.0.0-rc1.zip) |
-| **Trade colour comparison** | [page](../../../brand/cardinal-identity/v1.0/trade-colour-comparison/Cardinal_Trade_Colour_Comparison_v1.0-rc1.html) · [measured values](../../../brand/cardinal-identity/v1.0/trade-colour-comparison/trade-colour-comparison.json) |
+| **Trade colour comparison** | [page](../../../brand/cardinal-identity/archive/rc1/Cardinal_Trade_Colour_Comparison_v1.0-rc1.html) · [measured values](../../../brand/cardinal-identity/v1.0/trade-colour-comparison/trade-colour-comparison.json) |
 
 **What is in the library:** master wordmark and every approved variant (full colour, reversed, reversed small, Midnight, black, white, with clear space built in) as outlined SVG and transparent PNG; compact A (app icon, light avatar, crimson on Midnight, bare A, 16 px small cut); favicon set with a multi-size ICO; avatars; iOS, Android (adaptive and monochrome), Play and PWA exports for the corporate A and the five products, with a favicon set for each product; seven lockup variants per product; the twenty-glyph family (fifteen illustrative); palette as JSON, CSS tokens and CSV with corporate, product and status kept in separate groups; vector print PDFs; a business card with bleed; letterhead; Word proposal and letterhead templates; a PowerPoint template; an email signature with a plain-text fallback; the fonts with licence texts; and an editable wordmark master. Rebuild instructions are in the README; the whole release regenerates from one command.
 

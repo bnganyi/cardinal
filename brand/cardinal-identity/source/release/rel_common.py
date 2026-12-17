@@ -14,7 +14,7 @@ from r3_apps import DK           # crimson lifted for Midnight (3:1)
 LIFT45 = lift(CRIM, MID, 4.5)    # 4.5:1 lift for text-size use on Midnight
 HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.dirname(HERE)   # re-assert: the star imports above define their own HERE
 WHITE = '#FFFFFF'; MIST = '#F3F6FA'
-VERSION = '1.0.0-rc1'
+VERSION = '1.0.0-rc2'
 RELEASE_DIR = os.path.abspath(os.path.join(SRC, '..', 'v1.0'))
 NODE_ENV = dict(os.environ, NODE_PATH=subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip())
 def write(path, text, mode='w'):

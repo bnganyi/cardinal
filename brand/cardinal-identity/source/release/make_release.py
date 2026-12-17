@@ -5,12 +5,14 @@ import build_release as B
 import assets as A
 from assets import *
 import print_email as PE
+import lockup_boundary as LB
 
 def stage_artwork():
     B.clean(); shutil.rmtree(os.path.join(R, 'print'), ignore_errors=True); shutil.rmtree(os.path.join(R, 'email'), ignore_errors=True)
     A.MANIFEST.clear(); A.JOBS.clear()
     B.build_palette(); B.build_wordmarks(); B.build_masters(); B.build_compact(); B.build_favicons_avatars(); B.build_app_icons(); B.build_product_favicons(); B.build_products()
     PE.build_print(); PE.build_email()
+    LB.write_outputs(LB.evaluate())
 
 def render():
     json.dump(A.JOBS, open(os.path.join(HERE, '_jobs_all.json'), 'w'))
@@ -34,8 +36,8 @@ def fonts():
 
 def trade():
     G = 'trade-colour-comparison'; out = os.path.join(R, G); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
-    TC_ = TC; write(os.path.join(out, 'Cardinal_Trade_Colour_Comparison_v1.0-rc1.html'), TC_.page())
-    reg(f'{G}/Cardinal_Trade_Colour_Comparison_v1.0-rc1.html', 'Trade colour comparison for the founder: olive, richer amber, ochre in light and dark lockups, tile, header and lineup, with a warning beside each, contrast and hue measures, recommendation.', 'n/a', 'html', 'Decision pending', 'trade_compare.py', 'Recommendation: ochre #8B6A00. Olive #68760F stays the provisional reference.', G)
+    TC_ = TC; write(os.path.join(out, 'Cardinal_Trade_Colour_Comparison_v1.0-rc2.html'), TC_.page())
+    reg(f'{G}/Cardinal_Trade_Colour_Comparison_v1.0-rc2.html', 'Trade colour comparison for the founder: olive, richer amber, ochre in light and dark lockups, tile, header and lineup, with a warning beside each, contrast and hue measures, recommendation.', 'n/a', 'html', 'Decision pending', 'trade_compare.py', 'Recommendation: ochre #8B6A00. Olive #68760F stays the provisional reference.', G)
     ms = [TC_.measures(c) for c in TC_.CANDS]
     write(os.path.join(out, 'trade-colour-comparison.json'), json.dumps(dict(recommended='ochre', reference='olive', method='CIELAB dE76; CVD simulation Machado et al. 2009 severity 1.0 (a calculation, not user testing)', candidates=[dict(c, **m) for c, m in zip(TC_.CANDS, ms)]), indent=2, default=str))
     reg(f'{G}/trade-colour-comparison.json', 'The measured values behind the comparison.', 'n/a', 'text', 'Decision pending', 'trade_compare.py', '', G)
@@ -64,24 +66,29 @@ def previews():
     subprocess.run(['pdftoppm', '-r', '110', '-png', os.path.join(R, 'print', 'cardinal-letterhead-A4.pdf'), os.path.join(pv, 'lh')], check=True); shutil.copy(os.path.join(pv, 'lh-1.png'), os.path.join(fg, 'print-letterhead.png'))
     td = os.path.join(R, 'templates')
     subprocess.run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', pv] + [os.path.join(td, x) for x in os.listdir(td)], capture_output=True, timeout=300)
-    subprocess.run(['pdftoppm', '-r', '110', '-png', '-f', '1', '-l', '1', os.path.join(pv, 'Cardinal_Proposal_Template_v1.0-rc1.pdf'), os.path.join(pv, 'prop')], check=True)
+    subprocess.run(['pdftoppm', '-r', '110', '-png', '-f', '1', '-l', '1', os.path.join(pv, 'Cardinal_Proposal_Template_v1.0-rc2.pdf'), os.path.join(pv, 'prop')], check=True)
     shutil.copy(os.path.join(pv, 'prop-1.png'), os.path.join(fg, 'print-proposal-cover.png'))
-    subprocess.run(['pdftoppm', '-r', '70', '-png', os.path.join(pv, 'Cardinal_Presentation_Template_v1.0-rc1.pdf'), os.path.join(pv, 'deck')], check=True)
+    subprocess.run(['pdftoppm', '-r', '70', '-png', os.path.join(pv, 'Cardinal_Presentation_Template_v1.0-rc2.pdf'), os.path.join(pv, 'deck')], check=True)
     shutil.copy(os.path.join(pv, 'deck-1.png'), os.path.join(fg, 'print-deck-title.png')); shutil.copy(os.path.join(pv, 'deck-5.png'), os.path.join(fg, 'print-deck-family.png'))
     shutil.copy(os.path.join(HERE, '_stage', 'email-preview.png'), os.path.join(fg, 'email-signature.png'))
 
+def lockup_proofs():
+    """Boundary proofs for the product lockups (Connect and Procurement) as pictures for the guidelines and the handoff."""
+    st = os.path.join(HERE, '_stage', 'proofs'); shutil.rmtree(st, ignore_errors=True); os.makedirs(st)
+    A.JOBS.clear(); A.JOBS.extend(LB.proof_jobs(st)); render()
+
 def guidelines_pdf():
     tmp = GL.build()
-    A.JOBS.clear(); A.JOBS.append(dict(type='pdf', html=tmp, out=os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0-rc1.pdf')))
+    A.JOBS.clear(); A.JOBS.append(dict(type='pdf', html=tmp, out=os.path.join(R, 'guidelines', 'Cardinal_Brand_Guidelines_v1.0-rc2.pdf')))
     render(); os.remove(tmp)
     for f_ in sorted(os.listdir(os.path.join(R, 'guidelines', 'figures'))):
         reg(f'guidelines/figures/{f_}', 'Figure used in the guidelines (drawn mockup or preview render). Sample names and amounts are placeholders.', 'n/a', 'PNG', 'Illustrative', 'guidelines.prepare_figures / previews', 'Office previews are LibreOffice renders.', 'guidelines')
-    reg('guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.pdf', 'Cardinal Brand Guidelines v1.0 (release candidate), readable PDF.', 'n/a', 'A4 PDF', 'Release candidate', 'guidelines.py', 'Links in the PDF point to the review branch on GitHub.', 'guidelines')
-    reg('guidelines/Cardinal_Brand_Guidelines_v1.0-rc1.html', 'Editable source of the guidelines (self-contained HTML; relative links).', 'n/a', 'html', 'Release candidate', 'guidelines.py', '', 'guidelines')
+    reg('guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.pdf', 'Cardinal Brand Guidelines v1.0 (release candidate), readable PDF.', 'n/a', 'A4 PDF', 'Release candidate', 'guidelines.py', 'Links in the PDF point to the review branch on GitHub.', 'guidelines')
+    reg('guidelines/Cardinal_Brand_Guidelines_v1.0-rc2.html', 'Editable source of the guidelines (self-contained HTML; relative links).', 'n/a', 'html', 'Release candidate', 'guidelines.py', '', 'guidelines')
 
 if __name__ == '__main__':
-    stage_artwork(); trade(); render()
-    shutil.rmtree(os.path.join(R, 'templates'), ignore_errors=True); T.build_templates(); fonts(); previews(); r3_sections(); guidelines_pdf()
+    shutil.rmtree(R, ignore_errors=True); stage_artwork(); trade(); render()
+    shutil.rmtree(os.path.join(R, 'templates'), ignore_errors=True); T.build_templates(); fonts(); previews(); lockup_proofs(); r3_sections(); guidelines_pdf()
     print(len(A.MANIFEST), 'files registered')
     import finalise; finalise.main()
     import adoption_figs; adoption_figs.main()

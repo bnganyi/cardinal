@@ -103,11 +103,13 @@ def glyph_only(key, fg=WHITE):
 def icon_foreground(key, k=0.8, mono=False):
     inner = glyph_only(key, WHITE if mono or True else WHITE)
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="{ICONS[key]["name"]}">{scaled(inner, k)}</svg>'
-def lockup(key, mode='light', small=False, neutral=False, mono=None):
+def lockup(key, mode='light', small=False, neutral=False, mono=None, lifted=False):
+    """mode 'light'|'dark'. small: Sora Regular descriptor (cap height under 12 px). neutral: one-colour wordmark (Midnight, or white on dark) with the
+    accent descriptor. lifted: full-colour reversed with the 4.5:1 crimson #CD5E74 and the Light descriptor (cap height 12 to 19 px)."""
     face = SORA_R if small else None
     if mono: return lockup_svg(key, 'mono', fg=mono, acc=mono, dcol=mono, face=face)
     if mode == 'light': return lockup_svg(key, 'a1', fg=MID, acc=CRIM, dcol=PCOL[key], face=face, wm_neutral=neutral)
-    return lockup_svg(key, 'a1', fg=WHITE, acc=(LIFT45 if small else DK), dcol=pcol_dark(key), face=face, wm_neutral=neutral)
+    return lockup_svg(key, 'a1', fg=WHITE, acc=(LIFT45 if (small or lifted) else DK), dcol=pcol_dark(key), face=face, wm_neutral=neutral)
 
 def ico(entries):
     """entries: list of (size, png_bytes). PNG-encoded ICO."""

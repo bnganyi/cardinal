@@ -250,9 +250,9 @@ def build_templates():
     wm_ready = IMG('cardinal-wordmark-full-colour-960w.png')
     assert os.path.exists(wm_ready) and os.path.exists(IMG('cardinal-wordmark-reversed-960w.png')), 'render the PNGs first'
     note = 'Install the fonts in fonts/static first (Sora Medium, Inter, Inter SemiBold). Every [bracketed] item is a highlighted placeholder. Registered legal name must be verified before use.'
-    for fn, nm, purpose, size in ((build_proposal, 'Cardinal_Proposal_Template_v1.0-rc1.docx', 'Editable proposal template (Word): cover, headings, bullets, table, header and footer with the wordmark.', 'A4'),
-                                  (build_letterhead, 'Cardinal_Letterhead_Template_v1.0-rc1.docx', 'Editable letterhead (Word), A4: wordmark in the header, legal line in the footer.', 'A4'),
-                                  (build_deck, 'Cardinal_Presentation_Template_v1.0-rc1.pptx', 'Editable presentation template (PowerPoint), 16:9: title, content, section, two-column, title-only layouts; Cardinal theme colours and fonts.', '16:9')):
+    for fn, nm, purpose, size in ((build_proposal, 'Cardinal_Proposal_Template_v1.0-rc2.docx', 'Editable proposal template (Word): cover, headings, bullets, table, header and footer with the wordmark.', 'A4'),
+                                  (build_letterhead, 'Cardinal_Letterhead_Template_v1.0-rc2.docx', 'Editable letterhead (Word), A4: wordmark in the header, legal line in the footer.', 'A4'),
+                                  (build_deck, 'Cardinal_Presentation_Template_v1.0-rc2.pptx', 'Editable presentation template (PowerPoint), 16:9: title, content, section, two-column, title-only layouts; Cardinal theme colours and fonts.', '16:9')):
         fn(os.path.join(R, G, nm)); reg(f'{G}/{nm}', purpose, 'White or Midnight', size, 'Placeholder content', 'templates.py', note, G)
 
 if __name__ == '__main__':
