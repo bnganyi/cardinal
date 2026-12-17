@@ -1,10 +1,10 @@
 # CRD-WEB-001 · Cardinal corporate website requirements
 
-**Version 0.5 · 17 December 2026 · Founder-approved brand and website development baseline**
+**Version 0.6 · 17 December 2026 · Founder-approved brand and website development baseline**
 
 **Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. The five-product scope and editorial direction are approved for development. Individual offers depend on verified readiness. It gives no permission to launch, collect real enquiries or announce a product.
 
-**Editorial revision** — [CRD-WEB-002 v0.4](CRD-WEB-002_Website_Copy.md) is the single baseline copy source. [CRD-MSG-002 v0.3](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
+**Editorial revision** — [CRD-WEB-002 v0.5](CRD-WEB-002_Website_Copy.md) is the single baseline copy source. [CRD-MSG-002 v0.3](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
 
 ## 1. Purpose and positioning
 
@@ -22,7 +22,7 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 |---|---|---|
 | / | Does Cardinal solve my problem? | Product journey or general enquiry |
 | /#products | Which product fits my work? | One overview on the homepage with deep links, audience and scope |
-| /products/accord | Who is Accord designed to serve, starting with groups? | Accord enquiry |
+| /products/accord | Who does Accord serve across group and institutional finance? | Accord enquiry |
 | /products/people | How can an employer improve productivity and control workforce costs? | People enquiry |
 | /products/connect | How can one hub connect payment channels to business applications? | Connect enquiry or Accord example |
 | /products/trade | Can sales, stores and finance work from the same commitments? | Trade enquiry |
@@ -45,7 +45,7 @@ Use the approved tagline and opening from CRD-WEB-002. Preserve its final full s
 
 **WEB-05** — The second section is the portfolio. Show all five entries together, with comparable prominence. Each needs a name, plain category and one useful scope sentence. Use the name as the detail link. Avoid repeating identical buttons. No carousel, featured support question, full case study, tab-dependent summary or separate catalogue on the first release.
 
-Use the five descriptions in CRD-WEB-002. People must communicate productivity, cost control and filing support. Accord must distinguish the group entry point from its wider financial services ambition. Connect must communicate the hub proposition separately from its first collections use. Trade must connect stock commitments to delivery and collection. Procurement must connect tender criteria to award and contract follow-up. Apply WEB-09 to each present-tense claim.
+Use the five descriptions in CRD-WEB-002. People must communicate productivity, cost control and filing support. Accord covers the needs of groups and institutions. Connect describes the payments hub with collections as an example. Trade must connect stock commitments to delivery and collection. Procurement must connect tender criteria to award and contract follow-up. Apply WEB-09 to each present-tense claim.
 
 **WEB-06** — Explain product relationships only where helpful. On Accord or Connect, one contextual sentence can explain how a provider transaction becomes a member contribution. The provider handles funds. Connect supports identification and reconciliation. Accord records allocations and balances. Do not imply wallet services, custody, settlement or a requirement to purchase both products.
 
@@ -55,7 +55,7 @@ Use the five descriptions in CRD-WEB-002. People must communicate productivity, 
 
 **WEB-08** — Use one concise page per published product. A visitor arriving from a shared link should see the audience, purpose and overall outcome immediately. Follow with three or four short capability groups covering the main lifecycle. Use one useful visual if it adds information. Provide a relevant enquiry action. Avoid module catalogues, individual feature pages, mandatory video and generic FAQs.
 
-Use the capability groups in CRD-WEB-002. Present institutional finance and wider payment connectivity explicitly as direction. Place examples beneath current scope. Tell visitors which responsibilities stay with the employer, institution or provider.
+Use the capability groups in CRD-WEB-002. Organise content by customer need and use case. Keep roadmap sequencing out of headings, examples and links. Tell visitors which responsibilities stay with the employer, institution or provider.
 
 **Optional evidence** — A visitor may open a relevant demonstration after understanding the scope. Keep it inline and easy to close. Use neutral labels such as “See a contribution recorded”. No example is required to understand the page or reach Contact. Do not invent a scenario for every capability. Prefer one verified workflow over several superficial examples.
 
@@ -73,7 +73,7 @@ These scripts illustrate proposed explanations. Product owners must verify the s
 
 **WEB-09 — Product readiness is internal only.** Do not display product status anywhere on the website. Omit the field entirely, including its heading, badge, placeholder and reserved space. This applies even when a status has been verified. Do not substitute a release stage, date or availability label on cards, pages, forms, navigation, accessibility text, metadata or previews.
 
-Keep evidence, reviewer, date, approved claims, readiness and staffed destinations in internal records only. Use those records to verify claims and enable supported actions. Retain the approved “Ask about…” links. No unsupported offers or implied launch. Keep factual descriptions of product ambition, example disclosures and enquiry success or failure feedback.
+Keep evidence, reviewer, date, approved claims, readiness and staffed destinations in internal records only. Use those records to verify claims and enable supported actions. Retain the approved “Ask about…” links. No unsupported offers or implied launch. Exclude indirect readiness cues too, including launch order, phased coverage, development language, ambition statements and future-facing headings. Preserve example disclosures and enquiry feedback. Explain intended use without implying unsupported availability.
 
 ## 5. Enquiry journey
 
@@ -98,11 +98,11 @@ Keep evidence, reviewer, date, approved claims, readiness and staffed destinatio
 | Check | Pass condition |
 |---|---|
 | AC01 · First impression | A first-time visitor can describe Cardinal’s work and choose the relevant product without knowing the names. |
-| AC02 · Shared Accord link | A visitor distinguishes the shared financial platform vision from first-release governance, contributions, investments and reporting without opening a demo. If shown, the optional example correctly distinguishes a partial payment from an unmatched receipt. |
+| AC02 · Shared Accord link | A visitor understands group governance, contributions, investments, institutional finance and reporting without opening a demo. If shown, the optional example correctly distinguishes a partial payment from an unmatched receipt. |
 | AC03 · Employer | A visitor can identify the employer benefit, the filing boundary and the employment lifecycle and ask about People without navigating a payroll exception. |
-| AC04 · Finance | The visitor distinguishes present channel coverage from payment hub ambitions and understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
+| AC04 · Finance | The visitor understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
 | AC05 · Contact | Test product preselection, correction, keyboard validation, repeated submit, confirmed receipt, offline failure, uncertain delivery and retry. Verify a single record on the receiving side before launch. |
-| AC06 · Internal readiness | Check all five products on desktop and phone, including previews and accessible text. No product status, badge or empty slot is present. Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
+| AC06 · Internal readiness | Check all five products on desktop and phone, including previews and accessible text. No explicit or implied release stage, badge, rollout sequence or empty slot is present. Check default and proposed content, including introductions and headings. Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
 | AC07 · Access and performance | Record viewport, keyboard, contrast, text enlargement, assistive technology and performance checks, including any gaps. |
 | AC08 · Truthfulness | Every public product claim has evidence. Legal identity, contact, privacy, real destinations and the receiving owner are verified. No sample or private material appears as a live fact. |
 | AC09 · Trade | A buyer can identify stock available for another sale and explain how partial delivery changes the open commitment. |
