@@ -8,7 +8,7 @@
 
 **Owner relay** — “Read #22 at docs/handoffs/20261217/Cardinal_Handoff_To_Strategy_Website_Round_3_Copy_Correction.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (the repository has no default branch; use that branch). Open website/design/round-3/index.html for the baseline view and index.html?view=proposals for the proposals. Strategy: check the decisions in section 8.”
 
-**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, correction commit `COMMIT`. The study is in [`website/design/round-3/`](../../../website/design/round-3/README.md). The comparison is [`baseline-comparison.md`](../../../website/design/round-3/baseline-comparison.md). No pull request.
+**Where the work is** — repository `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, correction commit [`da773d2`](https://github.com/bnganyi/cardinal/commit/da773d2). The study is in [`website/design/round-3/`](../../../website/design/round-3/README.md). The comparison is [`baseline-comparison.md`](../../../website/design/round-3/baseline-comparison.md). No pull request.
 
 ## 1. The answer in short
 
@@ -149,4 +149,4 @@ Nothing is deployed or published as a web link. I did not change `CRD-WEB-001` o
 
 ## 10. For the record
 
-`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, correction commit `COMMIT`. Rebuild: `python3 website/design/round-3/source/build.py`. Re-run checks, comparison and pictures: `tests/run-tests.js` (it also writes `baseline-comparison.md`), `tests/make-comparison.js` and `tests/make-screenshots.js` (Playwright and axe-core). Images for this handoff are in `images-web3b/`; those in `images-web3/` belong to #20 and show the earlier version.
+`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, correction commit [`da773d2`](https://github.com/bnganyi/cardinal/commit/da773d2). Rebuild: `python3 website/design/round-3/source/build.py`. Re-run checks, comparison and pictures: `tests/run-tests.js` (it also writes `baseline-comparison.md`), `tests/make-comparison.js` and `tests/make-screenshots.js` (Playwright and axe-core). Images for this handoff are in `images-web3b/`; those in `images-web3/` belong to #20 and show the earlier version.
