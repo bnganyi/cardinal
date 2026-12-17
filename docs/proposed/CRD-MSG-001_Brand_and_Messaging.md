@@ -1,6 +1,6 @@
 # CRD-MSG-001 · Cardinal brand and messaging framework
 
-**17 December 2026 · v0.1 · Strategy proposal for founder review**
+**17 December 2026 · v0.2 · Strategy proposal for founder review**
 
 The corporate identity and **Run with confidence.** are settled. This framework develops direction C from the founding strategy. It proposes the language of the business. It confers no product availability or launch approval.
 
@@ -18,10 +18,10 @@ This is the reason a chama, a retailer and a large employer belong in one compan
 |---|---|
 | Vision | To become one of Africa’s most trusted business software companies. |
 | Purpose | Give organisations of every size the confidence to take on greater responsibilities. |
-| Mission | Build intelligent, connected business applications around the way African organisations employ people, trade and manage money together. |
+| Mission | Build business and financial software that helps African organisations make productive use of people and capital, meet their obligations and grow. |
 | Category | Enterprise software designed in Kenya for African organisations. Each application should earn adoption on its own. |
 | First market | Kenya. Broader African reach is an ambition. Geography must follow verified localisation and support. |
-| First audiences | Employers and their people, chamas and investment groups, and finance teams dealing with incoming payments. Trade and procurement extend the story as they become ready. |
+| First audiences | Employers and their people, chamas and investment groups, and finance teams dealing with incoming payments. Trade and procurement extend the story as they become ready. Accord also has an institutional financial services horizon. Connect is the shared payments hub being developed across products and providers. |
 | Buying proposition | Choose the application that addresses the work at hand. Keep the depth needed by specialists while making everyday participation straightforward for employees, members and operators. |
 | Brand personality | Confident, precise, quietly ambitious and human. Treat the reader as capable. Respect the responsibility behind the work. |
 
@@ -45,6 +45,24 @@ That is the ambition behind Cardinal. Build applications with the depth to handl
 | Useful intelligence | A person can see what needs attention, understand why and decide what happens next. | Demonstrate an explained pay change or a duplicate alert with supporting evidence. Describe exactly what is calculated, suggested or decided. No blanket AI promise. |
 | Usability | Routine work is manageable without specialist training. | Observe a first-time member finding a statement or a cashier completing a sale. Until observed, present simplicity as a design aim. |
 | Connection | A fact recorded in one place can be used elsewhere without losing its meaning. | Trace one verified provider record through Connect to Accord and back. Confirm retries, permissions and exceptions. Never imply every product already exchanges data. |
+
+## 4A. The cost of meeting obligations
+
+An organisation can grow sales or membership and still spend an increasing share of its time administering that growth. Cardinal should help it absorb more work without the same increase in overhead. For the employer this means getting productive work from a hire sooner, understanding labour costs and avoiding a second round of data preparation when payroll becomes a statutory return.
+
+**Design principle** — Capture the evidence while people do the work. Reuse it when a return, reconciliation, disclosure or audit falls due. Give the responsible person a way to identify missing information, correct errors, distinguish submission from acceptance and preserve the outcome. This is a direction for the portfolio. Each product must earn the specific claim.
+
+| Product | Burden worth removing | Distinction to preserve |
+|---|---|---|
+| People | Rebuilding payroll figures for tax returns, contribution schedules and corrections | Calculation, preparation, portal submission, acknowledgement and remittance are separate. |
+| Accord | Reassembling decisions and member balances at handover, or compiling institution-level regulatory returns from disconnected records | Group accountability today and jurisdiction-specific financial reporting in the institutional direction have different authorities. |
+| Connect | Proving whether the provider confirmed a transaction and whether it reached the intended system | Transaction evidence supports investigations and audit. Provider authorisation, regulatory reporting and control of funds are distinct. |
+| Trade | Matching sales, fiscal invoices, credit notes, refunds and external acknowledgements | A completed sale does not by itself establish fiscal acceptance or tax filing. |
+| Procurement | Reconstructing authority, criteria, evaluations and award decisions for oversight | An evidence trail supports review. It cannot certify lawful procurement. |
+
+**Claim test** — Name the person doing the work, the burden, the step Cardinal changes and the external result still required. Confirm each jurisdiction and version before using a filing claim. Keep tax and regulatory examples out of products where they do not belong. No guarantee of compliance or quantified savings without proof.
+
+**Editorial authority** — The v0.2 product propositions and website draft supersede earlier wording. The three products introduced on the first website are entry points into a wider business. Distinguish the first customer use from the product’s enduring purpose.
 
 ## 5. Messaging hierarchy and voice
 
