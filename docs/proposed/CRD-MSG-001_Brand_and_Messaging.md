@@ -1,8 +1,8 @@
 # CRD-MSG-001 · Cardinal brand and messaging framework
 
-**17 December 2026 · v0.2 · Strategy proposal for founder review**
+**17 December 2026 · v0.3 · Founder-approved brand and website development baseline**
 
-The corporate identity and **Run with confidence.** are settled. This framework develops direction C from the founding strategy. It proposes the language of the business. It confers no product availability or launch approval.
+The corporate identity and **Run with confidence.** are settled. This framework develops direction C from the founding strategy. It guides the language of the business. It confers no product availability or launch approval.
 
 ## 1. The founding conviction
 
@@ -14,14 +14,14 @@ This is the reason a chama, a retailer and a large employer belong in one compan
 
 ## 2. Strategic choices
 
-| Element | Proposed foundation |
+| Element | Approved direction |
 |---|---|
 | Vision | To become one of Africa’s most trusted business software companies. |
 | Purpose | Give organisations of every size the confidence to take on greater responsibilities. |
 | Mission | Build business and financial software that helps African organisations make productive use of people and capital, meet their obligations and grow. |
 | Category | Enterprise software designed in Kenya for African organisations. Each application should earn adoption on its own. |
 | First market | Kenya. Broader African reach is an ambition. Geography must follow verified localisation and support. |
-| First audiences | Employers and their people, chamas and investment groups, and finance teams dealing with incoming payments. Trade and procurement extend the story as they become ready. Accord also has an institutional financial services horizon. Connect is the shared payments hub being developed across products and providers. |
+| First audiences | Employers and their people, chamas and investment groups, and finance teams dealing with incoming payments. Retailers, distributors and procurement teams are part of the initial website audience. Accord also has an institutional financial services horizon. Connect is the shared payments hub being developed across products and providers. |
 | Buying proposition | Choose the application that addresses the work at hand. Keep the depth needed by specialists while making everyday participation straightforward for employees, members and operators. |
 | Brand personality | Confident, precise, quietly ambitious and human. Treat the reader as capable. Respect the responsibility behind the work. |
 
@@ -62,7 +62,7 @@ An organisation can grow sales or membership and still spend an increasing share
 
 **Claim test** — Name the person doing the work, the burden, the step Cardinal changes and the external result still required. Confirm each jurisdiction and version before using a filing claim. Keep tax and regulatory examples out of products where they do not belong. No guarantee of compliance or quantified savings without proof.
 
-**Editorial authority** — The v0.2 product propositions and website draft supersede earlier wording. The three products introduced on the first website are entry points into a wider business. Distinguish the first customer use from the product’s enduring purpose.
+**Editorial authority** — The v0.3 product propositions and website copy supersede earlier wording. The five products introduced on the first website are entry points into a wider business. Distinguish the first customer use from the product’s enduring purpose.
 
 ## 5. Messaging hierarchy and voice
 
@@ -87,7 +87,7 @@ This is a comparison of how providers describe their offers, not a feature audit
 
 | Reference | What it leads with | Implication for Cardinal |
 |---|---|---|
-| [Zoho One](https://www.zoho.com/one/) | A business operating system spanning many activities | Breadth is compelling when buyers can inspect a mature suite. Lead with three useful products today. |
+| [Zoho One](https://www.zoho.com/one/) | A business operating system spanning many activities | Breadth is compelling when buyers can inspect a mature suite. Show the five products and distinguish their readiness. |
 | [SAP Business Suite](https://assets.dm.ux.sap.com/sap-user-groups/pdfs/250522_sap_business_suite_presentation.pdf) · architecture presentation | Applications, data and AI brought together on a platform | Translate architecture into a decision the customer can make. |
 | [Dynamics 365](https://www.microsoft.com/en/dynamics-365/what-is-dynamics-365) | Connected applications across business functions | Preserve independent entry points. Let the buyer choose by business need. |
 | [Workday GO](https://forms.workday.com/content/dam/web/be/documents/other/refresh-overview-workday-go-packages-v1-en-BE.pdf) · package overview | HR and finance for growing organisations | Growth is familiar territory. Show the specific responsibility that becomes harder as the organisation grows. |
