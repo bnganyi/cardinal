@@ -1,10 +1,10 @@
 # CRD-WEB-001 · Cardinal corporate website requirements
 
-**Version 0.4 · 17 December 2026 · Founder-approved brand and website development baseline**
+**Version 0.5 · 17 December 2026 · Founder-approved brand and website development baseline**
 
 **Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. The five-product scope and editorial direction are approved for development. Individual offers depend on verified readiness. It gives no permission to launch, collect real enquiries or announce a product.
 
-**Editorial revision** — [CRD-WEB-002 v0.3](CRD-WEB-002_Website_Copy.md) is the single baseline copy source. [CRD-MSG-002 v0.3](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
+**Editorial revision** — [CRD-WEB-002 v0.4](CRD-WEB-002_Website_Copy.md) is the single baseline copy source. [CRD-MSG-002 v0.3](CRD-MSG-002_Product_Propositions.md) separates product ambition from customer-ready evidence. The first market must not become the product definition. Include the obligations each buyer needs help meeting. No new navigation or public availability is implied.
 
 ## 1. Purpose and positioning
 
@@ -21,7 +21,7 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 | Route | Visitor question | Required destination |
 |---|---|---|
 | / | Does Cardinal solve my problem? | Product journey or general enquiry |
-| /#products | Which product fits my work? | One overview on the homepage with deep links, audience and availability |
+| /#products | Which product fits my work? | One overview on the homepage with deep links, audience and scope |
 | /products/accord | Who is Accord designed to serve, starting with groups? | Accord enquiry |
 | /products/people | How can an employer improve productivity and control workforce costs? | People enquiry |
 | /products/connect | How can one hub connect payment channels to business applications? | Connect enquiry or Accord example |
@@ -33,7 +33,7 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 
 **WEB-01** — Keep three header choices. Products and Company link to sections on the homepage from any page. Contact opens the shared enquiry. Logo returns home. Each listed product has one direct detail link. Provide equivalent keyboard and touch navigation. Footer includes privacy and verified contact information. Add sign-in or support only when destinations exist. No staging links.
 
-**WEB-02** — Include People, Accord, Connect, Trade and Procurement across the homepage, detail routes and enquiry topic selector. For public release include only pages with a confirmed audience, evidence, status and staffed next step. Keep the overview on the homepage. Add a separate catalogue only when the range becomes hard to scan. Do not show a row of empty “coming soon” cards.
+**WEB-02** — Include People, Accord, Connect, Trade and Procurement across the homepage, detail routes and enquiry topic selector. For public release include only pages with a confirmed audience, verified claims and a staffed next step. Keep the overview on the homepage. Add a separate catalogue only when the range becomes hard to scan. Do not show a row of empty “coming soon” cards.
 
 **WEB-03** — Use Cardinal Trade and Cardinal Procurement from the outset. The website name does not rename the underlying KenTender project. Do not publish KenTender and Cardinal Procurement as separate products. Later additions may include industry pages, pricing, customer stories, resources, careers and partner pages once each has a specific audience and useful content.
 
@@ -53,7 +53,7 @@ Use the five descriptions in CRD-WEB-002. People must communicate productivity, 
 
 ## 4. Product pages and proof
 
-**WEB-08** — Use one concise page per published product. A visitor arriving from a shared link should see the audience, purpose and overall outcome immediately. Follow with three or four short capability groups covering the main lifecycle. Use one useful visual if it adds information. Provide verified availability and a relevant enquiry action. Avoid module catalogues, individual feature pages, mandatory video and generic FAQs.
+**WEB-08** — Use one concise page per published product. A visitor arriving from a shared link should see the audience, purpose and overall outcome immediately. Follow with three or four short capability groups covering the main lifecycle. Use one useful visual if it adds information. Provide a relevant enquiry action. Avoid module catalogues, individual feature pages, mandatory video and generic FAQs.
 
 Use the capability groups in CRD-WEB-002. Present institutional finance and wider payment connectivity explicitly as direction. Place examples beneath current scope. Tell visitors which responsibilities stay with the employer, institution or provider.
 
@@ -71,17 +71,9 @@ Use the capability groups in CRD-WEB-002. Present institutional finance and wide
 
 These scripts illustrate proposed explanations. Product owners must verify the sequence, labels, permissions and current implementation before any public demonstration. If a step cannot be demonstrated, remove the claim or clearly label the whole sequence as a concept in the internal prototype. Do not invent a live integration, automatic intelligence or a provider relationship.
 
-**WEB-09** — For every product record the evidence link, reviewer, review date, allowed public wording, readiness and destination. Check status consistently across catalogue, detail, contact and metadata.
+**WEB-09 — Product readiness is internal only.** Do not display product status anywhere on the website. Omit the field entirely, including its heading, badge, placeholder and reserved space. This applies even when a status has been verified. Do not substitute a release stage, date or availability label on cards, pages, forms, navigation, accessibility text, metadata or previews.
 
-| Verified state | Visitor wording and next step |
-|---|---|
-| Development with approved public description | “In development” and “Ask about [product]” only where a team can answer |
-| Pilot intake open | “Apply for a pilot” with eligibility and what happens after applying |
-| Demonstration available | “Request a demo” when a representative can deliver it |
-| Available to customers | State actual onboarding process and verified pricing or quotation route |
-| Unverified or withdrawn | Hide offer, remove promotional links and supply an appropriate alternative for old links |
-
-Use only the offers actually supported. Default prototype to enquiry only. A request is not a confirmed appointment or pilot place.
+Keep evidence, reviewer, date, approved claims, readiness and staffed destinations in internal records only. Use those records to verify claims and enable supported actions. Retain the approved “Ask about…” links. No unsupported offers or implied launch. Keep factual descriptions of product ambition, example disclosures and enquiry success or failure feedback.
 
 ## 5. Enquiry journey
 
@@ -110,7 +102,7 @@ Use only the offers actually supported. Default prototype to enquiry only. A req
 | AC03 · Employer | A visitor can identify the employer benefit, the filing boundary and the employment lifecycle and ask about People without navigating a payroll exception. |
 | AC04 · Finance | The visitor distinguishes present channel coverage from payment hub ambitions and understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
 | AC05 · Contact | Test product preselection, correction, keyboard validation, repeated submit, confirmed receipt, offline failure, uncertain delivery and retry. Verify a single record on the receiving side before launch. |
-| AC06 · Availability | Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
+| AC06 · Internal readiness | Check all five products on desktop and phone, including previews and accessible text. No product status, badge or empty slot is present. Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
 | AC07 · Access and performance | Record viewport, keyboard, contrast, text enlargement, assistive technology and performance checks, including any gaps. |
 | AC08 · Truthfulness | Every public product claim has evidence. Legal identity, contact, privacy, real destinations and the receiving owner are verified. No sample or private material appears as a live fact. |
 | AC09 · Trade | A buyer can identify stock available for another sale and explain how partial delivery changes the open commitment. |
