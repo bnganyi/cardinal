@@ -1,8 +1,8 @@
 # CRD-WEB-001 · Cardinal corporate website requirements
 
-**Version 0.1 · 17 December 2026 · Proposed by Strategy for founder review**
+**Version 0.2 · 17 December 2026 · Proposed by Strategy for founder review**
 
-The identity is approved. The positioning, copy, page priorities and commercial offers below are proposals. This document governs the first design exercise only. It gives no permission to launch, collect real enquiries or announce a product.
+**Founder decisions** — The corporate tagline is **Run with confidence.** Preserve the sentence case and final full stop. The approved identity remains unchanged. Present the full purpose of each product in a restrained website. A particular customer question must never define the product. Supporting copy, page priorities and offers remain proposals. This document governs the first design exercise only. It gives no permission to launch, collect real enquiries or announce a product.
 
 ## 1. Purpose and positioning
 
@@ -10,7 +10,7 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 
 **Working positioning** — Cardinal is a Kenyan software company building tools for employers, investment groups and businesses to keep accurate records, resolve discrepancies and explain decisions. Start in Kenya. Describe wider African ambitions only where relevant and avoid implying availability in other countries.
 
-**Core editorial test** — After reading a page, can the customer explain what they can do differently tomorrow? Show a decision, the records behind it and the outcome. Remove unsupported adjectives. Keep implementation terminology, internal roadmaps and private financial material out of public copy.
+**Core editorial test** — Can a visitor describe who the product serves, the span of work it covers, the outcome and the next step without opening an example? If the example is removed, the overview must still stand on its own. Each additional section should answer a distinct buying question.
 
 **First commercial objective** — Generate relevant product conversations. For each enquiry the receiving team should know the product, intended use and contact channel. No invented conversion targets. Establish a baseline before setting targets.
 
@@ -19,41 +19,57 @@ A prospective customer should be able to tell what Cardinal builds, recognise a 
 | Route | Visitor question | Required destination |
 |---|---|---|
 | / | Does Cardinal solve my problem? | Product journey or general enquiry |
-| /products | Which product fits my work? | Direct links by task, with audience and actual availability |
-| /products/accord | How do we account for a member’s payment? | Accord enquiry |
-| /products/people | How do I explain a payroll change? | People enquiry |
-| /products/connect | How do we reconcile money received with what is owed? | Connect enquiry or Accord example |
-| /company | Who builds this software and how can I reach them? | Verified company details and contact |
+| /#products | Which product fits my work? | One overview on the homepage with deep links, audience and availability |
+| /products/accord | How can we manage our group and account to members? | Accord enquiry |
+| /products/people | How does People support HR and payroll? | People enquiry |
+| /products/connect | How does Connect link payment records to our systems? | Connect enquiry or Accord example |
+| /#company | Who builds this software and how can I reach them? | Verified company details and contact |
 | /contact | Can I discuss my situation? | Verified receipt or recoverable failure |
 | /privacy | What happens to my enquiry? | Accurate data-use notice and contact route |
 
-**WEB-01** — Header links to Products, Company and Contact. Logo returns home. Product navigation exposes plain tasks alongside names. A visitor can reach a product from the homepage in one selection. Provide equivalent keyboard and touch navigation. Footer includes privacy and verified contact information. Offer support and sign-in only when real destinations exist. Never expose staging links.
+**WEB-01** — Keep three header choices. Products and Company link to sections on the homepage from any page. Contact opens the shared enquiry. Logo returns home. Each listed product has one direct detail link. Provide equivalent keyboard and touch navigation. Footer includes privacy and verified contact information. Add sign-in or support only when destinations exist. No staging links.
 
-**WEB-02** — Prototype all three products. For public release include only pages with a confirmed audience, evidence, status and staffed next step. Where only one qualifies, link Products straight to it and omit a redundant catalogue. Do not show a row of empty “coming soon” cards.
+**WEB-02** — Prototype all three products. For public release include only pages with a confirmed audience, evidence, status and staffed next step. Keep the overview on the homepage. Add a separate catalogue only when the range becomes hard to scan. Do not show a row of empty “coming soon” cards.
 
 **WEB-03** — Reserve space in the content model for Trade and procurement. Keep them out of initial public navigation pending evidence and naming decisions. Do not publish KenTender and Cardinal Procurement as separate products. Later additions may include industry pages, pricing, customer stories, resources, careers and partner pages once each has a specific audience and useful content.
 
 ## 3. Homepage brief
 
-**WEB-04** — On first view name the category, market and next action. Start from this copy and test alternatives without changing the audience.
+**WEB-04** — Give the homepage three editorial sections plus a compact footer. Use a single corporate voice. The tagline gives the promise, the next sentence explains the category, and the product summaries give the scope. Do not run a new tagline comparison or attach the line permanently to the logo.
 
-> **Business software for Kenyan employers and investment groups**
+> **Run with confidence.**
 >
-> Cardinal is building tools to help teams explain payroll changes, track member contributions and match payments to the right records.
+> Cardinal is a Kenyan software company building tools for businesses and investment groups to manage people, money and day-to-day operations.
 >
-> **Explore products** · **Talk to Cardinal**
+> **Explore products**
 
-The heading prioritises the first two customer audiences. Compare it with a broader, outcome-led opening that can accommodate Trade. “Run with confidence” remains a possible brand line. The earlier “Business software, built to last” was an identity example.
+**WEB-05** — The second section is the portfolio. Show all eligible entries together, with comparable prominence. Each needs a name, plain category and one useful scope sentence. Use the name as the detail link. Avoid repeating three identical buttons. No carousel, featured support question, full case study, tab-dependent summary or separate catalogue on the first release.
 
-**WEB-05** — Follow the opening with a real customer question and a legible product sequence. Start with “I paid. Why does my statement still show a balance?” Show one payment, its matching status and the resulting statement. Allow a visitor to switch directly to the payroll example. No auto-rotating carousel or compulsory video. Keep the main copy available without animation.
+| Product | Category | Draft scope for review |
+|---|---|---|
+| Cardinal People | HR and payroll | Manage the employee journey from recruitment and onboarding through leave, performance and payroll. |
+| Cardinal Accord | Chamas and investment groups | Manage membership, contributions, savings and group investments, with records members and officials can follow. |
+| Cardinal Connect | Payment integration and reconciliation | Bring transaction records from payment providers into business systems, match receipts to accounts and resolve discrepancies. |
 
-**WEB-06** — Explain the relationship between the products through one transaction. Connect identifies the incoming payment and supports reconciliation. Accord records the member allocation and resulting balance. The financial provider handles the funds. Never present Cardinal as holding money, operating a wallet or processing settlement. Do not imply customers must buy both products.
+For design review only. Validate every capability and availability label under WEB-09. When describing work in development, use explicit development wording and avoid suggesting immediate access.
 
-**WEB-07** — Add a concise company section with verified facts, a relevant contact invitation and clear availability. Use sample records, annotated screens and a short walkthrough as evidence. Do not use invented customer logos, reviews, performance metrics, partner endorsements, compliance badges or stock imagery presented as Cardinal staff.
+**WEB-06** — Explain product relationships only where helpful. On Accord or Connect, one contextual sentence can explain how a provider transaction becomes a member contribution. The provider handles funds. Connect supports identification and reconciliation. Accord records allocations and balances. Do not imply wallet services, custody, settlement or a requirement to purchase both products.
+
+**WEB-07** — The third section combines a short, verifiable company introduction with a single invitation to talk. Explain how Cardinal approaches local business processes, accountability and usability. Avoid repeating the hero. Footer carries utility links. Omit empty social proof, fabricated metrics, unverified endorsements and decorative filler.
 
 ## 4. Product pages and proof
 
-**WEB-08** — Each stand-alone page gives the product name, plain-language category, audience, availability, one complete worked example, what happens when something goes wrong, what the customer needs to start, frequently asked questions and a relevant next action. Explain codes and amounts in words. Include a shareable link, meaningful title, description and preview image. Use no genuine customer data.
+**WEB-08** — Use one concise page per published product. A visitor arriving from a shared link should see the audience, purpose and overall outcome immediately. Follow with three or four short capability groups covering the main lifecycle. Use one useful visual if it adds information. Provide verified availability and a relevant enquiry action. Avoid module catalogues, individual feature pages, mandatory video and generic FAQs.
+
+| Product | Coverage to communicate together, subject to verification |
+|---|---|
+| People | Hire and onboard · Manage employment records and leave · Develop and review performance · Run payroll and distribute payslips |
+| Accord | Set up and govern the group · Manage membership and contributions · Track savings, welfare and investments · Account to members through statements and reports |
+| Connect | Integrate payment sources · Identify and match transactions · Review exceptions · Reconcile and deliver records to connected systems |
+
+**Optional evidence** — A visitor may open a relevant demonstration after understanding the scope. Keep it inline and easy to close. Use neutral labels such as “See a contribution recorded”. No example is required to understand the page or reach Contact. Do not invent a scenario for every capability. Prefer one verified workflow over several superficial examples.
+
+**Internal test material only** — Preserve these examples for walkthroughs, product validation and future demonstrations. They are neither headlines nor mandatory sections.
 
 | Journey | Proposed demonstration using fictional records | Required exception or boundary |
 |---|---|---|
@@ -98,14 +114,14 @@ Use only the offers actually supported. Default prototype to enquiry only. A req
 | Check | Pass condition |
 |---|---|
 | AC01 · First impression | A first-time visitor can describe Cardinal’s work and choose the relevant product without knowing the names. |
-| AC02 · Shared Accord link | A mobile visitor can reconcile KES 5,000, KES 3,000 and KES 2,000, explain an unmatched payment and reach an Accord enquiry without going home. |
-| AC03 · Employer | An HR lead can explain the KES 20,000 gross difference, identify the outstanding approval and ask about People. |
-| AC04 · Finance | A visitor distinguishes provider custody, transaction reconciliation and member allocation. A duplicate never appears as extra money. |
+| AC02 · Shared Accord link | A visitor understands governance, contributions, investments and reporting without opening a demo. If shown, the optional example correctly distinguishes a partial payment from an unmatched receipt. |
+| AC03 · Employer | A visitor can identify the employment lifecycle and payroll scope and ask about People without navigating a payroll exception. |
+| AC04 · Finance | The visitor understands integration, matching, review and reconciliation, including the provider’s custody of funds. Any example preserves those distinctions. |
 | AC05 · Contact | Test product preselection, correction, keyboard validation, repeated submit, confirmed receipt, offline failure, uncertain delivery and retry. Verify a single record on the receiving side before launch. |
 | AC06 · Availability | Remove one offer. No obsolete CTA, shared page, search preview under our control or form option continues to promise it. |
 | AC07 · Access and performance | Record viewport, keyboard, contrast, text enlargement, assistive technology and performance checks, including any gaps. |
 | AC08 · Truthfulness | Every public product claim has evidence. Legal identity, contact, privacy, real destinations and the receiving owner are verified. No sample or private material appears as a live fact. |
 
-**First design review** — Homepage, Accord, contextual Connect explanation and simulated enquiry. Show People as an alternate entry. Use representative copy and synthetic data. Separate this review from further page production.
+**First design review** — Show the restrained homepage, one complete Accord page and a simulated enquiry. Provide concise People and Connect page content outlines. Compare the Accord page with the optional example closed and open. Test comprehension with the example closed first.
 
 **Next** — Extend the chosen direction to the other journeys and shared pages. Strategy coordinates product evidence and public wording. Design owns presentation and interaction. Engineering owns implementation, delivery reliability and technical checks. Founder approves positioning and public release. No hosting provider, CMS, domain, analytics vendor or application architecture is selected here.
