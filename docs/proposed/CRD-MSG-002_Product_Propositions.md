@@ -1,6 +1,6 @@
 # CRD-MSG-002 · Product propositions
 
-**v0.2 · 17 December 2026 · Internal strategy for founder review**
+**v0.3 · 17 December 2026 · Founder-approved brand and website development baseline**
 
 [Corporate framework](CRD-MSG-001_Brand_and_Messaging.md) · [Website copy](CRD-WEB-002_Website_Copy.md)
 
@@ -78,7 +78,7 @@ These propositions describe intended product value. Validate implementation, ava
 
 **Obligation support** — Link invoices and credit notes to sales, returns and the fiscal response. Keep rejected or uncertain submissions visible for correction and follow-up. Test the applicable electronic invoicing route before naming an authority integration. Measure time spent resolving outstanding documents at close.
 
-**Measure later** — Unfulfilled promises, unexplained till differences and time spent reconciling partial deliveries. Keep off the initial site.
+**Measure later** — Unfulfilled promises, unexplained till differences and time spent reconciling partial deliveries. Include Trade in the initial website under commerce and distribution management.
 
 ## 5. Cardinal Procurement · Working identity for KenTender
 
@@ -92,7 +92,7 @@ These propositions describe intended product value. Validate implementation, ava
 
 **Capability pillars** — Planning and authority · Tender preparation and opening · Evaluation and award · Contract follow-up as a staged direction.
 
-**What to prove** — Reconstruct one award against the original criteria, authorised evidence and decision record. Confirm the limits of the contract stage and institutional deployment model. Do not claim official e-GP status, full legal compliance or replacement of government systems. Hold public naming and inclusion pending assessment of KenTender.
+**What to prove** — Reconstruct one award against the original criteria, authorised evidence and decision record. Confirm the limits of the contract stage and institutional deployment model. Do not claim official e-GP status, full legal compliance or replacement of government systems. Use Cardinal Procurement on the website. The KenTender name assessment remains separate from this decision.
 
 **Obligation support** — Build the evidence for oversight as decisions are made. Test the chain from delegated authority through criteria, evaluation, conflicts and award to reporting. Verify the applicable procurement rules and any required external submission separately.
 
