@@ -1,6 +1,6 @@
 # CRD-WEB-002 · Cardinal website copy
 
-**v0.3 · 17 December 2026 · Founder-approved five-product development baseline**
+**v0.4 · 17 December 2026 · Founder-approved five-product development baseline**
 
 Use this copy across the homepage, five product pages and enquiry journey. The opening and product descriptions use development language. Confirm availability and feature evidence before release. The approved tagline is the only recurring slogan. Editorial instructions in brackets are not public copy.
 
@@ -187,7 +187,7 @@ Please leave out personal identification numbers, payroll details and payment re
 
 ## Publication controls
 
-Keep future capabilities clearly labelled. Never depict live core banking, multi-provider coverage, automatic returns, a direct authority connection or an existing partnership without verification. Use the founder’s confirmation for origin wording. The purpose of this draft is to test the commercial message. It does not approve a live service. In every product view include the verified availability line required by WEB-09. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
+Keep future capabilities clearly labelled. Never depict live core banking, multi-provider coverage, automatic returns, a direct authority connection or an existing partnership without verification. Use the founder’s confirmation for origin wording. The purpose of this draft is to test the commercial message. It does not approve a live service. Never display product status or availability labels. WEB-09 keeps readiness internal. Retain the approved enquiry actions. If evidence is missing, use an internally labelled design study only. Keep the product out of live navigation until the claim and destination are verified.
 
 | Question to close | Required evidence | Responsible party |
 |---|---|---|
