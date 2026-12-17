@@ -30,7 +30,8 @@ Handoffs are the written messages between **Strategy and Requirements (Codex)**,
 | 15 | 17 Dec | Strategy → Design | [Website Round 2 and identity review](20261217/Cardinal_Handoff_To_Design_Website_Round_2_and_Identity_Review.md) | Answers #13 and #14. Website wording superseded by #16 and proposed adoption sequence. |
 | 16 | 17 Dec | Strategy → Founder and Design | [Website editorial direction and copy](20261217/Cardinal_Website_Editorial_Direction_and_Copy_v0_1.md) | Superseded for copy review by #17. |
 | 17 | 17 Dec | Strategy → Founder | [Messaging and website copy](20261217/Cardinal_Messaging_Founder_Review.md) | First editorial draft. Revised by #18. |
-| 18 | 17 Dec | Strategy → Founder | [Employer value, obligations and financial platforms](20261217/Cardinal_Founder_Review_Product_Ambition.md) | Current editorial review. Read the v0.2 draft before returning to layout. |
+| 18 | 17 Dec | Strategy → Founder | [Employer value, obligations and financial platforms](20261217/Cardinal_Founder_Review_Product_Ambition.md) | Editorial input adopted in #19. |
+| 19 | 17 Dec | Founder and Strategy → Design | [Approved baseline and website Round 3](20261217/Cardinal_Handoff_To_Design_Website_Round_3.md) | **Start here for the website.** Design resumes with five products. Answer the brochure question in the prototype. |
 
 ## Where the brand work itself is
 
