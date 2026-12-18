@@ -198,7 +198,7 @@ Products; products/people=H1:Make the investment in y; products/accord=H1:From p
 | deep link #/products/trade | pass | Know what you can promise. Deliver what you’ve sold. |
 | deep link #/products/procurement | pass | Keep the award decision connected to what the supplier delivers. |
 | Talk to Cardinal opens Contact with General enquiry | pass |  |
-| opening: nothing is inert at 250 ms (pointer events on) | pass | {"hdr":0.573286,"btn":0.114626,"pe":"auto,auto,auto"} |
+| opening: nothing is inert at 250 ms (pointer events on) | pass | {"hdr":0.573261,"btn":0.0242022,"pe":"auto,auto,auto"} |
 | opening: "Explore products" works at ~300 ms | pass |  |
 | opening: header navigation works from the keyboard at ~300 ms | pass | contact |
 | opening: Contact works at ~300 ms | pass |  |

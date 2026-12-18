@@ -40,8 +40,7 @@ Only unresolved items. Everything else in the spec is decided. **Owner** says wh
 
 ## D. Known limits of the evidence (not decisions)
 
-- **Stale wide-screen sheets:** `evidence/sheets/wide-*-product-*.jpg` predate the Procurement symbol fix (white tile there). Re-capture with `make-evidence.js <dir> seam`.
-- **Perf, contrast and fuzz** were run before the last three fixes (card-heading wrap, symbol ids, selector grid); the whole-site check (197 pass) and the phone-heading run (60 of 60) were after them.
+- **Re-run on the final build (Design, 18 December):** the wide-screen sheets, performance, contrast (1,437 samples, none below threshold) and fuzz (800 actions, none broken). The contact evidence was re-captured after a visible-empty-error-icon fault was fixed. No automated check yet guards against empty error rows being visible; Code's end-to-end tests should add one.
 
 - No person has used the site. All checks are lab checks in software-rendered Chromium (no GPU); frame rates and timings are indicative only.
 - Not tried: real phones, Safari, Firefox, a screen reader, a slow network, a real form service.

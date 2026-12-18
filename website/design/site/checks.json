@@ -967,7 +967,7 @@
  {
   "name": "opening: nothing is inert at 250 ms (pointer events on)",
   "ok": true,
-  "detail": "{\"hdr\":0.573286,\"btn\":0.114626,\"pe\":\"auto,auto,auto\"}"
+  "detail": "{\"hdr\":0.573261,\"btn\":0.0242022,\"pe\":\"auto,auto,auto\"}"
  },
  {
   "name": "opening: \"Explore products\" works at ~300 ms",

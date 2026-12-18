@@ -31,7 +31,7 @@
     "",
     "logo#1",
     "navProducts#0",
-    "list#4"
+    "list#4 (not clickable)"
    ]
   },
   {
@@ -284,24 +284,24 @@
     "vtOn": false,
     "fly": 0,
     "busy": false,
-    "route": "product:accord",
+    "route": "contact",
     "visible": [
-     "view-p-accord"
+     "view-contact"
     ],
-    "hash": "#/products/accord",
+    "hash": "#/contact",
     "bodyLocked": false,
     "scrolls": true
    },
    "errs": [],
    "tail": [
-    "navCompany#0",
-    "",
-    "back",
-    "talk#0",
+    "card#0",
+    "footer#2",
+    "scroll 591",
     "hash contact",
     "",
     "scroll 2722",
-    "hash products/accord"
+    "hash products/accord",
+    "back"
    ]
   },
   {

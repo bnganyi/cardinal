@@ -7,13 +7,13 @@
    "longestMs": 0,
    "count": 0,
    "tasksOver100ms": 0,
-   "firstImageMs": 118
+   "firstImageMs": 151
   },
   "4x": {
-   "longestMs": 98,
+   "longestMs": 85,
    "count": 1,
    "tasksOver100ms": 0,
-   "firstImageMs": 503
+   "firstImageMs": 483
   }
  },
  "contrast": [
@@ -101,7 +101,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Company",
-   "ratio": 11.45,
+   "ratio": 11.43,
    "need": 4.5,
    "ok": true
   },
@@ -109,7 +109,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Contact",
-   "ratio": 11.65,
+   "ratio": 11.69,
    "need": 4.5,
    "ok": true
   },
@@ -117,7 +117,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Cardinal",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -125,7 +125,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "People",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -133,7 +133,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Cardinal",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -141,7 +141,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Accord",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -149,7 +149,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Cardinal",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -157,7 +157,7 @@
    "view": "desktop 1440",
    "spot": "home hero 40%",
    "text": "Connect",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -165,7 +165,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Products",
-   "ratio": 18.15,
+   "ratio": 18.13,
    "need": 4.5,
    "ok": true
   },
@@ -173,7 +173,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Company",
-   "ratio": 17.94,
+   "ratio": 17.86,
    "need": 4.5,
    "ok": true
   },
@@ -181,46 +181,6 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Contact",
-   "ratio": 17.97,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
-   "text": "Cardinal",
-   "ratio": 18.44,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
-   "text": "People",
-   "ratio": 18.44,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
-   "text": "Cardinal",
-   "ratio": 18.29,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
-   "text": "Accord",
-   "ratio": 18.43,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
-   "text": "Cardinal",
    "ratio": 17.96,
    "need": 4.5,
    "ok": true
@@ -228,23 +188,15 @@
   {
    "view": "desktop 1440",
    "spot": "home product 0",
-   "text": "Connect",
-   "ratio": 17.95,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.12,
+   "ratio": 18.14,
    "need": 4.5,
    "ok": true
   },
   {
    "view": "desktop 1440",
    "spot": "home product 0",
-   "text": "Trade",
+   "text": "People",
    "ratio": 18.29,
    "need": 4.5,
    "ok": true
@@ -253,7 +205,55 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.15,
+   "ratio": 18.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Accord",
+   "ratio": 18.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Cardinal",
+   "ratio": 17.91,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Connect",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Cardinal",
+   "ratio": 17.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Trade",
+   "ratio": 18.08,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 0",
+   "text": "Cardinal",
+   "ratio": 17.64,
    "need": 4.5,
    "ok": true
   },
@@ -261,7 +261,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Procurement",
-   "ratio": 17.97,
+   "ratio": 17.82,
    "need": 4.5,
    "ok": true
   },
@@ -269,7 +269,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Cardinal People",
-   "ratio": 13.42,
+   "ratio": 13.41,
    "need": 3,
    "ok": true
   },
@@ -277,7 +277,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Workforce management and payro",
-   "ratio": 14.41,
+   "ratio": 14.39,
    "need": 4.5,
    "ok": true
   },
@@ -285,7 +285,7 @@
    "view": "desktop 1440",
    "spot": "home product 0",
    "text": "Get new hires ready to contrib",
-   "ratio": 14.56,
+   "ratio": 14.58,
    "need": 4.5,
    "ok": true
   },
@@ -293,7 +293,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Products",
-   "ratio": 18.09,
+   "ratio": 18.06,
    "need": 4.5,
    "ok": true
   },
@@ -301,7 +301,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Company",
-   "ratio": 18.06,
+   "ratio": 18.09,
    "need": 4.5,
    "ok": true
   },
@@ -317,7 +317,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 16.37,
+   "ratio": 16.93,
    "need": 4.5,
    "ok": true
   },
@@ -325,7 +325,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "People",
-   "ratio": 16.1,
+   "ratio": 15.95,
    "need": 4.5,
    "ok": true
   },
@@ -333,7 +333,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 16.28,
+   "ratio": 16.38,
    "need": 4.5,
    "ok": true
   },
@@ -341,7 +341,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Accord",
-   "ratio": 15.67,
+   "ratio": 15.77,
    "need": 4.5,
    "ok": true
   },
@@ -349,7 +349,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 17.25,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -357,7 +357,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Connect",
-   "ratio": 17.44,
+   "ratio": 17.51,
    "need": 4.5,
    "ok": true
   },
@@ -365,7 +365,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.28,
+   "ratio": 18.12,
    "need": 4.5,
    "ok": true
   },
@@ -381,7 +381,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.41,
+   "ratio": 18.14,
    "need": 4.5,
    "ok": true
   },
@@ -397,7 +397,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal Accord",
-   "ratio": 15.31,
+   "ratio": 15.38,
    "need": 3,
    "ok": true
   },
@@ -405,7 +405,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Financial services software",
-   "ratio": 16.26,
+   "ratio": 16.27,
    "need": 4.5,
    "ok": true
   },
@@ -413,7 +413,7 @@
    "view": "desktop 1440",
    "spot": "home product 1",
    "text": "Cardinal Accord is designed ar",
-   "ratio": 17.08,
+   "ratio": 17.06,
    "need": 4.5,
    "ok": true
   },
@@ -429,7 +429,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Company",
-   "ratio": 18.27,
+   "ratio": 18.25,
    "need": 4.5,
    "ok": true
   },
@@ -437,7 +437,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Contact",
-   "ratio": 18.27,
+   "ratio": 18.25,
    "need": 4.5,
    "ok": true
   },
@@ -445,7 +445,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 15.28,
+   "ratio": 15.81,
    "need": 4.5,
    "ok": true
   },
@@ -453,7 +453,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "People",
-   "ratio": 17.57,
+   "ratio": 17.68,
    "need": 4.5,
    "ok": true
   },
@@ -461,7 +461,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.83,
+   "ratio": 18.56,
    "need": 4.5,
    "ok": true
   },
@@ -469,7 +469,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Accord",
-   "ratio": 18.82,
+   "ratio": 18.56,
    "need": 4.5,
    "ok": true
   },
@@ -477,7 +477,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.71,
+   "ratio": 18.4,
    "need": 4.5,
    "ok": true
   },
@@ -485,7 +485,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Connect",
-   "ratio": 18.71,
+   "ratio": 18.56,
    "need": 4.5,
    "ok": true
   },
@@ -493,7 +493,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.44,
+   "ratio": 18.43,
    "need": 4.5,
    "ok": true
   },
@@ -501,7 +501,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Trade",
-   "ratio": 18.6,
+   "ratio": 18.44,
    "need": 4.5,
    "ok": true
   },
@@ -509,7 +509,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.08,
+   "ratio": 17.98,
    "need": 4.5,
    "ok": true
   },
@@ -517,7 +517,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Procurement",
-   "ratio": 17.79,
+   "ratio": 17.76,
    "need": 4.5,
    "ok": true
   },
@@ -525,7 +525,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Cardinal Connect",
-   "ratio": 17.08,
+   "ratio": 16.96,
    "need": 3,
    "ok": true
   },
@@ -533,7 +533,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Payments hub",
-   "ratio": 16.53,
+   "ratio": 16.59,
    "need": 4.5,
    "ok": true
   },
@@ -541,7 +541,7 @@
    "view": "desktop 1440",
    "spot": "home product 2",
    "text": "Bring payment channels and bus",
-   "ratio": 16.51,
+   "ratio": 16.45,
    "need": 4.5,
    "ok": true
   },
@@ -549,7 +549,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Products",
-   "ratio": 17.52,
+   "ratio": 17.5,
    "need": 4.5,
    "ok": true
   },
@@ -557,7 +557,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Company",
-   "ratio": 17.74,
+   "ratio": 17.76,
    "need": 4.5,
    "ok": true
   },
@@ -581,7 +581,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "People",
-   "ratio": 18.59,
+   "ratio": 18.57,
    "need": 4.5,
    "ok": true
   },
@@ -589,7 +589,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Cardinal",
-   "ratio": 18.26,
+   "ratio": 18.28,
    "need": 4.5,
    "ok": true
   },
@@ -605,7 +605,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Cardinal",
-   "ratio": 18.11,
+   "ratio": 17.93,
    "need": 4.5,
    "ok": true
   },
@@ -613,7 +613,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Connect",
-   "ratio": 18.26,
+   "ratio": 18.24,
    "need": 4.5,
    "ok": true
   },
@@ -621,7 +621,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Cardinal",
-   "ratio": 18.29,
+   "ratio": 18.31,
    "need": 4.5,
    "ok": true
   },
@@ -629,14 +629,6 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Trade",
-   "ratio": 18.28,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1440",
-   "spot": "home product 3",
-   "text": "Cardinal",
    "ratio": 18.29,
    "need": 4.5,
    "ok": true
@@ -644,8 +636,16 @@
   {
    "view": "desktop 1440",
    "spot": "home product 3",
+   "text": "Cardinal",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "home product 3",
    "text": "Procurement",
-   "ratio": 18.42,
+   "ratio": 18.46,
    "need": 4.5,
    "ok": true
   },
@@ -653,7 +653,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Cardinal Trade",
-   "ratio": 14.4,
+   "ratio": 14.7,
    "need": 3,
    "ok": true
   },
@@ -661,7 +661,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Commerce and distribution mana",
-   "ratio": 17,
+   "ratio": 17.05,
    "need": 4.5,
    "ok": true
   },
@@ -669,7 +669,7 @@
    "view": "desktop 1440",
    "spot": "home product 3",
    "text": "Give sales, stores and finance",
-   "ratio": 16.86,
+   "ratio": 16.87,
    "need": 4.5,
    "ok": true
   },
@@ -717,7 +717,7 @@
    "view": "desktop 1440",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 12.72,
+   "ratio": 12.71,
    "need": 4.5,
    "ok": true
   },
@@ -725,7 +725,7 @@
    "view": "desktop 1440",
    "spot": "home product 4",
    "text": "Accord",
-   "ratio": 13.3,
+   "ratio": 13.29,
    "need": 4.5,
    "ok": true
   },
@@ -733,7 +733,7 @@
    "view": "desktop 1440",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 17.11,
+   "ratio": 17.12,
    "need": 4.5,
    "ok": true
   },
@@ -829,7 +829,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "About Cardinal",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -837,7 +837,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "A",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -845,7 +845,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "group",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -853,7 +853,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "buying",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -877,7 +877,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "piece",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -885,7 +885,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -893,7 +893,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "land",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -901,7 +901,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "can",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -909,7 +909,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "have",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -917,7 +917,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "years",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -925,7 +925,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -933,7 +933,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "savings",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -941,7 +941,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "riding",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -949,7 +949,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "on",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -957,7 +957,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "one",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -965,7 +965,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "decision.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -973,7 +973,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "An",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -981,7 +981,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "employer",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -989,7 +989,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "running",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -997,7 +997,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "payroll",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1005,7 +1005,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "makes",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1013,7 +1013,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "a",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1021,7 +1021,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "commitment",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1029,7 +1029,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "to",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1037,7 +1037,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "every",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1045,7 +1045,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "household",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1053,7 +1053,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "that",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1061,7 +1061,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "depends",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1069,7 +1069,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "on",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1077,7 +1077,7 @@
    "view": "desktop 1440",
    "spot": "home company",
    "text": "it.",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -1085,7 +1085,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Products",
-   "ratio": 17.48,
+   "ratio": 17.45,
    "need": 4.5,
    "ok": true
   },
@@ -1093,7 +1093,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Company",
-   "ratio": 17.75,
+   "ratio": 17.61,
    "need": 4.5,
    "ok": true
   },
@@ -1101,7 +1101,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Contact",
-   "ratio": 18.25,
+   "ratio": 18.13,
    "need": 4.5,
    "ok": true
   },
@@ -1109,7 +1109,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Cardinal People",
-   "ratio": 13.32,
+   "ratio": 13.17,
    "need": 4.5,
    "ok": true
   },
@@ -1117,7 +1117,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Workforce management and payro",
-   "ratio": 13.31,
+   "ratio": 13.17,
    "need": 4.5,
    "ok": true
   },
@@ -1125,7 +1125,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Make",
-   "ratio": 16.84,
+   "ratio": 16.68,
    "need": 3,
    "ok": true
   },
@@ -1133,7 +1133,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "the",
-   "ratio": 13.57,
+   "ratio": 13.36,
    "need": 3,
    "ok": true
   },
@@ -1141,7 +1141,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "investment",
-   "ratio": 13.27,
+   "ratio": 13.24,
    "need": 3,
    "ok": true
   },
@@ -1149,7 +1149,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "in",
-   "ratio": 12.13,
+   "ratio": 12.08,
    "need": 3,
    "ok": true
   },
@@ -1157,7 +1157,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "your",
-   "ratio": 17,
+   "ratio": 16.8,
    "need": 3,
    "ok": true
   },
@@ -1165,7 +1165,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "workforce",
-   "ratio": 14.13,
+   "ratio": 14.07,
    "need": 3,
    "ok": true
   },
@@ -1173,7 +1173,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "count.",
-   "ratio": 13.63,
+   "ratio": 13.6,
    "need": 3,
    "ok": true
   },
@@ -1189,7 +1189,7 @@
    "view": "desktop 1440",
    "spot": "page people top",
    "text": "Ask about People",
-   "ratio": 17.2,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -1221,7 +1221,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Get people ready to work.",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -1229,7 +1229,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Carry an accepted offer throug",
-   "ratio": 8.18,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -1237,7 +1237,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Improve performance throughout",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -1245,7 +1245,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Give managers and employees a ",
-   "ratio": 8.18,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -1253,7 +1253,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "See what’s driving payroll cos",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -1261,7 +1261,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Bring approved changes in term",
-   "ratio": 8.18,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -1269,7 +1269,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Reduce the work behind filing.",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -1277,7 +1277,7 @@
    "view": "desktop 1440",
    "spot": "page people groups",
    "text": "Reuse approved payroll figures",
-   "ratio": 8.18,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -1341,7 +1341,7 @@
    "view": "desktop 1440",
    "spot": "page people closing",
    "text": "Ask about People",
-   "ratio": 17.1,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -1349,7 +1349,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "Products",
-   "ratio": 16.81,
+   "ratio": 16.75,
    "need": 4.5,
    "ok": true
   },
@@ -1357,7 +1357,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "Company",
-   "ratio": 16.68,
+   "ratio": 16.67,
    "need": 4.5,
    "ok": true
   },
@@ -1373,7 +1373,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "Cardinal Accord",
-   "ratio": 14.19,
+   "ratio": 14.04,
    "need": 4.5,
    "ok": true
   },
@@ -1381,7 +1381,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "Financial services software",
-   "ratio": 13.7,
+   "ratio": 13.57,
    "need": 4.5,
    "ok": true
   },
@@ -1389,7 +1389,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "From",
-   "ratio": 15.27,
+   "ratio": 15.05,
    "need": 3,
    "ok": true
   },
@@ -1397,7 +1397,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "pooled",
-   "ratio": 13.82,
+   "ratio": 13.77,
    "need": 3,
    "ok": true
   },
@@ -1405,7 +1405,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "savings",
-   "ratio": 15.82,
+   "ratio": 15.68,
    "need": 3,
    "ok": true
   },
@@ -1413,7 +1413,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "to",
-   "ratio": 15,
+   "ratio": 15.09,
    "need": 3,
    "ok": true
   },
@@ -1421,7 +1421,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "shared",
-   "ratio": 15.31,
+   "ratio": 15.34,
    "need": 3,
    "ok": true
   },
@@ -1429,7 +1429,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "financial",
-   "ratio": 16.68,
+   "ratio": 16.62,
    "need": 3,
    "ok": true
   },
@@ -1437,7 +1437,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "infrastructure.",
-   "ratio": 16.88,
+   "ratio": 16.74,
    "need": 3,
    "ok": true
   },
@@ -1445,7 +1445,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "A chama investing its members’",
-   "ratio": 17.62,
+   "ratio": 17.51,
    "need": 4.5,
    "ok": true
   },
@@ -1453,7 +1453,7 @@
    "view": "desktop 1440",
    "spot": "page accord top",
    "text": "Ask about Accord",
-   "ratio": 17.05,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -1485,7 +1485,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Chamas and investment groups",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -1493,7 +1493,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Govern the group.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -1501,7 +1501,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Record membership, rules and a",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -1509,7 +1509,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Account to members.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -1517,7 +1517,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Keep contributions, savings an",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -1525,7 +1525,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Manage investments together.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -1533,7 +1533,7 @@
    "view": "desktop 1440",
    "spot": "page accord groups",
    "text": "Follow a decision from the mem",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -1565,7 +1565,7 @@
    "view": "desktop 1440",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 16.41,
+   "ratio": 16.42,
    "need": 3,
    "ok": true
   },
@@ -1573,7 +1573,7 @@
    "view": "desktop 1440",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 16.88,
+   "ratio": 16.91,
    "need": 4.5,
    "ok": true
   },
@@ -1597,7 +1597,7 @@
    "view": "desktop 1440",
    "spot": "page accord closing",
    "text": "Contact",
-   "ratio": 18.25,
+   "ratio": 18.27,
    "need": 4.5,
    "ok": true
   },
@@ -1605,7 +1605,7 @@
    "view": "desktop 1440",
    "spot": "page accord closing",
    "text": "Tell us about your group or in",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -1613,7 +1613,7 @@
    "view": "desktop 1440",
    "spot": "page accord closing",
    "text": "Ask about Accord",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -1653,7 +1653,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Products",
-   "ratio": 18.14,
+   "ratio": 18.16,
    "need": 4.5,
    "ok": true
   },
@@ -1661,7 +1661,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Company",
-   "ratio": 18.21,
+   "ratio": 18.3,
    "need": 4.5,
    "ok": true
   },
@@ -1669,7 +1669,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Contact",
-   "ratio": 18.23,
+   "ratio": 18.3,
    "need": 4.5,
    "ok": true
   },
@@ -1677,7 +1677,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Cardinal Connect",
-   "ratio": 16.28,
+   "ratio": 16.13,
    "need": 4.5,
    "ok": true
   },
@@ -1685,7 +1685,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Payments hub",
-   "ratio": 15.81,
+   "ratio": 16.07,
    "need": 4.5,
    "ok": true
   },
@@ -1693,7 +1693,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "One",
-   "ratio": 15.76,
+   "ratio": 15.81,
    "need": 3,
    "ok": true
   },
@@ -1701,7 +1701,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "place",
-   "ratio": 16.11,
+   "ratio": 16.26,
    "need": 3,
    "ok": true
   },
@@ -1709,7 +1709,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "to",
-   "ratio": 16.8,
+   "ratio": 16.84,
    "need": 3,
    "ok": true
   },
@@ -1717,7 +1717,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "manage",
-   "ratio": 16.11,
+   "ratio": 16.19,
    "need": 3,
    "ok": true
   },
@@ -1725,7 +1725,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "the",
-   "ratio": 14.85,
+   "ratio": 15.01,
    "need": 3,
    "ok": true
   },
@@ -1733,7 +1733,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "work",
-   "ratio": 15,
+   "ratio": 15.35,
    "need": 3,
    "ok": true
   },
@@ -1749,7 +1749,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "every",
-   "ratio": 15.04,
+   "ratio": 15.17,
    "need": 3,
    "ok": true
   },
@@ -1757,7 +1757,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "payment.",
-   "ratio": 17.62,
+   "ratio": 17.75,
    "need": 3,
    "ok": true
   },
@@ -1765,7 +1765,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Every new payment channel can ",
-   "ratio": 15.65,
+   "ratio": 15.62,
    "need": 4.5,
    "ok": true
   },
@@ -1773,7 +1773,7 @@
    "view": "desktop 1440",
    "spot": "page connect top",
    "text": "Ask about Connect",
-   "ratio": 16.76,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -1805,7 +1805,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "M-Pesa collections",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -1813,7 +1813,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Verify the payment.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -1821,7 +1821,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Check incoming transaction rec",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -1829,7 +1829,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Investigate differences.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -1837,7 +1837,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Bring missing references and c",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -1845,7 +1845,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Close the loop.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -1853,7 +1853,7 @@
    "view": "desktop 1440",
    "spot": "page connect groups",
    "text": "Reconcile against provider sta",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -1885,7 +1885,7 @@
    "view": "desktop 1440",
    "spot": "page connect second",
    "text": "Payments across business appli",
-   "ratio": 13.94,
+   "ratio": 14.02,
    "need": 3,
    "ok": true
   },
@@ -1893,7 +1893,7 @@
    "view": "desktop 1440",
    "spot": "page connect second",
    "text": "A chama needs to match a contr",
-   "ratio": 14.54,
+   "ratio": 14.7,
    "need": 4.5,
    "ok": true
   },
@@ -1925,7 +1925,7 @@
    "view": "desktop 1440",
    "spot": "page connect closing",
    "text": "Tell us how you receive paymen",
-   "ratio": 15.7,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -1933,7 +1933,7 @@
    "view": "desktop 1440",
    "spot": "page connect closing",
    "text": "Ask about Connect",
-   "ratio": 17.23,
+   "ratio": 16.74,
    "need": 4.5,
    "ok": true
   },
@@ -1941,7 +1941,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Products",
-   "ratio": 18.24,
+   "ratio": 18.13,
    "need": 4.5,
    "ok": true
   },
@@ -1949,7 +1949,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Company",
-   "ratio": 13.37,
+   "ratio": 13.38,
    "need": 4.5,
    "ok": true
   },
@@ -1965,7 +1965,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Cardinal Trade",
-   "ratio": 16.38,
+   "ratio": 16.52,
    "need": 4.5,
    "ok": true
   },
@@ -1973,7 +1973,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Commerce and distribution mana",
-   "ratio": 15.84,
+   "ratio": 15.81,
    "need": 4.5,
    "ok": true
   },
@@ -1981,7 +1981,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Know",
-   "ratio": 17.97,
+   "ratio": 17.82,
    "need": 3,
    "ok": true
   },
@@ -1989,7 +1989,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 15.48,
+   "ratio": 15.47,
    "need": 3,
    "ok": true
   },
@@ -1997,7 +1997,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "you",
-   "ratio": 15.18,
+   "ratio": 15.11,
    "need": 3,
    "ok": true
   },
@@ -2005,7 +2005,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "can",
-   "ratio": 14.4,
+   "ratio": 14.41,
    "need": 3,
    "ok": true
   },
@@ -2013,7 +2013,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "promise.",
-   "ratio": 16.69,
+   "ratio": 16.41,
    "need": 3,
    "ok": true
   },
@@ -2021,7 +2021,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Deliver",
-   "ratio": 16.98,
+   "ratio": 16.78,
    "need": 3,
    "ok": true
   },
@@ -2029,7 +2029,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 13.06,
+   "ratio": 13.04,
    "need": 3,
    "ok": true
   },
@@ -2037,7 +2037,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "you’ve",
-   "ratio": 16.39,
+   "ratio": 16.57,
    "need": 3,
    "ok": true
   },
@@ -2045,7 +2045,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "sold.",
-   "ratio": 16.81,
+   "ratio": 16.77,
    "need": 3,
    "ok": true
   },
@@ -2053,7 +2053,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "When the shop and the wholesal",
-   "ratio": 17,
+   "ratio": 16.91,
    "need": 4.5,
    "ok": true
   },
@@ -2061,7 +2061,7 @@
    "view": "desktop 1440",
    "spot": "page trade top",
    "text": "Ask about Trade",
-   "ratio": 16.76,
+   "ratio": 16.61,
    "need": 4.5,
    "ok": true
   },
@@ -2229,7 +2229,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "Company",
-   "ratio": 9.42,
+   "ratio": 9.49,
    "need": 4.5,
    "ok": true
   },
@@ -2245,7 +2245,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "Cardinal Procurement",
-   "ratio": 16.66,
+   "ratio": 16.54,
    "need": 4.5,
    "ok": true
   },
@@ -2253,7 +2253,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "Enterprise procurement and con",
-   "ratio": 15.61,
+   "ratio": 15.75,
    "need": 4.5,
    "ok": true
   },
@@ -2261,7 +2261,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "Keep",
-   "ratio": 16.57,
+   "ratio": 16.77,
    "need": 3,
    "ok": true
   },
@@ -2269,7 +2269,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 16.75,
+   "ratio": 17.07,
    "need": 3,
    "ok": true
   },
@@ -2277,7 +2277,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "award",
-   "ratio": 16.44,
+   "ratio": 16.54,
    "need": 3,
    "ok": true
   },
@@ -2285,7 +2285,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "decision",
-   "ratio": 14.76,
+   "ratio": 14.97,
    "need": 3,
    "ok": true
   },
@@ -2293,7 +2293,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "connected",
-   "ratio": 17.11,
+   "ratio": 17.32,
    "need": 3,
    "ok": true
   },
@@ -2301,7 +2301,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "to",
-   "ratio": 17.27,
+   "ratio": 17.63,
    "need": 3,
    "ok": true
   },
@@ -2309,7 +2309,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "what",
-   "ratio": 16.7,
+   "ratio": 17.01,
    "need": 3,
    "ok": true
   },
@@ -2317,7 +2317,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 15.63,
+   "ratio": 15.52,
    "need": 3,
    "ok": true
   },
@@ -2325,7 +2325,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "supplier",
-   "ratio": 17.27,
+   "ratio": 17.43,
    "need": 3,
    "ok": true
   },
@@ -2333,7 +2333,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "delivers.",
-   "ratio": 17.47,
+   "ratio": 17.64,
    "need": 3,
    "ok": true
   },
@@ -2341,7 +2341,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "A procurement team needs to ex",
-   "ratio": 16.17,
+   "ratio": 16.2,
    "need": 4.5,
    "ok": true
   },
@@ -2349,7 +2349,7 @@
    "view": "desktop 1440",
    "spot": "page procurement top",
    "text": "Ask about Procurement",
-   "ratio": 16.76,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -2381,7 +2381,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Define the need.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -2389,7 +2389,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Bring requirements, budgets an",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -2397,7 +2397,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Run the tender.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -2405,7 +2405,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Keep suppliers’ submissions, c",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -2413,7 +2413,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Explain the award.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -2421,7 +2421,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Record how evaluators applied ",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -2429,7 +2429,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Carry commitments forward.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -2437,7 +2437,7 @@
    "view": "desktop 1440",
    "spot": "page procurement groups",
    "text": "Give contract managers a recor",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -2469,7 +2469,7 @@
    "view": "desktop 1440",
    "spot": "page procurement closing",
    "text": "Products",
-   "ratio": 15.98,
+   "ratio": 15.97,
    "need": 4.5,
    "ok": true
   },
@@ -2493,7 +2493,7 @@
    "view": "desktop 1440",
    "spot": "page procurement closing",
    "text": "Tell us how your organisation ",
-   "ratio": 15.42,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -2501,7 +2501,7 @@
    "view": "desktop 1440",
    "spot": "page procurement closing",
    "text": "Ask about Procurement",
-   "ratio": 16.87,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -2533,7 +2533,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Cardinal",
-   "ratio": 15.42,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -2541,7 +2541,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Talk to Cardinal",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -2549,7 +2549,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "What would you like to make ea",
-   "ratio": 8.04,
+   "ratio": 8.11,
    "need": 3,
    "ok": true
   },
@@ -2557,7 +2557,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "This is a demonstration. Nothi",
-   "ratio": 16.46,
+   "ratio": 16.56,
    "need": 4.5,
    "ok": true
   },
@@ -2565,7 +2565,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Topic",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -2573,7 +2573,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Your name",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -2581,7 +2581,7 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Email",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -2589,7 +2589,15 @@
    "view": "desktop 1440",
    "spot": "contact",
    "text": "Organisation or group (optiona",
-   "ratio": 15.42,
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "contact",
+   "text": "Message",
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -2621,7 +2629,7 @@
    "view": "desktop 1440",
    "spot": "contact lower",
    "text": "Email",
-   "ratio": 15.56,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -2629,7 +2637,7 @@
    "view": "desktop 1440",
    "spot": "contact lower",
    "text": "Organisation or group (optiona",
-   "ratio": 15.56,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -2637,7 +2645,7 @@
    "view": "desktop 1440",
    "spot": "contact lower",
    "text": "Message",
-   "ratio": 15.56,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -2645,7 +2653,7 @@
    "view": "desktop 1440",
    "spot": "contact lower",
    "text": "Please leave out personal iden",
-   "ratio": 8.11,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -2653,7 +2661,7 @@
    "view": "desktop 1440",
    "spot": "contact lower",
    "text": "How we use your information",
-   "ratio": 15.56,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -2662,6 +2670,38 @@
    "spot": "contact lower",
    "text": "Send enquiry",
    "ratio": 16.92,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "contact lower",
+   "text": "Products",
+   "ratio": 21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "contact lower",
+   "text": "Company",
+   "ratio": 21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "contact lower",
+   "text": "Contact",
+   "ratio": 21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "contact lower",
+   "text": "Privacy",
+   "ratio": 21,
    "need": 4.5,
    "ok": true
   },
@@ -2709,7 +2749,7 @@
    "view": "desktop 1440",
    "spot": "privacy",
    "text": "[Placeholder: what the enquiry",
-   "ratio": 8.43,
+   "ratio": 8.35,
    "need": 4.5,
    "ok": true
   },
@@ -2781,7 +2821,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "Products",
-   "ratio": 17.63,
+   "ratio": 17.65,
    "need": 4.5,
    "ok": true
   },
@@ -2797,7 +2837,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "Contact",
-   "ratio": 17.8,
+   "ratio": 17.77,
    "need": 4.5,
    "ok": true
   },
@@ -2805,7 +2845,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "Run",
-   "ratio": 16.63,
+   "ratio": 16.69,
    "need": 3,
    "ok": true
   },
@@ -2813,7 +2853,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "with",
-   "ratio": 15.63,
+   "ratio": 15.69,
    "need": 3,
    "ok": true
   },
@@ -2821,7 +2861,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "confidence",
-   "ratio": 15.06,
+   "ratio": 15.08,
    "need": 3,
    "ok": true
   },
@@ -2829,7 +2869,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": ".",
-   "ratio": 5.4,
+   "ratio": 5.42,
    "need": 3,
    "ok": true
   },
@@ -2837,7 +2877,7 @@
    "view": "desktop 1920",
    "spot": "home hero",
    "text": "Cardinal designs enterprise so",
-   "ratio": 16.78,
+   "ratio": 16.91,
    "need": 4.5,
    "ok": true
   },
@@ -2949,7 +2989,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Products",
-   "ratio": 18.11,
+   "ratio": 18.13,
    "need": 4.5,
    "ok": true
   },
@@ -2965,7 +3005,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Contact",
-   "ratio": 17.75,
+   "ratio": 17.8,
    "need": 4.5,
    "ok": true
   },
@@ -2973,7 +3013,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.29,
+   "ratio": 18.43,
    "need": 4.5,
    "ok": true
   },
@@ -2981,7 +3021,39 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "People",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 0",
+   "text": "Cardinal",
    "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 0",
+   "text": "Accord",
+   "ratio": 17.76,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 0",
+   "text": "Cardinal",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 0",
+   "text": "Connect",
+   "ratio": 17.63,
    "need": 4.5,
    "ok": true
   },
@@ -2996,40 +3068,8 @@
   {
    "view": "desktop 1920",
    "spot": "home product 0",
-   "text": "Accord",
-   "ratio": 17.6,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 0",
-   "text": "Cardinal",
-   "ratio": 17.47,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 0",
-   "text": "Connect",
-   "ratio": 17.47,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 0",
-   "text": "Cardinal",
-   "ratio": 17.91,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 0",
    "text": "Trade",
-   "ratio": 17.97,
+   "ratio": 18.12,
    "need": 4.5,
    "ok": true
   },
@@ -3037,7 +3077,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 17.96,
+   "ratio": 18.12,
    "need": 4.5,
    "ok": true
   },
@@ -3045,7 +3085,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Procurement",
-   "ratio": 17.79,
+   "ratio": 17.82,
    "need": 4.5,
    "ok": true
   },
@@ -3061,7 +3101,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Workforce management and payro",
-   "ratio": 13.96,
+   "ratio": 14.02,
    "need": 4.5,
    "ok": true
   },
@@ -3069,7 +3109,7 @@
    "view": "desktop 1920",
    "spot": "home product 0",
    "text": "Get new hires ready to contrib",
-   "ratio": 14.18,
+   "ratio": 14.23,
    "need": 4.5,
    "ok": true
   },
@@ -3077,7 +3117,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Products",
-   "ratio": 18.04,
+   "ratio": 17.99,
    "need": 4.5,
    "ok": true
   },
@@ -3085,7 +3125,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Company",
-   "ratio": 18.04,
+   "ratio": 17.99,
    "need": 4.5,
    "ok": true
   },
@@ -3093,7 +3133,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Contact",
-   "ratio": 18.01,
+   "ratio": 17.9,
    "need": 4.5,
    "ok": true
   },
@@ -3109,7 +3149,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "People",
-   "ratio": 15.64,
+   "ratio": 15.78,
    "need": 4.5,
    "ok": true
   },
@@ -3117,7 +3157,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 15.95,
+   "ratio": 15.91,
    "need": 4.5,
    "ok": true
   },
@@ -3125,7 +3165,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Accord",
-   "ratio": 15.76,
+   "ratio": 15.67,
    "need": 4.5,
    "ok": true
   },
@@ -3133,7 +3173,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 17.35,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -3149,7 +3189,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.29,
+   "ratio": 18.01,
    "need": 4.5,
    "ok": true
   },
@@ -3157,7 +3197,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Trade",
-   "ratio": 18.45,
+   "ratio": 18.11,
    "need": 4.5,
    "ok": true
   },
@@ -3165,7 +3205,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.57,
+   "ratio": 18.3,
    "need": 4.5,
    "ok": true
   },
@@ -3173,7 +3213,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Procurement",
-   "ratio": 18.49,
+   "ratio": 18.14,
    "need": 4.5,
    "ok": true
   },
@@ -3181,7 +3221,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal Accord",
-   "ratio": 15.53,
+   "ratio": 15.38,
    "need": 3,
    "ok": true
   },
@@ -3189,7 +3229,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Financial services software",
-   "ratio": 16.24,
+   "ratio": 15.88,
    "need": 4.5,
    "ok": true
   },
@@ -3197,7 +3237,7 @@
    "view": "desktop 1920",
    "spot": "home product 1",
    "text": "Cardinal Accord is designed ar",
-   "ratio": 17.01,
+   "ratio": 16.7,
    "need": 4.5,
    "ok": true
   },
@@ -3205,7 +3245,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Products",
-   "ratio": 18.23,
+   "ratio": 18.25,
    "need": 4.5,
    "ok": true
   },
@@ -3221,7 +3261,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Contact",
-   "ratio": 18.23,
+   "ratio": 18.25,
    "need": 4.5,
    "ok": true
   },
@@ -3229,7 +3269,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.56,
+   "ratio": 18.71,
    "need": 4.5,
    "ok": true
   },
@@ -3237,7 +3277,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "People",
-   "ratio": 18.57,
+   "ratio": 18.71,
    "need": 4.5,
    "ok": true
   },
@@ -3245,7 +3285,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.84,
+   "ratio": 18.71,
    "need": 4.5,
    "ok": true
   },
@@ -3253,7 +3293,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Accord",
-   "ratio": 18.56,
+   "ratio": 18.69,
    "need": 4.5,
    "ok": true
   },
@@ -3261,7 +3301,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.43,
+   "ratio": 18.57,
    "need": 4.5,
    "ok": true
   },
@@ -3269,6 +3309,14 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Connect",
+   "ratio": 18.69,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 2",
+   "text": "Cardinal",
    "ratio": 18.54,
    "need": 4.5,
    "ok": true
@@ -3276,16 +3324,8 @@
   {
    "view": "desktop 1920",
    "spot": "home product 2",
-   "text": "Cardinal",
-   "ratio": 18.43,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 2",
    "text": "Trade",
-   "ratio": 18.43,
+   "ratio": 18.58,
    "need": 4.5,
    "ok": true
   },
@@ -3293,7 +3333,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.44,
+   "ratio": 18.54,
    "need": 4.5,
    "ok": true
   },
@@ -3301,7 +3341,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Procurement",
-   "ratio": 17.61,
+   "ratio": 17.57,
    "need": 4.5,
    "ok": true
   },
@@ -3309,7 +3349,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Cardinal Connect",
-   "ratio": 16.75,
+   "ratio": 16.83,
    "need": 3,
    "ok": true
   },
@@ -3325,7 +3365,7 @@
    "view": "desktop 1920",
    "spot": "home product 2",
    "text": "Bring payment channels and bus",
-   "ratio": 16.59,
+   "ratio": 16.7,
    "need": 4.5,
    "ok": true
   },
@@ -3333,7 +3373,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Products",
-   "ratio": 17.77,
+   "ratio": 17.74,
    "need": 4.5,
    "ok": true
   },
@@ -3349,7 +3389,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Contact",
-   "ratio": 17.59,
+   "ratio": 17.57,
    "need": 4.5,
    "ok": true
   },
@@ -3357,7 +3397,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Cardinal",
-   "ratio": 18.57,
+   "ratio": 18.56,
    "need": 4.5,
    "ok": true
   },
@@ -3365,7 +3405,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "People",
-   "ratio": 18.48,
+   "ratio": 18.59,
    "need": 4.5,
    "ok": true
   },
@@ -3381,6 +3421,14 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Accord",
+   "ratio": 18.16,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 3",
+   "text": "Cardinal",
    "ratio": 18.09,
    "need": 4.5,
    "ok": true
@@ -3388,16 +3436,8 @@
   {
    "view": "desktop 1920",
    "spot": "home product 3",
-   "text": "Cardinal",
-   "ratio": 18.11,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 3",
    "text": "Connect",
-   "ratio": 18.26,
+   "ratio": 18.33,
    "need": 4.5,
    "ok": true
   },
@@ -3405,7 +3445,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Cardinal",
-   "ratio": 18.47,
+   "ratio": 18.58,
    "need": 4.5,
    "ok": true
   },
@@ -3413,14 +3453,6 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Trade",
-   "ratio": 18.42,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "home product 3",
-   "text": "Cardinal",
    "ratio": 18.56,
    "need": 4.5,
    "ok": true
@@ -3428,8 +3460,16 @@
   {
    "view": "desktop 1920",
    "spot": "home product 3",
+   "text": "Cardinal",
+   "ratio": 18.46,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "home product 3",
    "text": "Procurement",
-   "ratio": 18.44,
+   "ratio": 18.57,
    "need": 4.5,
    "ok": true
   },
@@ -3437,7 +3477,7 @@
    "view": "desktop 1920",
    "spot": "home product 3",
    "text": "Cardinal Trade",
-   "ratio": 13.25,
+   "ratio": 13.23,
    "need": 3,
    "ok": true
   },
@@ -3477,7 +3517,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Contact",
-   "ratio": 17.84,
+   "ratio": 17.94,
    "need": 4.5,
    "ok": true
   },
@@ -3493,7 +3533,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "People",
-   "ratio": 11.99,
+   "ratio": 12.08,
    "need": 4.5,
    "ok": true
   },
@@ -3501,7 +3541,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 13.63,
+   "ratio": 13.61,
    "need": 4.5,
    "ok": true
   },
@@ -3509,7 +3549,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Accord",
-   "ratio": 14.06,
+   "ratio": 13.96,
    "need": 4.5,
    "ok": true
   },
@@ -3517,7 +3557,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 17.01,
+   "ratio": 17.07,
    "need": 4.5,
    "ok": true
   },
@@ -3533,7 +3573,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 18.45,
+   "ratio": 18.43,
    "need": 4.5,
    "ok": true
   },
@@ -3541,7 +3581,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Trade",
-   "ratio": 18.45,
+   "ratio": 18.44,
    "need": 4.5,
    "ok": true
   },
@@ -3549,7 +3589,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Cardinal",
-   "ratio": 18.58,
+   "ratio": 18.47,
    "need": 4.5,
    "ok": true
   },
@@ -3557,7 +3597,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Procurement",
-   "ratio": 18.4,
+   "ratio": 18.3,
    "need": 4.5,
    "ok": true
   },
@@ -3565,7 +3605,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Cardinal Procurement",
-   "ratio": 15.94,
+   "ratio": 15.96,
    "need": 3,
    "ok": true
   },
@@ -3573,7 +3613,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Enterprise procurement and con",
-   "ratio": 17.1,
+   "ratio": 17.12,
    "need": 4.5,
    "ok": true
   },
@@ -3581,7 +3621,7 @@
    "view": "desktop 1920",
    "spot": "home product 4",
    "text": "Keep the reasons behind a purc",
-   "ratio": 16.87,
+   "ratio": 16.88,
    "need": 4.5,
    "ok": true
   },
@@ -3613,7 +3653,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "About Cardinal",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3621,7 +3661,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "A",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3629,7 +3669,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "group",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3637,7 +3677,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "buying",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3645,7 +3685,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "its",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3653,7 +3693,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "first",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3661,7 +3701,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "piece",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3669,7 +3709,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3677,7 +3717,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "land",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3685,7 +3725,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "can",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3693,7 +3733,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "have",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3701,7 +3741,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "years",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3709,7 +3749,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3717,7 +3757,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "savings",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3725,7 +3765,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "riding",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3733,7 +3773,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "on",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3741,7 +3781,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "one",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3749,7 +3789,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "decision.",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3757,7 +3797,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "An",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3765,7 +3805,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "employer",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3773,7 +3813,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "running",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3781,7 +3821,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "payroll",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3789,7 +3829,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "makes",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3797,7 +3837,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "a",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3805,7 +3845,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "commitment",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3813,7 +3853,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "to",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -3821,7 +3861,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "every",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -3829,7 +3869,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "household",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -3837,7 +3877,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "that",
-   "ratio": 4.73,
+   "ratio": 4.81,
    "need": 3,
    "ok": true
   },
@@ -3845,7 +3885,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "depends",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -3853,7 +3893,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "on",
-   "ratio": 4.73,
+   "ratio": 4.77,
    "need": 3,
    "ok": true
   },
@@ -3861,7 +3901,7 @@
    "view": "desktop 1920",
    "spot": "home company",
    "text": "it.",
-   "ratio": 4.73,
+   "ratio": 4.81,
    "need": 3,
    "ok": true
   },
@@ -3869,7 +3909,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "Products",
-   "ratio": 12.24,
+   "ratio": 12.25,
    "need": 4.5,
    "ok": true
   },
@@ -3885,7 +3925,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "Contact",
-   "ratio": 18.13,
+   "ratio": 18.15,
    "need": 4.5,
    "ok": true
   },
@@ -3893,7 +3933,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "Cardinal People",
-   "ratio": 12.78,
+   "ratio": 12.76,
    "need": 4.5,
    "ok": true
   },
@@ -3901,7 +3941,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "Workforce management and payro",
-   "ratio": 12.81,
+   "ratio": 12.84,
    "need": 4.5,
    "ok": true
   },
@@ -3909,7 +3949,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "Make",
-   "ratio": 12.61,
+   "ratio": 12.64,
    "need": 3,
    "ok": true
   },
@@ -3917,7 +3957,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "the",
-   "ratio": 13.58,
+   "ratio": 13.6,
    "need": 3,
    "ok": true
   },
@@ -3925,7 +3965,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "investment",
-   "ratio": 13.75,
+   "ratio": 13.7,
    "need": 3,
    "ok": true
   },
@@ -3933,7 +3973,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "in",
-   "ratio": 12.69,
+   "ratio": 12.67,
    "need": 3,
    "ok": true
   },
@@ -3941,7 +3981,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "your",
-   "ratio": 13.36,
+   "ratio": 13.37,
    "need": 3,
    "ok": true
   },
@@ -3949,7 +3989,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "workforce",
-   "ratio": 14.27,
+   "ratio": 14.32,
    "need": 3,
    "ok": true
   },
@@ -3957,7 +3997,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "count.",
-   "ratio": 14.19,
+   "ratio": 14.23,
    "need": 3,
    "ok": true
   },
@@ -3965,7 +4005,7 @@
    "view": "desktop 1920",
    "spot": "page people top",
    "text": "A vacancy costs you capacity. ",
-   "ratio": 15.52,
+   "ratio": 15.54,
    "need": 4.5,
    "ok": true
   },
@@ -4005,7 +4045,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Get people ready to work.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4013,7 +4053,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Carry an accepted offer throug",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4021,7 +4061,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Improve performance throughout",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4029,7 +4069,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Give managers and employees a ",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4037,7 +4077,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "See what’s driving payroll cos",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4045,7 +4085,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Bring approved changes in term",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4053,7 +4093,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Reduce the work behind filing.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4061,7 +4101,7 @@
    "view": "desktop 1920",
    "spot": "page people groups",
    "text": "Reuse approved payroll figures",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4101,6 +4141,14 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Company",
+   "ratio": 17.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "page people closing",
+   "text": "Contact",
    "ratio": 17.87,
    "need": 4.5,
    "ok": true
@@ -4108,16 +4156,8 @@
   {
    "view": "desktop 1920",
    "spot": "page people closing",
-   "text": "Contact",
-   "ratio": 17.9,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 1920",
-   "spot": "page people closing",
    "text": "Tell us where your managers, H",
-   "ratio": 15.84,
+   "ratio": 15.42,
    "need": 3,
    "ok": true
   },
@@ -4125,7 +4165,7 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Ask about People",
-   "ratio": 17.28,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -4133,7 +4173,7 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Products",
-   "ratio": 17.28,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -4141,7 +4181,7 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Company",
-   "ratio": 17.28,
+   "ratio": 16.74,
    "need": 4.5,
    "ok": true
   },
@@ -4149,7 +4189,7 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -4157,7 +4197,7 @@
    "view": "desktop 1920",
    "spot": "page people closing",
    "text": "Privacy",
-   "ratio": 17.44,
+   "ratio": 16.87,
    "need": 4.5,
    "ok": true
   },
@@ -4165,7 +4205,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "Products",
-   "ratio": 16.46,
+   "ratio": 16.44,
    "need": 4.5,
    "ok": true
   },
@@ -4173,7 +4213,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "Company",
-   "ratio": 16.34,
+   "ratio": 16.38,
    "need": 4.5,
    "ok": true
   },
@@ -4181,7 +4221,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "Contact",
-   "ratio": 16.46,
+   "ratio": 16.56,
    "need": 4.5,
    "ok": true
   },
@@ -4197,7 +4237,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "Financial services software",
-   "ratio": 13.37,
+   "ratio": 13.35,
    "need": 4.5,
    "ok": true
   },
@@ -4205,7 +4245,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "From",
-   "ratio": 15.66,
+   "ratio": 15.51,
    "need": 3,
    "ok": true
   },
@@ -4213,7 +4253,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "pooled",
-   "ratio": 16.29,
+   "ratio": 16.42,
    "need": 3,
    "ok": true
   },
@@ -4221,7 +4261,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "savings",
-   "ratio": 16.31,
+   "ratio": 16.46,
    "need": 3,
    "ok": true
   },
@@ -4229,7 +4269,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "to",
-   "ratio": 15.67,
+   "ratio": 15.66,
    "need": 3,
    "ok": true
   },
@@ -4237,7 +4277,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "shared",
-   "ratio": 15.95,
+   "ratio": 15.97,
    "need": 3,
    "ok": true
   },
@@ -4245,7 +4285,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "financial",
-   "ratio": 16.93,
+   "ratio": 17.08,
    "need": 3,
    "ok": true
   },
@@ -4253,7 +4293,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "infrastructure.",
-   "ratio": 16.61,
+   "ratio": 16.68,
    "need": 3,
    "ok": true
   },
@@ -4261,7 +4301,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "A chama investing its members’",
-   "ratio": 17.43,
+   "ratio": 17.59,
    "need": 4.5,
    "ok": true
   },
@@ -4269,7 +4309,7 @@
    "view": "desktop 1920",
    "spot": "page accord top",
    "text": "Ask about Accord",
-   "ratio": 16.9,
+   "ratio": 17.05,
    "need": 4.5,
    "ok": true
   },
@@ -4301,7 +4341,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Chamas and investment groups",
-   "ratio": 15.42,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -4309,7 +4349,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Govern the group.",
-   "ratio": 15.42,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -4317,7 +4357,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Record membership, rules and a",
-   "ratio": 8.04,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -4325,7 +4365,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Account to members.",
-   "ratio": 15.42,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -4333,7 +4373,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Keep contributions, savings an",
-   "ratio": 8.04,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -4341,7 +4381,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Manage investments together.",
-   "ratio": 15.42,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -4349,7 +4389,7 @@
    "view": "desktop 1920",
    "spot": "page accord groups",
    "text": "Follow a decision from the mem",
-   "ratio": 8.04,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -4381,7 +4421,7 @@
    "view": "desktop 1920",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 16.05,
+   "ratio": 16.23,
    "need": 3,
    "ok": true
   },
@@ -4389,7 +4429,7 @@
    "view": "desktop 1920",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 15.99,
+   "ratio": 16.01,
    "need": 4.5,
    "ok": true
   },
@@ -4405,7 +4445,7 @@
    "view": "desktop 1920",
    "spot": "page accord closing",
    "text": "Company",
-   "ratio": 18.25,
+   "ratio": 18.27,
    "need": 4.5,
    "ok": true
   },
@@ -4413,7 +4453,7 @@
    "view": "desktop 1920",
    "spot": "page accord closing",
    "text": "Contact",
-   "ratio": 18.27,
+   "ratio": 18.25,
    "need": 4.5,
    "ok": true
   },
@@ -4445,7 +4485,7 @@
    "view": "desktop 1920",
    "spot": "page accord closing",
    "text": "Company",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -4453,7 +4493,7 @@
    "view": "desktop 1920",
    "spot": "page accord closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -4461,7 +4501,7 @@
    "view": "desktop 1920",
    "spot": "page accord closing",
    "text": "Privacy",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -4493,7 +4533,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "Cardinal Connect",
-   "ratio": 16.28,
+   "ratio": 16.3,
    "need": 4.5,
    "ok": true
   },
@@ -4501,7 +4541,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "Payments hub",
-   "ratio": 16.13,
+   "ratio": 16.21,
    "need": 4.5,
    "ok": true
   },
@@ -4509,7 +4549,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "One",
-   "ratio": 14.03,
+   "ratio": 14.22,
    "need": 3,
    "ok": true
   },
@@ -4517,7 +4557,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "place",
-   "ratio": 14.05,
+   "ratio": 14.03,
    "need": 3,
    "ok": true
   },
@@ -4525,7 +4565,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "to",
-   "ratio": 14.47,
+   "ratio": 14.61,
    "need": 3,
    "ok": true
   },
@@ -4533,7 +4573,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "manage",
-   "ratio": 15.97,
+   "ratio": 16.02,
    "need": 3,
    "ok": true
   },
@@ -4541,7 +4581,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "the",
-   "ratio": 16.1,
+   "ratio": 16.29,
    "need": 3,
    "ok": true
   },
@@ -4549,7 +4589,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "work",
-   "ratio": 17.7,
+   "ratio": 17.68,
    "need": 3,
    "ok": true
   },
@@ -4557,7 +4597,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "behind",
-   "ratio": 16.23,
+   "ratio": 16.3,
    "need": 3,
    "ok": true
   },
@@ -4565,7 +4605,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "every",
-   "ratio": 16.04,
+   "ratio": 16.23,
    "need": 3,
    "ok": true
   },
@@ -4573,7 +4613,7 @@
    "view": "desktop 1920",
    "spot": "page connect top",
    "text": "payment.",
-   "ratio": 15.45,
+   "ratio": 15.41,
    "need": 3,
    "ok": true
   },
@@ -4621,7 +4661,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "M-Pesa collections",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4629,7 +4669,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Verify the payment.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4637,7 +4677,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Check incoming transaction rec",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4645,7 +4685,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Investigate differences.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4653,7 +4693,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Bring missing references and c",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4661,7 +4701,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Close the loop.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4669,7 +4709,7 @@
    "view": "desktop 1920",
    "spot": "page connect groups",
    "text": "Reconcile against provider sta",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4701,7 +4741,7 @@
    "view": "desktop 1920",
    "spot": "page connect second",
    "text": "Payments across business appli",
-   "ratio": 13.86,
+   "ratio": 13.96,
    "need": 3,
    "ok": true
   },
@@ -4709,7 +4749,7 @@
    "view": "desktop 1920",
    "spot": "page connect second",
    "text": "A chama needs to match a contr",
-   "ratio": 14.31,
+   "ratio": 14.33,
    "need": 4.5,
    "ok": true
   },
@@ -4733,7 +4773,7 @@
    "view": "desktop 1920",
    "spot": "page connect closing",
    "text": "Contact",
-   "ratio": 16.78,
+   "ratio": 16.88,
    "need": 4.5,
    "ok": true
   },
@@ -4741,7 +4781,7 @@
    "view": "desktop 1920",
    "spot": "page connect closing",
    "text": "Tell us how you receive paymen",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -4773,7 +4813,7 @@
    "view": "desktop 1920",
    "spot": "page connect closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -4781,7 +4821,7 @@
    "view": "desktop 1920",
    "spot": "page connect closing",
    "text": "Privacy",
-   "ratio": 17.46,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -4789,7 +4829,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Products",
-   "ratio": 15.64,
+   "ratio": 15.55,
    "need": 4.5,
    "ok": true
   },
@@ -4797,7 +4837,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Company",
-   "ratio": 14.9,
+   "ratio": 14.94,
    "need": 4.5,
    "ok": true
   },
@@ -4813,7 +4853,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Cardinal Trade",
-   "ratio": 14.07,
+   "ratio": 14.31,
    "need": 4.5,
    "ok": true
   },
@@ -4821,7 +4861,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Commerce and distribution mana",
-   "ratio": 14.51,
+   "ratio": 14.73,
    "need": 4.5,
    "ok": true
   },
@@ -4829,7 +4869,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Know",
-   "ratio": 16.19,
+   "ratio": 16.11,
    "need": 3,
    "ok": true
   },
@@ -4837,7 +4877,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 16.22,
+   "ratio": 16.58,
    "need": 3,
    "ok": true
   },
@@ -4845,7 +4885,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "you",
-   "ratio": 16.61,
+   "ratio": 16.83,
    "need": 3,
    "ok": true
   },
@@ -4853,7 +4893,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "can",
-   "ratio": 13.61,
+   "ratio": 13.58,
    "need": 3,
    "ok": true
   },
@@ -4861,7 +4901,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "promise.",
-   "ratio": 16.18,
+   "ratio": 16.21,
    "need": 3,
    "ok": true
   },
@@ -4869,7 +4909,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Deliver",
-   "ratio": 16.27,
+   "ratio": 16.51,
    "need": 3,
    "ok": true
   },
@@ -4877,7 +4917,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 15.9,
+   "ratio": 16.29,
    "need": 3,
    "ok": true
   },
@@ -4885,7 +4925,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "you’ve",
-   "ratio": 15.89,
+   "ratio": 16.24,
    "need": 3,
    "ok": true
   },
@@ -4893,7 +4933,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "sold.",
-   "ratio": 16.04,
+   "ratio": 16.08,
    "need": 3,
    "ok": true
   },
@@ -4901,7 +4941,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "When the shop and the wholesal",
-   "ratio": 17.15,
+   "ratio": 17.6,
    "need": 4.5,
    "ok": true
   },
@@ -4909,7 +4949,7 @@
    "view": "desktop 1920",
    "spot": "page trade top",
    "text": "Ask about Trade",
-   "ratio": 16.76,
+   "ratio": 17.2,
    "need": 4.5,
    "ok": true
   },
@@ -4941,7 +4981,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Sell across the counter and on",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4949,7 +4989,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Complete a walk-in sale or pre",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4957,7 +4997,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Plan around available stock.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4965,7 +5005,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "See what is on hand, what is c",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4973,7 +5013,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Follow each delivery through t",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4981,7 +5021,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Track orders delivered in part",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -4989,7 +5029,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Close the day with fewer loose",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -4997,7 +5037,7 @@
    "view": "desktop 1920",
    "spot": "page trade groups",
    "text": "Reconcile the till and follow ",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -5029,7 +5069,7 @@
    "view": "desktop 1920",
    "spot": "page trade closing",
    "text": "Products",
-   "ratio": 12.33,
+   "ratio": 12.3,
    "need": 4.5,
    "ok": true
   },
@@ -5037,7 +5077,7 @@
    "view": "desktop 1920",
    "spot": "page trade closing",
    "text": "Company",
-   "ratio": 15.09,
+   "ratio": 15.19,
    "need": 4.5,
    "ok": true
   },
@@ -5061,7 +5101,7 @@
    "view": "desktop 1920",
    "spot": "page trade closing",
    "text": "Ask about Trade",
-   "ratio": 16.92,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -5069,7 +5109,7 @@
    "view": "desktop 1920",
    "spot": "page trade closing",
    "text": "Products",
-   "ratio": 16.92,
+   "ratio": 17.06,
    "need": 4.5,
    "ok": true
   },
@@ -5085,7 +5125,7 @@
    "view": "desktop 1920",
    "spot": "page trade closing",
    "text": "Contact",
-   "ratio": 16.92,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -5101,7 +5141,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Products",
-   "ratio": 12.13,
+   "ratio": 12.11,
    "need": 4.5,
    "ok": true
   },
@@ -5109,7 +5149,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Company",
-   "ratio": 11.12,
+   "ratio": 11.1,
    "need": 4.5,
    "ok": true
   },
@@ -5117,7 +5157,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Contact",
-   "ratio": 9.93,
+   "ratio": 9.97,
    "need": 4.5,
    "ok": true
   },
@@ -5125,7 +5165,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Cardinal Procurement",
-   "ratio": 15.96,
+   "ratio": 16.11,
    "need": 4.5,
    "ok": true
   },
@@ -5133,7 +5173,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Enterprise procurement and con",
-   "ratio": 16.32,
+   "ratio": 16.49,
    "need": 4.5,
    "ok": true
   },
@@ -5141,7 +5181,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Keep",
-   "ratio": 17.48,
+   "ratio": 17.64,
    "need": 3,
    "ok": true
   },
@@ -5149,7 +5189,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 17.45,
+   "ratio": 17.63,
    "need": 3,
    "ok": true
   },
@@ -5157,7 +5197,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "award",
-   "ratio": 16.86,
+   "ratio": 16.9,
    "need": 3,
    "ok": true
   },
@@ -5165,7 +5205,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "decision",
-   "ratio": 15.14,
+   "ratio": 15.2,
    "need": 3,
    "ok": true
   },
@@ -5173,7 +5213,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "connected",
-   "ratio": 17.41,
+   "ratio": 17.52,
    "need": 3,
    "ok": true
   },
@@ -5181,7 +5221,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "to",
-   "ratio": 17.79,
+   "ratio": 17.97,
    "need": 3,
    "ok": true
   },
@@ -5189,7 +5229,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "what",
-   "ratio": 17.32,
+   "ratio": 17.63,
    "need": 3,
    "ok": true
   },
@@ -5197,7 +5237,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 15.59,
+   "ratio": 15.78,
    "need": 3,
    "ok": true
   },
@@ -5205,7 +5245,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "supplier",
-   "ratio": 17.8,
+   "ratio": 17.99,
    "need": 3,
    "ok": true
   },
@@ -5213,7 +5253,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "delivers.",
-   "ratio": 17.61,
+   "ratio": 17.74,
    "need": 3,
    "ok": true
   },
@@ -5221,7 +5261,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "A procurement team needs to ex",
-   "ratio": 16.3,
+   "ratio": 16.33,
    "need": 4.5,
    "ok": true
   },
@@ -5229,7 +5269,7 @@
    "view": "desktop 1920",
    "spot": "page procurement top",
    "text": "Ask about Procurement",
-   "ratio": 16.76,
+   "ratio": 17.2,
    "need": 4.5,
    "ok": true
   },
@@ -5261,7 +5301,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Define the need.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5269,7 +5309,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Bring requirements, budgets an",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -5277,7 +5317,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Run the tender.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5285,7 +5325,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Keep suppliers’ submissions, c",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -5293,7 +5333,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Explain the award.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5301,7 +5341,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Record how evaluators applied ",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -5309,7 +5349,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Carry commitments forward.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5317,7 +5357,7 @@
    "view": "desktop 1920",
    "spot": "page procurement groups",
    "text": "Give contract managers a recor",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -5349,7 +5389,7 @@
    "view": "desktop 1920",
    "spot": "page procurement closing",
    "text": "Products",
-   "ratio": 10.1,
+   "ratio": 10.16,
    "need": 4.5,
    "ok": true
   },
@@ -5373,7 +5413,7 @@
    "view": "desktop 1920",
    "spot": "page procurement closing",
    "text": "Tell us how your organisation ",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5381,7 +5421,7 @@
    "view": "desktop 1920",
    "spot": "page procurement closing",
    "text": "Ask about Procurement",
-   "ratio": 17.44,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -5397,7 +5437,7 @@
    "view": "desktop 1920",
    "spot": "page procurement closing",
    "text": "Company",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -5405,7 +5445,7 @@
    "view": "desktop 1920",
    "spot": "page procurement closing",
    "text": "Contact",
-   "ratio": 17.44,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -5445,7 +5485,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Cardinal",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5453,7 +5493,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Talk to Cardinal",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5461,7 +5501,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "What would you like to make ea",
-   "ratio": 8.26,
+   "ratio": 8.18,
    "need": 3,
    "ok": true
   },
@@ -5477,7 +5517,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Topic",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5485,7 +5525,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Your name",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5493,7 +5533,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Email",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5501,7 +5541,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Organisation or group (optiona",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5509,7 +5549,7 @@
    "view": "desktop 1920",
    "spot": "contact",
    "text": "Message",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -5541,7 +5581,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Email",
-   "ratio": 15.84,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -5549,7 +5589,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Organisation or group (optiona",
-   "ratio": 15.84,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -5557,7 +5597,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Message",
-   "ratio": 15.84,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -5565,7 +5605,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Please leave out personal iden",
-   "ratio": 8.26,
+   "ratio": 8.04,
    "need": 4.5,
    "ok": true
   },
@@ -5573,7 +5613,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "How we use your information",
-   "ratio": 15.84,
+   "ratio": 15.42,
    "need": 4.5,
    "ok": true
   },
@@ -5581,7 +5621,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Send enquiry",
-   "ratio": 17.44,
+   "ratio": 16.74,
    "need": 4.5,
    "ok": true
   },
@@ -5589,7 +5629,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Products",
-   "ratio": 17.46,
+   "ratio": 16.74,
    "need": 4.5,
    "ok": true
   },
@@ -5597,7 +5637,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Company",
-   "ratio": 17.44,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -5605,7 +5645,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Contact",
-   "ratio": 17.44,
+   "ratio": 16.87,
    "need": 4.5,
    "ok": true
   },
@@ -5613,7 +5653,7 @@
    "view": "desktop 1920",
    "spot": "contact lower",
    "text": "Privacy",
-   "ratio": 17.44,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -5645,7 +5685,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "How we use your information",
-   "ratio": 15.42,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5653,7 +5693,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "[Placeholder: who is responsib",
-   "ratio": 8.43,
+   "ratio": 8.58,
    "need": 4.5,
    "ok": true
   },
@@ -5661,7 +5701,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "[Placeholder: what the enquiry",
-   "ratio": 8.43,
+   "ratio": 8.58,
    "need": 4.5,
    "ok": true
   },
@@ -5669,7 +5709,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "[Placeholder: why it is used a",
-   "ratio": 8.35,
+   "ratio": 8.58,
    "need": 4.5,
    "ok": true
   },
@@ -5677,7 +5717,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "[Placeholder: who receives it ",
-   "ratio": 8.35,
+   "ratio": 8.58,
    "need": 4.5,
    "ok": true
   },
@@ -5685,7 +5725,7 @@
    "view": "desktop 1920",
    "spot": "privacy",
    "text": "[Placeholder: your rights and ",
-   "ratio": 8.35,
+   "ratio": 8.58,
    "need": 4.5,
    "ok": true
   },
@@ -5717,7 +5757,7 @@
    "view": "desktop 1920",
    "spot": "not found",
    "text": "Page not found",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5725,7 +5765,7 @@
    "view": "desktop 1920",
    "spot": "not found",
    "text": "Go to the home page",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -5733,7 +5773,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "Products",
-   "ratio": 17.12,
+   "ratio": 17.63,
    "need": 4.5,
    "ok": true
   },
@@ -5741,7 +5781,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "Company",
-   "ratio": 17.07,
+   "ratio": 17.73,
    "need": 4.5,
    "ok": true
   },
@@ -5749,7 +5789,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "Contact",
-   "ratio": 17.1,
+   "ratio": 17.75,
    "need": 4.5,
    "ok": true
   },
@@ -5757,7 +5797,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "Run",
-   "ratio": 16.67,
+   "ratio": 16.25,
    "need": 3,
    "ok": true
   },
@@ -5765,7 +5805,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "with",
-   "ratio": 16.31,
+   "ratio": 15.86,
    "need": 3,
    "ok": true
   },
@@ -5773,7 +5813,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "confidence",
-   "ratio": 16.55,
+   "ratio": 16.29,
    "need": 3,
    "ok": true
   },
@@ -5781,7 +5821,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": ".",
-   "ratio": 5.7,
+   "ratio": 5.59,
    "need": 3,
    "ok": true
   },
@@ -5789,7 +5829,7 @@
    "view": "desktop 2560",
    "spot": "home hero",
    "text": "Cardinal designs enterprise so",
-   "ratio": 17.48,
+   "ratio": 17.16,
    "need": 4.5,
    "ok": true
   },
@@ -5805,7 +5845,7 @@
    "view": "desktop 2560",
    "spot": "home hero 40%",
    "text": "Products",
-   "ratio": 13.1,
+   "ratio": 13.29,
    "need": 4.5,
    "ok": true
   },
@@ -5813,7 +5853,7 @@
    "view": "desktop 2560",
    "spot": "home hero 40%",
    "text": "Company",
-   "ratio": 12.69,
+   "ratio": 12.71,
    "need": 4.5,
    "ok": true
   },
@@ -5821,7 +5861,7 @@
    "view": "desktop 2560",
    "spot": "home hero 40%",
    "text": "Contact",
-   "ratio": 12.86,
+   "ratio": 12.78,
    "need": 4.5,
    "ok": true
   },
@@ -5845,7 +5885,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Contact",
-   "ratio": 18.09,
+   "ratio": 18.11,
    "need": 4.5,
    "ok": true
   },
@@ -5853,7 +5893,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.12,
+   "ratio": 18.44,
    "need": 4.5,
    "ok": true
   },
@@ -5861,7 +5901,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "People",
-   "ratio": 18.27,
+   "ratio": 18.29,
    "need": 4.5,
    "ok": true
   },
@@ -5869,7 +5909,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.14,
+   "ratio": 18.43,
    "need": 4.5,
    "ok": true
   },
@@ -5877,7 +5917,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Accord",
-   "ratio": 17.63,
+   "ratio": 17.76,
    "need": 4.5,
    "ok": true
   },
@@ -5885,7 +5925,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 17.94,
+   "ratio": 17.96,
    "need": 4.5,
    "ok": true
   },
@@ -5901,7 +5941,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.12,
+   "ratio": 18.42,
    "need": 4.5,
    "ok": true
   },
@@ -5909,7 +5949,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Trade",
-   "ratio": 18.12,
+   "ratio": 18.24,
    "need": 4.5,
    "ok": true
   },
@@ -5917,7 +5957,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Cardinal",
-   "ratio": 18.29,
+   "ratio": 18.43,
    "need": 4.5,
    "ok": true
   },
@@ -5925,7 +5965,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Procurement",
-   "ratio": 17.97,
+   "ratio": 17.98,
    "need": 4.5,
    "ok": true
   },
@@ -5941,7 +5981,7 @@
    "view": "desktop 2560",
    "spot": "home product 0",
    "text": "Workforce management and payro",
-   "ratio": 13.79,
+   "ratio": 13.81,
    "need": 4.5,
    "ok": true
   },
@@ -5957,7 +5997,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Products",
-   "ratio": 18.04,
+   "ratio": 18.06,
    "need": 4.5,
    "ok": true
   },
@@ -5965,7 +6005,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Company",
-   "ratio": 18.01,
+   "ratio": 18.04,
    "need": 4.5,
    "ok": true
   },
@@ -5981,7 +6021,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 16.31,
+   "ratio": 16.37,
    "need": 4.5,
    "ok": true
   },
@@ -5989,7 +6029,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "People",
-   "ratio": 16,
+   "ratio": 16.01,
    "need": 4.5,
    "ok": true
   },
@@ -6005,7 +6045,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Accord",
-   "ratio": 16.2,
+   "ratio": 16.14,
    "need": 4.5,
    "ok": true
   },
@@ -6021,7 +6061,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Connect",
-   "ratio": 17.7,
+   "ratio": 17.78,
    "need": 4.5,
    "ok": true
   },
@@ -6029,7 +6069,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.44,
+   "ratio": 18.56,
    "need": 4.5,
    "ok": true
   },
@@ -6037,7 +6077,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Trade",
-   "ratio": 18.42,
+   "ratio": 18.39,
    "need": 4.5,
    "ok": true
   },
@@ -6045,7 +6085,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Cardinal",
-   "ratio": 18.46,
+   "ratio": 18.57,
    "need": 4.5,
    "ok": true
   },
@@ -6061,7 +6101,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Cardinal Accord",
-   "ratio": 16.2,
+   "ratio": 16.27,
    "need": 3,
    "ok": true
   },
@@ -6069,7 +6109,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Financial services software",
-   "ratio": 16.38,
+   "ratio": 16.45,
    "need": 4.5,
    "ok": true
   },
@@ -6077,7 +6117,7 @@
    "view": "desktop 2560",
    "spot": "home product 1",
    "text": "Cardinal Accord is designed ar",
-   "ratio": 16.7,
+   "ratio": 16.71,
    "need": 4.5,
    "ok": true
   },
@@ -6109,7 +6149,7 @@
    "view": "desktop 2560",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.88,
+   "ratio": 19.09,
    "need": 4.5,
    "ok": true
   },
@@ -6117,54 +6157,6 @@
    "view": "desktop 2560",
    "spot": "home product 2",
    "text": "People",
-   "ratio": 18.97,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Cardinal",
-   "ratio": 18.99,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Accord",
-   "ratio": 18.99,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Cardinal",
-   "ratio": 18.99,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Connect",
-   "ratio": 18.88,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Cardinal",
-   "ratio": 18.88,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Trade",
    "ratio": 18.84,
    "need": 4.5,
    "ok": true
@@ -6173,14 +6165,6 @@
    "view": "desktop 2560",
    "spot": "home product 2",
    "text": "Cardinal",
-   "ratio": 18.88,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "home product 2",
-   "text": "Procurement",
    "ratio": 18.86,
    "need": 4.5,
    "ok": true
@@ -6188,8 +6172,64 @@
   {
    "view": "desktop 2560",
    "spot": "home product 2",
+   "text": "Accord",
+   "ratio": 18.86,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Cardinal",
+   "ratio": 18.86,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Connect",
+   "ratio": 18.86,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Cardinal",
+   "ratio": 18.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Trade",
+   "ratio": 18.73,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Cardinal",
+   "ratio": 18.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
+   "text": "Procurement",
+   "ratio": 18.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "home product 2",
    "text": "Cardinal Connect",
-   "ratio": 16.59,
+   "ratio": 16.57,
    "need": 3,
    "ok": true
   },
@@ -6197,7 +6237,7 @@
    "view": "desktop 2560",
    "spot": "home product 2",
    "text": "Payments hub",
-   "ratio": 16.11,
+   "ratio": 16.23,
    "need": 4.5,
    "ok": true
   },
@@ -6205,7 +6245,7 @@
    "view": "desktop 2560",
    "spot": "home product 2",
    "text": "Bring payment channels and bus",
-   "ratio": 16.32,
+   "ratio": 16.34,
    "need": 4.5,
    "ok": true
   },
@@ -6277,7 +6317,7 @@
    "view": "desktop 2560",
    "spot": "home product 3",
    "text": "Connect",
-   "ratio": 18.31,
+   "ratio": 18.3,
    "need": 4.5,
    "ok": true
   },
@@ -6333,7 +6373,7 @@
    "view": "desktop 2560",
    "spot": "home product 3",
    "text": "Give sales, stores and finance",
-   "ratio": 16.67,
+   "ratio": 16.68,
    "need": 4.5,
    "ok": true
   },
@@ -6453,7 +6493,7 @@
    "view": "desktop 2560",
    "spot": "home product 4",
    "text": "Enterprise procurement and con",
-   "ratio": 16.88,
+   "ratio": 16.89,
    "need": 4.5,
    "ok": true
   },
@@ -6493,7 +6533,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "About Cardinal",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6501,7 +6541,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "A",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6509,7 +6549,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "group",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6517,7 +6557,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "buying",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6525,7 +6565,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "its",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6533,7 +6573,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "first",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6541,7 +6581,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "piece",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6549,7 +6589,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6557,7 +6597,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "land",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6581,7 +6621,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "years",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6589,7 +6629,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "of",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6605,7 +6645,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "riding",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6613,7 +6653,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "on",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6629,7 +6669,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "decision.",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6637,7 +6677,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "An",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6645,7 +6685,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "employer",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6653,7 +6693,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "running",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6661,7 +6701,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "payroll",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6669,7 +6709,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "makes",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6677,7 +6717,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "a",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6685,7 +6725,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "commitment",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6693,7 +6733,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "to",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6701,7 +6741,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "every",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6709,7 +6749,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "household",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6717,7 +6757,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "that",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6725,7 +6765,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "depends",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -6733,7 +6773,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "on",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6741,7 +6781,7 @@
    "view": "desktop 2560",
    "spot": "home company",
    "text": "it.",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -6765,7 +6805,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "Contact",
-   "ratio": 17.3,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -6773,7 +6813,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "Cardinal People",
-   "ratio": 12.86,
+   "ratio": 12.69,
    "need": 4.5,
    "ok": true
   },
@@ -6781,7 +6821,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "Workforce management and payro",
-   "ratio": 13.1,
+   "ratio": 13.08,
    "need": 4.5,
    "ok": true
   },
@@ -6789,7 +6829,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "Make",
-   "ratio": 14.67,
+   "ratio": 14.54,
    "need": 3,
    "ok": true
   },
@@ -6797,7 +6837,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "the",
-   "ratio": 14.83,
+   "ratio": 14.8,
    "need": 3,
    "ok": true
   },
@@ -6805,7 +6845,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "investment",
-   "ratio": 15.73,
+   "ratio": 15.61,
    "need": 3,
    "ok": true
   },
@@ -6813,7 +6853,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "in",
-   "ratio": 14.94,
+   "ratio": 14.74,
    "need": 3,
    "ok": true
   },
@@ -6821,7 +6861,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "your",
-   "ratio": 15.5,
+   "ratio": 15.41,
    "need": 3,
    "ok": true
   },
@@ -6829,7 +6869,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "workforce",
-   "ratio": 15.92,
+   "ratio": 15.78,
    "need": 3,
    "ok": true
   },
@@ -6837,7 +6877,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "count.",
-   "ratio": 16.11,
+   "ratio": 15.97,
    "need": 3,
    "ok": true
   },
@@ -6845,7 +6885,7 @@
    "view": "desktop 2560",
    "spot": "page people top",
    "text": "A vacancy costs you capacity. ",
-   "ratio": 16.36,
+   "ratio": 16.32,
    "need": 4.5,
    "ok": true
   },
@@ -6885,7 +6925,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Get people ready to work.",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -6893,7 +6933,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Carry an accepted offer throug",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -6901,7 +6941,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Improve performance throughout",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -6909,7 +6949,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Give managers and employees a ",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -6917,7 +6957,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "See what’s driving payroll cos",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -6925,7 +6965,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Bring approved changes in term",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -6933,7 +6973,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Reduce the work behind filing.",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -6941,7 +6981,7 @@
    "view": "desktop 2560",
    "spot": "page people groups",
    "text": "Reuse approved payroll figures",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -6972,38 +7012,6 @@
   {
    "view": "desktop 2560",
    "spot": "page people second",
-   "text": "Tell us where your managers, H",
-   "ratio": 15.56,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page people closing",
-   "text": "Products",
-   "ratio": 12.39,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page people closing",
-   "text": "Company",
-   "ratio": 12.93,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page people closing",
-   "text": "Contact",
-   "ratio": 13.02,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page people closing",
    "text": "Tell us where your managers, H",
    "ratio": 15.7,
    "need": 3,
@@ -7012,15 +7020,39 @@
   {
    "view": "desktop 2560",
    "spot": "page people closing",
-   "text": "Ask about People",
-   "ratio": 17.1,
+   "text": "Products",
+   "ratio": 12.4,
    "need": 4.5,
    "ok": true
   },
   {
    "view": "desktop 2560",
    "spot": "page people closing",
-   "text": "Products",
+   "text": "Company",
+   "ratio": 12.91,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page people closing",
+   "text": "Contact",
+   "ratio": 13.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page people closing",
+   "text": "Tell us where your managers, H",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page people closing",
+   "text": "Ask about People",
    "ratio": 17.28,
    "need": 4.5,
    "ok": true
@@ -7028,8 +7060,16 @@
   {
    "view": "desktop 2560",
    "spot": "page people closing",
+   "text": "Products",
+   "ratio": 17.46,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page people closing",
    "text": "Company",
-   "ratio": 17.1,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -7037,7 +7077,7 @@
    "view": "desktop 2560",
    "spot": "page people closing",
    "text": "Contact",
-   "ratio": 17.1,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -7045,7 +7085,7 @@
    "view": "desktop 2560",
    "spot": "page people closing",
    "text": "Privacy",
-   "ratio": 17.1,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -7053,7 +7093,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "Products",
-   "ratio": 16.46,
+   "ratio": 16.42,
    "need": 4.5,
    "ok": true
   },
@@ -7061,7 +7101,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "Company",
-   "ratio": 16.27,
+   "ratio": 16.25,
    "need": 4.5,
    "ok": true
   },
@@ -7069,7 +7109,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "Contact",
-   "ratio": 16.44,
+   "ratio": 16.42,
    "need": 4.5,
    "ok": true
   },
@@ -7077,7 +7117,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "Cardinal Accord",
-   "ratio": 16.16,
+   "ratio": 16.12,
    "need": 4.5,
    "ok": true
   },
@@ -7093,7 +7133,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "From",
-   "ratio": 16.3,
+   "ratio": 16.16,
    "need": 3,
    "ok": true
   },
@@ -7101,7 +7141,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "pooled",
-   "ratio": 16.92,
+   "ratio": 17.07,
    "need": 3,
    "ok": true
   },
@@ -7109,7 +7149,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "savings",
-   "ratio": 17.12,
+   "ratio": 17.23,
    "need": 3,
    "ok": true
   },
@@ -7117,7 +7157,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "to",
-   "ratio": 16.56,
+   "ratio": 16.66,
    "need": 3,
    "ok": true
   },
@@ -7125,7 +7165,7 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "shared",
-   "ratio": 17.33,
+   "ratio": 17.43,
    "need": 3,
    "ok": true
   },
@@ -7133,14 +7173,6 @@
    "view": "desktop 2560",
    "spot": "page accord top",
    "text": "financial",
-   "ratio": 17.76,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page accord top",
-   "text": "infrastructure.",
    "ratio": 17.65,
    "need": 3,
    "ok": true
@@ -7148,8 +7180,16 @@
   {
    "view": "desktop 2560",
    "spot": "page accord top",
+   "text": "infrastructure.",
+   "ratio": 17.64,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page accord top",
    "text": "A chama investing its members’",
-   "ratio": 17.78,
+   "ratio": 17.65,
    "need": 4.5,
    "ok": true
   },
@@ -7277,7 +7317,7 @@
    "view": "desktop 2560",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 15.53,
+   "ratio": 15.5,
    "need": 4.5,
    "ok": true
   },
@@ -7285,7 +7325,7 @@
    "view": "desktop 2560",
    "spot": "page accord closing",
    "text": "Products",
-   "ratio": 17.79,
+   "ratio": 17.77,
    "need": 4.5,
    "ok": true
   },
@@ -7293,7 +7333,7 @@
    "view": "desktop 2560",
    "spot": "page accord closing",
    "text": "Company",
-   "ratio": 17.77,
+   "ratio": 17.75,
    "need": 4.5,
    "ok": true
   },
@@ -7317,7 +7357,7 @@
    "view": "desktop 2560",
    "spot": "page accord closing",
    "text": "Ask about Accord",
-   "ratio": 17.26,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -7333,7 +7373,7 @@
    "view": "desktop 2560",
    "spot": "page accord closing",
    "text": "Company",
-   "ratio": 17.26,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -7341,7 +7381,7 @@
    "view": "desktop 2560",
    "spot": "page accord closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -7357,7 +7397,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "Products",
-   "ratio": 17.81,
+   "ratio": 17.83,
    "need": 4.5,
    "ok": true
   },
@@ -7365,7 +7405,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "Company",
-   "ratio": 17.9,
+   "ratio": 17.93,
    "need": 4.5,
    "ok": true
   },
@@ -7381,7 +7421,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "Cardinal Connect",
-   "ratio": 15.98,
+   "ratio": 15.87,
    "need": 4.5,
    "ok": true
   },
@@ -7389,7 +7429,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "Payments hub",
-   "ratio": 14.26,
+   "ratio": 14.18,
    "need": 4.5,
    "ok": true
   },
@@ -7397,7 +7437,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "One",
-   "ratio": 17.13,
+   "ratio": 17.25,
    "need": 3,
    "ok": true
   },
@@ -7413,7 +7453,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "to",
-   "ratio": 18.32,
+   "ratio": 18.22,
    "need": 3,
    "ok": true
   },
@@ -7421,7 +7461,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "manage",
-   "ratio": 16.88,
+   "ratio": 16.81,
    "need": 3,
    "ok": true
   },
@@ -7429,7 +7469,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "the",
-   "ratio": 14.12,
+   "ratio": 14.02,
    "need": 3,
    "ok": true
   },
@@ -7437,7 +7477,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "work",
-   "ratio": 16.4,
+   "ratio": 16.43,
    "need": 3,
    "ok": true
   },
@@ -7445,7 +7485,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "behind",
-   "ratio": 15.21,
+   "ratio": 15.13,
    "need": 3,
    "ok": true
   },
@@ -7453,7 +7493,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "every",
-   "ratio": 15.54,
+   "ratio": 15.52,
    "need": 3,
    "ok": true
   },
@@ -7461,7 +7501,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "payment.",
-   "ratio": 14.39,
+   "ratio": 14.41,
    "need": 3,
    "ok": true
   },
@@ -7469,7 +7509,7 @@
    "view": "desktop 2560",
    "spot": "page connect top",
    "text": "Every new payment channel can ",
-   "ratio": 16.98,
+   "ratio": 17.02,
    "need": 4.5,
    "ok": true
   },
@@ -7589,7 +7629,7 @@
    "view": "desktop 2560",
    "spot": "page connect second",
    "text": "Payments across business appli",
-   "ratio": 14.97,
+   "ratio": 14.95,
    "need": 3,
    "ok": true
   },
@@ -7597,7 +7637,7 @@
    "view": "desktop 2560",
    "spot": "page connect second",
    "text": "A chama needs to match a contr",
-   "ratio": 15.14,
+   "ratio": 15.13,
    "need": 4.5,
    "ok": true
   },
@@ -7605,7 +7645,7 @@
    "view": "desktop 2560",
    "spot": "page connect closing",
    "text": "Products",
-   "ratio": 17.67,
+   "ratio": 17.77,
    "need": 4.5,
    "ok": true
   },
@@ -7621,7 +7661,7 @@
    "view": "desktop 2560",
    "spot": "page connect closing",
    "text": "Contact",
-   "ratio": 17.45,
+   "ratio": 17.47,
    "need": 4.5,
    "ok": true
   },
@@ -7629,7 +7669,7 @@
    "view": "desktop 2560",
    "spot": "page connect closing",
    "text": "Tell us how you receive paymen",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -7653,7 +7693,7 @@
    "view": "desktop 2560",
    "spot": "page connect closing",
    "text": "Company",
-   "ratio": 17.26,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -7669,7 +7709,7 @@
    "view": "desktop 2560",
    "spot": "page connect closing",
    "text": "Privacy",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -7677,7 +7717,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Products",
-   "ratio": 13.36,
+   "ratio": 13.42,
    "need": 4.5,
    "ok": true
   },
@@ -7685,7 +7725,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Company",
-   "ratio": 15.65,
+   "ratio": 15.46,
    "need": 4.5,
    "ok": true
   },
@@ -7693,7 +7733,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Contact",
-   "ratio": 15.48,
+   "ratio": 16.16,
    "need": 4.5,
    "ok": true
   },
@@ -7701,7 +7741,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Cardinal Trade",
-   "ratio": 16.11,
+   "ratio": 16.03,
    "need": 4.5,
    "ok": true
   },
@@ -7709,7 +7749,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Commerce and distribution mana",
-   "ratio": 15.77,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -7717,7 +7757,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Know",
-   "ratio": 14.99,
+   "ratio": 15.08,
    "need": 3,
    "ok": true
   },
@@ -7725,14 +7765,6 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 17.05,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page trade top",
-   "text": "you",
    "ratio": 17.08,
    "need": 3,
    "ok": true
@@ -7740,8 +7772,16 @@
   {
    "view": "desktop 2560",
    "spot": "page trade top",
-   "text": "can",
+   "text": "you",
    "ratio": 17.1,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page trade top",
+   "text": "can",
+   "ratio": 17.26,
    "need": 3,
    "ok": true
   },
@@ -7757,7 +7797,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Deliver",
-   "ratio": 17.02,
+   "ratio": 17.07,
    "need": 3,
    "ok": true
   },
@@ -7765,7 +7805,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 17.9,
+   "ratio": 18.07,
    "need": 3,
    "ok": true
   },
@@ -7773,7 +7813,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "you’ve",
-   "ratio": 17.44,
+   "ratio": 17.57,
    "need": 3,
    "ok": true
   },
@@ -7781,7 +7821,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "sold.",
-   "ratio": 17.39,
+   "ratio": 17.44,
    "need": 3,
    "ok": true
   },
@@ -7789,7 +7829,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "When the shop and the wholesal",
-   "ratio": 17.74,
+   "ratio": 17.76,
    "need": 4.5,
    "ok": true
   },
@@ -7797,7 +7837,7 @@
    "view": "desktop 2560",
    "spot": "page trade top",
    "text": "Ask about Trade",
-   "ratio": 17.05,
+   "ratio": 17.35,
    "need": 4.5,
    "ok": true
   },
@@ -7829,7 +7869,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Sell across the counter and on",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -7837,7 +7877,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Complete a walk-in sale or pre",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -7845,7 +7885,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Plan around available stock.",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -7853,7 +7893,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "See what is on hand, what is c",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -7861,7 +7901,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Follow each delivery through t",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -7869,7 +7909,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Track orders delivered in part",
-   "ratio": 8.18,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -7877,7 +7917,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Close the day with fewer loose",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -7885,7 +7925,7 @@
    "view": "desktop 2560",
    "spot": "page trade groups",
    "text": "Reconcile the till and follow ",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -7925,7 +7965,7 @@
    "view": "desktop 2560",
    "spot": "page trade closing",
    "text": "Products",
-   "ratio": 14.93,
+   "ratio": 14.91,
    "need": 4.5,
    "ok": true
   },
@@ -7933,7 +7973,7 @@
    "view": "desktop 2560",
    "spot": "page trade closing",
    "text": "Company",
-   "ratio": 14.92,
+   "ratio": 14.91,
    "need": 4.5,
    "ok": true
   },
@@ -7997,7 +8037,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Products",
-   "ratio": 12.36,
+   "ratio": 12.42,
    "need": 4.5,
    "ok": true
   },
@@ -8005,7 +8045,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Company",
-   "ratio": 11.4,
+   "ratio": 11.43,
    "need": 4.5,
    "ok": true
   },
@@ -8013,7 +8053,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Contact",
-   "ratio": 11.18,
+   "ratio": 11.32,
    "need": 4.5,
    "ok": true
   },
@@ -8021,7 +8061,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Cardinal Procurement",
-   "ratio": 16.73,
+   "ratio": 16.72,
    "need": 4.5,
    "ok": true
   },
@@ -8029,7 +8069,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Enterprise procurement and con",
-   "ratio": 16.9,
+   "ratio": 16.86,
    "need": 4.5,
    "ok": true
   },
@@ -8037,7 +8077,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "Keep",
-   "ratio": 17.67,
+   "ratio": 17.82,
    "need": 3,
    "ok": true
   },
@@ -8045,7 +8085,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 16.88,
+   "ratio": 16.9,
    "need": 3,
    "ok": true
   },
@@ -8053,7 +8093,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "award",
-   "ratio": 17.84,
+   "ratio": 17.99,
    "need": 3,
    "ok": true
   },
@@ -8069,7 +8109,7 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "connected",
-   "ratio": 17.58,
+   "ratio": 17.6,
    "need": 3,
    "ok": true
   },
@@ -8077,38 +8117,6 @@
    "view": "desktop 2560",
    "spot": "page procurement top",
    "text": "to",
-   "ratio": 18.01,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page procurement top",
-   "text": "what",
-   "ratio": 17.12,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page procurement top",
-   "text": "the",
-   "ratio": 17.28,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page procurement top",
-   "text": "supplier",
-   "ratio": 17.63,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "page procurement top",
-   "text": "delivers.",
    "ratio": 18.11,
    "need": 3,
    "ok": true
@@ -8116,8 +8124,40 @@
   {
    "view": "desktop 2560",
    "spot": "page procurement top",
+   "text": "what",
+   "ratio": 17.39,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page procurement top",
+   "text": "the",
+   "ratio": 17.39,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page procurement top",
+   "text": "supplier",
+   "ratio": 17.6,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page procurement top",
+   "text": "delivers.",
+   "ratio": 18.16,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "page procurement top",
    "text": "A procurement team needs to ex",
-   "ratio": 17.14,
+   "ratio": 17.26,
    "need": 4.5,
    "ok": true
   },
@@ -8189,7 +8229,7 @@
    "view": "desktop 2560",
    "spot": "page procurement groups",
    "text": "Explain the award.",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -8205,7 +8245,7 @@
    "view": "desktop 2560",
    "spot": "page procurement groups",
    "text": "Carry commitments forward.",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -8261,7 +8301,7 @@
    "view": "desktop 2560",
    "spot": "page procurement closing",
    "text": "Company",
-   "ratio": 11.82,
+   "ratio": 11.69,
    "need": 4.5,
    "ok": true
   },
@@ -8269,7 +8309,7 @@
    "view": "desktop 2560",
    "spot": "page procurement closing",
    "text": "Contact",
-   "ratio": 11.73,
+   "ratio": 11.76,
    "need": 4.5,
    "ok": true
   },
@@ -8285,7 +8325,7 @@
    "view": "desktop 2560",
    "spot": "page procurement closing",
    "text": "Ask about Procurement",
-   "ratio": 17.46,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -8293,7 +8333,7 @@
    "view": "desktop 2560",
    "spot": "page procurement closing",
    "text": "Products",
-   "ratio": 17.44,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8317,7 +8357,7 @@
    "view": "desktop 2560",
    "spot": "page procurement closing",
    "text": "Privacy",
-   "ratio": 17.46,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8349,7 +8389,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Cardinal",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -8357,7 +8397,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Talk to Cardinal",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -8365,7 +8405,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "What would you like to make ea",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 3,
    "ok": true
   },
@@ -8381,7 +8421,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Topic",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -8389,7 +8429,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Your name",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -8397,22 +8437,6 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Email",
-   "ratio": 15.56,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "contact",
-   "text": "Organisation or group (optiona",
-   "ratio": 15.56,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "desktop 2560",
-   "spot": "contact",
-   "text": "Message",
    "ratio": 15.7,
    "need": 4.5,
    "ok": true
@@ -8420,8 +8444,24 @@
   {
    "view": "desktop 2560",
    "spot": "contact",
+   "text": "Organisation or group (optiona",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "contact",
+   "text": "Message",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "contact",
    "text": "Please leave out personal iden",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -8429,7 +8469,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "How we use your information",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -8437,7 +8477,7 @@
    "view": "desktop 2560",
    "spot": "contact",
    "text": "Send enquiry",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8468,6 +8508,14 @@
   {
    "view": "desktop 2560",
    "spot": "contact lower",
+   "text": "What would you like to make ea",
+   "ratio": 8.18,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "contact lower",
    "text": "This is a demonstration. Nothi",
    "ratio": 16.56,
    "need": 4.5,
@@ -8477,7 +8525,7 @@
    "view": "desktop 2560",
    "spot": "contact lower",
    "text": "Topic",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -8541,7 +8589,7 @@
    "view": "desktop 2560",
    "spot": "contact lower",
    "text": "Products",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8597,7 +8645,7 @@
    "view": "desktop 2560",
    "spot": "privacy",
    "text": "How we use your information",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -8605,7 +8653,7 @@
    "view": "desktop 2560",
    "spot": "privacy",
    "text": "[Placeholder: who is responsib",
-   "ratio": 8.58,
+   "ratio": 8.65,
    "need": 4.5,
    "ok": true
   },
@@ -8677,7 +8725,7 @@
    "view": "desktop 2560",
    "spot": "not found",
    "text": "Go to the home page",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -8693,7 +8741,7 @@
    "view": "phone 390",
    "spot": "home hero",
    "text": "Company",
-   "ratio": 17.82,
+   "ratio": 17.92,
    "need": 4.5,
    "ok": true
   },
@@ -8757,7 +8805,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Products",
-   "ratio": 16.15,
+   "ratio": 16.13,
    "need": 4.5,
    "ok": true
   },
@@ -8765,7 +8813,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Company",
-   "ratio": 15.54,
+   "ratio": 15.57,
    "need": 4.5,
    "ok": true
   },
@@ -8773,7 +8821,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Contact",
-   "ratio": 14.99,
+   "ratio": 15.01,
    "need": 4.5,
    "ok": true
   },
@@ -8781,7 +8829,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Our products",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -8789,7 +8837,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Cardinal",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -8797,7 +8845,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "People",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -8813,7 +8861,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Accord",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -8821,7 +8869,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Cardinal",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -8829,7 +8877,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Connect",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -8837,7 +8885,7 @@
    "view": "phone 390",
    "spot": "home hero 40%",
    "text": "Trade",
-   "ratio": 15.98,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -8845,7 +8893,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "Products",
-   "ratio": 10.97,
+   "ratio": 10.93,
    "need": 4.5,
    "ok": true
   },
@@ -8869,7 +8917,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "People",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8877,7 +8925,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "Accord",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8885,7 +8933,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "Connect",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8893,7 +8941,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "Trade",
-   "ratio": 17.26,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -8909,7 +8957,7 @@
    "view": "phone 390",
    "spot": "home product 0",
    "text": "Cardinal People",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 3,
    "ok": true
   },
@@ -8933,7 +8981,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Products",
-   "ratio": 13.25,
+   "ratio": 13.17,
    "need": 4.5,
    "ok": true
   },
@@ -8941,7 +8989,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Company",
-   "ratio": 13.2,
+   "ratio": 13.07,
    "need": 4.5,
    "ok": true
   },
@@ -8949,7 +8997,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Contact",
-   "ratio": 14.65,
+   "ratio": 14.68,
    "need": 4.5,
    "ok": true
   },
@@ -8957,7 +9005,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "People",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -8965,7 +9013,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Accord",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -8973,7 +9021,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Connect",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -8981,7 +9029,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Trade",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -8989,7 +9037,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Procurement",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -8997,7 +9045,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Cardinal Accord",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 3,
    "ok": true
   },
@@ -9005,7 +9053,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Financial services software",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -9013,7 +9061,7 @@
    "view": "phone 390",
    "spot": "home product 1",
    "text": "Cardinal Accord is designed ar",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -9021,7 +9069,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Products",
-   "ratio": 15.97,
+   "ratio": 16.03,
    "need": 4.5,
    "ok": true
   },
@@ -9029,7 +9077,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Company",
-   "ratio": 16.82,
+   "ratio": 16.76,
    "need": 4.5,
    "ok": true
   },
@@ -9045,7 +9093,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "People",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9053,7 +9101,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Accord",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9069,7 +9117,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Trade",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9077,7 +9125,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Procurement",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9085,7 +9133,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Cardinal Connect",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 3,
    "ok": true
   },
@@ -9093,7 +9141,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Payments hub",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9101,7 +9149,7 @@
    "view": "phone 390",
    "spot": "home product 2",
    "text": "Bring payment channels and bus",
-   "ratio": 17.28,
+   "ratio": 17.44,
    "need": 4.5,
    "ok": true
   },
@@ -9109,7 +9157,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Products",
-   "ratio": 10.69,
+   "ratio": 10.81,
    "need": 4.5,
    "ok": true
   },
@@ -9117,7 +9165,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Company",
-   "ratio": 15.03,
+   "ratio": 14.99,
    "need": 4.5,
    "ok": true
   },
@@ -9133,7 +9181,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "People",
-   "ratio": 17.44,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -9141,14 +9189,6 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Accord",
-   "ratio": 17.44,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "phone 390",
-   "spot": "home product 3",
-   "text": "Connect",
    "ratio": 17.28,
    "need": 4.5,
    "ok": true
@@ -9156,8 +9196,16 @@
   {
    "view": "phone 390",
    "spot": "home product 3",
+   "text": "Connect",
+   "ratio": 17.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "home product 3",
    "text": "Trade",
-   "ratio": 17.44,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -9165,7 +9213,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Procurement",
-   "ratio": 17.44,
+   "ratio": 17.26,
    "need": 4.5,
    "ok": true
   },
@@ -9173,7 +9221,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Cardinal Trade",
-   "ratio": 17.44,
+   "ratio": 17.28,
    "need": 3,
    "ok": true
   },
@@ -9181,7 +9229,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Commerce and distribution mana",
-   "ratio": 17.44,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -9189,7 +9237,7 @@
    "view": "phone 390",
    "spot": "home product 3",
    "text": "Give sales, stores and finance",
-   "ratio": 17.44,
+   "ratio": 17.26,
    "need": 4.5,
    "ok": true
   },
@@ -9229,7 +9277,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Accord",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -9245,7 +9293,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Trade",
-   "ratio": 17.44,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -9253,7 +9301,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Procurement",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -9261,7 +9309,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Cardinal Procurement",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 3,
    "ok": true
   },
@@ -9269,7 +9317,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Enterprise procurement and con",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -9277,7 +9325,7 @@
    "view": "phone 390",
    "spot": "home product 4",
    "text": "Keep the reasons behind a purc",
-   "ratio": 17.28,
+   "ratio": 17.46,
    "need": 4.5,
    "ok": true
   },
@@ -9309,7 +9357,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "About Cardinal",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9317,7 +9365,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "A",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9325,7 +9373,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "group",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9333,7 +9381,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "buying",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9341,7 +9389,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "its",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9349,7 +9397,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "first",
-   "ratio": 15.84,
+   "ratio": 15.98,
    "need": 3,
    "ok": true
   },
@@ -9373,7 +9421,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "land",
-   "ratio": 15.84,
+   "ratio": 15.98,
    "need": 3,
    "ok": true
   },
@@ -9381,7 +9429,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "can",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9389,7 +9437,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "have",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9413,7 +9461,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "savings",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9461,7 +9509,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "employer",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9469,7 +9517,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "running",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9477,7 +9525,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "payroll",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9485,7 +9533,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "makes",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9501,7 +9549,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "commitment",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9517,7 +9565,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "every",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9525,7 +9573,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "household",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9533,7 +9581,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "that",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9541,7 +9589,7 @@
    "view": "phone 390",
    "spot": "home company",
    "text": "depends",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -9565,7 +9613,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "Products",
-   "ratio": 17.78,
+   "ratio": 17.75,
    "need": 4.5,
    "ok": true
   },
@@ -9573,7 +9621,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "Company",
-   "ratio": 14.19,
+   "ratio": 14.07,
    "need": 4.5,
    "ok": true
   },
@@ -9589,7 +9637,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "Cardinal People",
-   "ratio": 8.43,
+   "ratio": 8.35,
    "need": 4.5,
    "ok": true
   },
@@ -9597,7 +9645,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "Workforce management and payro",
-   "ratio": 9.18,
+   "ratio": 9.17,
    "need": 4.5,
    "ok": true
   },
@@ -9605,7 +9653,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "Make",
-   "ratio": 13.6,
+   "ratio": 13.42,
    "need": 3,
    "ok": true
   },
@@ -9613,7 +9661,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "the",
-   "ratio": 12.69,
+   "ratio": 12.67,
    "need": 3,
    "ok": true
   },
@@ -9621,7 +9669,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "investment",
-   "ratio": 10.96,
+   "ratio": 10.94,
    "need": 3,
    "ok": true
   },
@@ -9629,7 +9677,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "in",
-   "ratio": 15.73,
+   "ratio": 15.97,
    "need": 3,
    "ok": true
   },
@@ -9637,7 +9685,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "your",
-   "ratio": 14.16,
+   "ratio": 14.02,
    "need": 3,
    "ok": true
   },
@@ -9645,7 +9693,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "workforce",
-   "ratio": 12.89,
+   "ratio": 12.74,
    "need": 3,
    "ok": true
   },
@@ -9653,7 +9701,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "count.",
-   "ratio": 14.6,
+   "ratio": 14.44,
    "need": 3,
    "ok": true
   },
@@ -9661,7 +9709,7 @@
    "view": "phone 390",
    "spot": "page people top",
    "text": "A vacancy costs you capacity. ",
-   "ratio": 15.55,
+   "ratio": 15.5,
    "need": 4.5,
    "ok": true
   },
@@ -9701,7 +9749,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Get people ready to work.",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -9709,7 +9757,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Carry an accepted offer throug",
-   "ratio": 8.04,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -9717,7 +9765,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Improve performance throughout",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -9725,7 +9773,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Give managers and employees a ",
-   "ratio": 8.04,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -9733,7 +9781,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "See what’s driving payroll cos",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -9741,7 +9789,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Bring approved changes in term",
-   "ratio": 8.04,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -9749,7 +9797,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Reduce the work behind filing.",
-   "ratio": 15.42,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -9757,7 +9805,7 @@
    "view": "phone 390",
    "spot": "page people groups",
    "text": "Reuse approved payroll figures",
-   "ratio": 8.04,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -9813,7 +9861,7 @@
    "view": "phone 390",
    "spot": "page people closing",
    "text": "Company",
-   "ratio": 13.75,
+   "ratio": 13.7,
    "need": 4.5,
    "ok": true
   },
@@ -9837,22 +9885,6 @@
    "view": "phone 390",
    "spot": "page people closing",
    "text": "Ask about People",
-   "ratio": 17.46,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "phone 390",
-   "spot": "page people closing",
-   "text": "Products",
-   "ratio": 17.46,
-   "need": 4.5,
-   "ok": true
-  },
-  {
-   "view": "phone 390",
-   "spot": "page people closing",
-   "text": "Company",
    "ratio": 17.44,
    "need": 4.5,
    "ok": true
@@ -9860,8 +9892,24 @@
   {
    "view": "phone 390",
    "spot": "page people closing",
+   "text": "Products",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "page people closing",
+   "text": "Company",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "page people closing",
    "text": "Contact",
-   "ratio": 17.46,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -9885,7 +9933,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "Company",
-   "ratio": 17.07,
+   "ratio": 17.05,
    "need": 4.5,
    "ok": true
   },
@@ -9901,7 +9949,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "Cardinal Accord",
-   "ratio": 12.51,
+   "ratio": 12.4,
    "need": 4.5,
    "ok": true
   },
@@ -9909,7 +9957,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "Financial services software",
-   "ratio": 13.1,
+   "ratio": 13.02,
    "need": 4.5,
    "ok": true
   },
@@ -9917,7 +9965,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "From",
-   "ratio": 16.88,
+   "ratio": 16.73,
    "need": 3,
    "ok": true
   },
@@ -9925,7 +9973,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "pooled",
-   "ratio": 15.87,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -9933,7 +9981,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "savings",
-   "ratio": 15.03,
+   "ratio": 14.77,
    "need": 3,
    "ok": true
   },
@@ -9941,7 +9989,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "to",
-   "ratio": 17.59,
+   "ratio": 17.28,
    "need": 3,
    "ok": true
   },
@@ -9949,7 +9997,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "shared",
-   "ratio": 16.93,
+   "ratio": 16.86,
    "need": 3,
    "ok": true
   },
@@ -9957,7 +10005,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "financial",
-   "ratio": 15.91,
+   "ratio": 15.72,
    "need": 3,
    "ok": true
   },
@@ -9965,7 +10013,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "infrastructure.",
-   "ratio": 16.88,
+   "ratio": 16.71,
    "need": 3,
    "ok": true
   },
@@ -9973,7 +10021,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "A chama investing its members’",
-   "ratio": 17.28,
+   "ratio": 17.25,
    "need": 4.5,
    "ok": true
   },
@@ -9981,7 +10029,7 @@
    "view": "phone 390",
    "spot": "page accord top",
    "text": "Ask about Accord",
-   "ratio": 17.05,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -10069,7 +10117,7 @@
    "view": "phone 390",
    "spot": "page accord second",
    "text": "Products",
-   "ratio": 11.73,
+   "ratio": 11.75,
    "need": 4.5,
    "ok": true
   },
@@ -10077,7 +10125,7 @@
    "view": "phone 390",
    "spot": "page accord second",
    "text": "Company",
-   "ratio": 11.86,
+   "ratio": 11.99,
    "need": 4.5,
    "ok": true
   },
@@ -10085,7 +10133,7 @@
    "view": "phone 390",
    "spot": "page accord second",
    "text": "Contact",
-   "ratio": 17.49,
+   "ratio": 17.47,
    "need": 4.5,
    "ok": true
   },
@@ -10093,7 +10141,7 @@
    "view": "phone 390",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 3,
    "ok": true
   },
@@ -10101,7 +10149,7 @@
    "view": "phone 390",
    "spot": "page accord second",
    "text": "Credit unions and microfinance",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10109,7 +10157,7 @@
    "view": "phone 390",
    "spot": "page accord closing",
    "text": "Products",
-   "ratio": 17.97,
+   "ratio": 17.95,
    "need": 4.5,
    "ok": true
   },
@@ -10149,7 +10197,7 @@
    "view": "phone 390",
    "spot": "page accord closing",
    "text": "Products",
-   "ratio": 17.1,
+   "ratio": 17.26,
    "need": 4.5,
    "ok": true
   },
@@ -10157,7 +10205,7 @@
    "view": "phone 390",
    "spot": "page accord closing",
    "text": "Company",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10165,7 +10213,7 @@
    "view": "phone 390",
    "spot": "page accord closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10181,7 +10229,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Products",
-   "ratio": 18.2,
+   "ratio": 18.23,
    "need": 4.5,
    "ok": true
   },
@@ -10189,7 +10237,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Company",
-   "ratio": 18.04,
+   "ratio": 18.07,
    "need": 4.5,
    "ok": true
   },
@@ -10197,7 +10245,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Contact",
-   "ratio": 18.18,
+   "ratio": 18.2,
    "need": 4.5,
    "ok": true
   },
@@ -10205,7 +10253,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Cardinal Connect",
-   "ratio": 15.68,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -10213,7 +10261,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Payments hub",
-   "ratio": 15.87,
+   "ratio": 16.04,
    "need": 4.5,
    "ok": true
   },
@@ -10221,7 +10269,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "One",
-   "ratio": 16.8,
+   "ratio": 16.63,
    "need": 3,
    "ok": true
   },
@@ -10229,7 +10277,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "place",
-   "ratio": 15.36,
+   "ratio": 15.53,
    "need": 3,
    "ok": true
   },
@@ -10237,7 +10285,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "to",
-   "ratio": 14.82,
+   "ratio": 15.08,
    "need": 3,
    "ok": true
   },
@@ -10245,7 +10293,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "manage",
-   "ratio": 16.09,
+   "ratio": 16.2,
    "need": 3,
    "ok": true
   },
@@ -10253,7 +10301,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "the",
-   "ratio": 14.93,
+   "ratio": 15.11,
    "need": 3,
    "ok": true
   },
@@ -10261,7 +10309,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "work",
-   "ratio": 14.2,
+   "ratio": 14.39,
    "need": 3,
    "ok": true
   },
@@ -10269,22 +10317,6 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "behind",
-   "ratio": 15.77,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "phone 390",
-   "spot": "page connect top",
-   "text": "every",
-   "ratio": 14.71,
-   "need": 3,
-   "ok": true
-  },
-  {
-   "view": "phone 390",
-   "spot": "page connect top",
-   "text": "payment.",
    "ratio": 15.85,
    "need": 3,
    "ok": true
@@ -10292,8 +10324,24 @@
   {
    "view": "phone 390",
    "spot": "page connect top",
+   "text": "every",
+   "ratio": 14.86,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "page connect top",
+   "text": "payment.",
+   "ratio": 15.98,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "page connect top",
    "text": "Every new payment channel can ",
-   "ratio": 15.67,
+   "ratio": 15.69,
    "need": 4.5,
    "ok": true
   },
@@ -10301,7 +10349,7 @@
    "view": "phone 390",
    "spot": "page connect top",
    "text": "Ask about Connect",
-   "ratio": 16.9,
+   "ratio": 17.2,
    "need": 4.5,
    "ok": true
   },
@@ -10341,7 +10389,7 @@
    "view": "phone 390",
    "spot": "page connect groups",
    "text": "Verify the payment.",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -10349,7 +10397,7 @@
    "view": "phone 390",
    "spot": "page connect groups",
    "text": "Check incoming transaction rec",
-   "ratio": 8.18,
+   "ratio": 8.26,
    "need": 4.5,
    "ok": true
   },
@@ -10357,7 +10405,7 @@
    "view": "phone 390",
    "spot": "page connect groups",
    "text": "Investigate differences.",
-   "ratio": 15.56,
+   "ratio": 15.84,
    "need": 4.5,
    "ok": true
   },
@@ -10373,7 +10421,7 @@
    "view": "phone 390",
    "spot": "page connect groups",
    "text": "Close the loop.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -10381,7 +10429,7 @@
    "view": "phone 390",
    "spot": "page connect groups",
    "text": "Reconcile against provider sta",
-   "ratio": 8.11,
+   "ratio": 8.18,
    "need": 4.5,
    "ok": true
   },
@@ -10413,7 +10461,7 @@
    "view": "phone 390",
    "spot": "page connect second",
    "text": "Payments across business appli",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 3,
    "ok": true
   },
@@ -10421,7 +10469,7 @@
    "view": "phone 390",
    "spot": "page connect second",
    "text": "A chama needs to match a contr",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10429,7 +10477,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Products",
-   "ratio": 17.95,
+   "ratio": 17.97,
    "need": 4.5,
    "ok": true
   },
@@ -10453,7 +10501,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Tell us how you receive paymen",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -10461,7 +10509,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Ask about Connect",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10469,7 +10517,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Products",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10477,7 +10525,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Company",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10485,7 +10533,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Contact",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10493,7 +10541,7 @@
    "view": "phone 390",
    "spot": "page connect closing",
    "text": "Privacy",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -10501,7 +10549,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Products",
-   "ratio": 15.96,
+   "ratio": 15.98,
    "need": 4.5,
    "ok": true
   },
@@ -10509,7 +10557,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Company",
-   "ratio": 15.6,
+   "ratio": 15.58,
    "need": 4.5,
    "ok": true
   },
@@ -10517,7 +10565,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Contact",
-   "ratio": 17.96,
+   "ratio": 17.98,
    "need": 4.5,
    "ok": true
   },
@@ -10525,7 +10573,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Cardinal Trade",
-   "ratio": 8.87,
+   "ratio": 8.89,
    "need": 4.5,
    "ok": true
   },
@@ -10533,7 +10581,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Commerce and distribution mana",
-   "ratio": 9.31,
+   "ratio": 9.33,
    "need": 4.5,
    "ok": true
   },
@@ -10541,7 +10589,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Know",
-   "ratio": 15.35,
+   "ratio": 15.48,
    "need": 3,
    "ok": true
   },
@@ -10549,7 +10597,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 12.11,
+   "ratio": 12.3,
    "need": 3,
    "ok": true
   },
@@ -10557,7 +10605,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "you",
-   "ratio": 13.17,
+   "ratio": 13.36,
    "need": 3,
    "ok": true
   },
@@ -10565,7 +10613,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "can",
-   "ratio": 13.63,
+   "ratio": 13.68,
    "need": 3,
    "ok": true
   },
@@ -10573,7 +10621,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "promise.",
-   "ratio": 15.57,
+   "ratio": 15.55,
    "need": 3,
    "ok": true
   },
@@ -10581,7 +10629,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Deliver",
-   "ratio": 13.08,
+   "ratio": 12.94,
    "need": 3,
    "ok": true
   },
@@ -10589,7 +10637,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "what",
-   "ratio": 16.7,
+   "ratio": 16.83,
    "need": 3,
    "ok": true
   },
@@ -10597,7 +10645,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "you’ve",
-   "ratio": 15.97,
+   "ratio": 16.46,
    "need": 3,
    "ok": true
   },
@@ -10605,7 +10653,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "sold.",
-   "ratio": 16.7,
+   "ratio": 16.77,
    "need": 3,
    "ok": true
   },
@@ -10613,7 +10661,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "When the shop and the wholesal",
-   "ratio": 17.25,
+   "ratio": 17.47,
    "need": 4.5,
    "ok": true
   },
@@ -10621,7 +10669,7 @@
    "view": "phone 390",
    "spot": "page trade top",
    "text": "Ask about Trade",
-   "ratio": 16.76,
+   "ratio": 16.9,
    "need": 4.5,
    "ok": true
   },
@@ -10741,7 +10789,7 @@
    "view": "phone 390",
    "spot": "page trade second",
    "text": "Tell us how your customers buy",
-   "ratio": 15.84,
+   "ratio": 15.7,
    "need": 3,
    "ok": true
   },
@@ -10757,7 +10805,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Products",
-   "ratio": 8.55,
+   "ratio": 8.66,
    "need": 4.5,
    "ok": true
   },
@@ -10773,7 +10821,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Contact",
-   "ratio": 15.13,
+   "ratio": 14.97,
    "need": 4.5,
    "ok": true
   },
@@ -10781,7 +10829,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Tell us how your customers buy",
-   "ratio": 15.7,
+   "ratio": 15.84,
    "need": 3,
    "ok": true
   },
@@ -10789,7 +10837,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Ask about Trade",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10797,7 +10845,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Products",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10805,7 +10853,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Company",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10813,7 +10861,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Contact",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10821,7 +10869,7 @@
    "view": "phone 390",
    "spot": "page trade closing",
    "text": "Privacy",
-   "ratio": 17.1,
+   "ratio": 17.28,
    "need": 4.5,
    "ok": true
   },
@@ -10829,7 +10877,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Products",
-   "ratio": 15.17,
+   "ratio": 15.07,
    "need": 4.5,
    "ok": true
   },
@@ -10837,7 +10885,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Company",
-   "ratio": 14.68,
+   "ratio": 14.69,
    "need": 4.5,
    "ok": true
   },
@@ -10853,7 +10901,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Cardinal Procurement",
-   "ratio": 9.07,
+   "ratio": 9.09,
    "need": 4.5,
    "ok": true
   },
@@ -10861,7 +10909,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Enterprise procurement and con",
-   "ratio": 9.76,
+   "ratio": 9.79,
    "need": 4.5,
    "ok": true
   },
@@ -10869,7 +10917,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Keep",
-   "ratio": 15.31,
+   "ratio": 15.5,
    "need": 3,
    "ok": true
   },
@@ -10877,7 +10925,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 13.73,
+   "ratio": 13.79,
    "need": 3,
    "ok": true
   },
@@ -10885,7 +10933,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "award",
-   "ratio": 12.5,
+   "ratio": 12.37,
    "need": 3,
    "ok": true
   },
@@ -10893,7 +10941,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "decision",
-   "ratio": 14.39,
+   "ratio": 14.57,
    "need": 3,
    "ok": true
   },
@@ -10901,7 +10949,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "connected",
-   "ratio": 12.89,
+   "ratio": 12.86,
    "need": 3,
    "ok": true
   },
@@ -10909,7 +10957,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "to",
-   "ratio": 16.91,
+   "ratio": 17.3,
    "need": 3,
    "ok": true
   },
@@ -10917,7 +10965,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "what",
-   "ratio": 16.13,
+   "ratio": 16.34,
    "need": 3,
    "ok": true
   },
@@ -10925,7 +10973,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "the",
-   "ratio": 15.18,
+   "ratio": 15.5,
    "need": 3,
    "ok": true
   },
@@ -10933,7 +10981,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "supplier",
-   "ratio": 13.81,
+   "ratio": 14,
    "need": 3,
    "ok": true
   },
@@ -10941,7 +10989,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "delivers.",
-   "ratio": 17.25,
+   "ratio": 17.43,
    "need": 3,
    "ok": true
   },
@@ -10949,7 +10997,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "A procurement team needs to ex",
-   "ratio": 16.3,
+   "ratio": 16.34,
    "need": 4.5,
    "ok": true
   },
@@ -10957,7 +11005,7 @@
    "view": "phone 390",
    "spot": "page procurement top",
    "text": "Ask about Procurement",
-   "ratio": 17.05,
+   "ratio": 17.2,
    "need": 4.5,
    "ok": true
   },
@@ -10989,7 +11037,7 @@
    "view": "phone 390",
    "spot": "page procurement groups",
    "text": "Define the need.",
-   "ratio": 15.56,
+   "ratio": 15.7,
    "need": 4.5,
    "ok": true
   },
@@ -11005,7 +11053,7 @@
    "view": "phone 390",
    "spot": "page procurement groups",
    "text": "Run the tender.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11021,7 +11069,7 @@
    "view": "phone 390",
    "spot": "page procurement groups",
    "text": "Explain the award.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11037,7 +11085,7 @@
    "view": "phone 390",
    "spot": "page procurement groups",
    "text": "Carry commitments forward.",
-   "ratio": 15.7,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11077,7 +11125,7 @@
    "view": "phone 390",
    "spot": "page procurement second",
    "text": "Tell us how your organisation ",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -11085,7 +11133,7 @@
    "view": "phone 390",
    "spot": "page procurement second",
    "text": "Ask about Procurement",
-   "ratio": 17.28,
+   "ratio": 17.26,
    "need": 4.5,
    "ok": true
   },
@@ -11251,6 +11299,14 @@
   },
   {
    "view": "phone 390",
+   "spot": "contact",
+   "text": "Message",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
    "spot": "contact lower",
    "text": "Products",
    "ratio": 16.71,
@@ -11277,7 +11333,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Organisation or group (optiona",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11285,7 +11341,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Message",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11293,7 +11349,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Please leave out personal iden",
-   "ratio": 8.26,
+   "ratio": 8.11,
    "need": 4.5,
    "ok": true
   },
@@ -11301,7 +11357,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "How we use your information",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 4.5,
    "ok": true
   },
@@ -11309,7 +11365,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Send enquiry",
-   "ratio": 17.44,
+   "ratio": 16.92,
    "need": 4.5,
    "ok": true
   },
@@ -11317,7 +11373,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Products",
-   "ratio": 17.46,
+   "ratio": 17.23,
    "need": 4.5,
    "ok": true
   },
@@ -11325,7 +11381,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Company",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -11333,7 +11389,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Contact",
-   "ratio": 17.46,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -11341,7 +11397,7 @@
    "view": "phone 390",
    "spot": "contact lower",
    "text": "Privacy",
-   "ratio": 17.28,
+   "ratio": 17.1,
    "need": 4.5,
    "ok": true
   },
@@ -11373,7 +11429,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "How we use your information",
-   "ratio": 15.84,
+   "ratio": 15.56,
    "need": 3,
    "ok": true
   },
@@ -11381,7 +11437,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "[Placeholder: who is responsib",
-   "ratio": 8.58,
+   "ratio": 8.5,
    "need": 4.5,
    "ok": true
   },
@@ -11389,7 +11445,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "[Placeholder: what the enquiry",
-   "ratio": 8.58,
+   "ratio": 8.5,
    "need": 4.5,
    "ok": true
   },
@@ -11397,7 +11453,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "[Placeholder: why it is used a",
-   "ratio": 8.58,
+   "ratio": 8.43,
    "need": 4.5,
    "ok": true
   },
@@ -11405,7 +11461,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "[Placeholder: who receives it ",
-   "ratio": 8.58,
+   "ratio": 8.5,
    "need": 4.5,
    "ok": true
   },
@@ -11413,7 +11469,7 @@
    "view": "phone 390",
    "spot": "privacy",
    "text": "[Placeholder: your rights and ",
-   "ratio": 8.58,
+   "ratio": 8.5,
    "need": 4.5,
    "ok": true
   },
@@ -11459,14 +11515,14 @@
   }
  ],
  "summary": {
-  "samples": 1430,
+  "samples": 1437,
   "below": 0,
   "minimaByView": {
    "desktop 1440": {
     "view": "desktop 1440",
     "spot": "home company",
     "text": "payroll",
-    "ratio": 4.73,
+    "ratio": 4.77,
     "need": 3,
     "ok": true
    },
@@ -11474,7 +11530,7 @@
     "view": "desktop 1920",
     "spot": "home company",
     "text": "household",
-    "ratio": 4.73,
+    "ratio": 4.77,
     "need": 3,
     "ok": true
    },
@@ -11482,7 +11538,7 @@
     "view": "desktop 2560",
     "spot": "home hero",
     "text": ".",
-    "ratio": 5.7,
+    "ratio": 5.59,
     "need": 3,
     "ok": true
    },
