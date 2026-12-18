@@ -1,0 +1,987 @@
+[
+ {
+  "name": "single reference file under 3.2 MB",
+  "ok": true,
+  "detail": "2839 KB"
+ },
+ {
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "prototype is noindex with a canonical placeholder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ids are unique at load",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ids are unique while a tile is in flight",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "the product page tile keeps its glyph (procurement)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no analytics or third-party scripts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "84 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/products/people",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/products/people",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/products/people",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop #/products/people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/products/people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/products/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/products/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/products/accord",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe desktop #/products/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/products/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/products/connect",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/products/connect",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/products/connect",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe desktop #/products/connect",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/products/connect",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/products/trade",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/products/trade",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/products/trade",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop #/products/trade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/products/trade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/products/procurement",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/products/procurement",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/products/procurement",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop #/products/procurement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/products/procurement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/contact",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/contact",
+  "ok": true,
+  "detail": "21 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop #/contact",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "axe desktop #/contact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/contact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/privacy",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/privacy",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe desktop #/privacy",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/privacy",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/nowhere",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/nowhere",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe desktop #/nowhere",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop #/nowhere",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "79 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/products/people",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/products/people",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/products/people",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone #/products/people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/products/people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/products/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/products/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/products/accord",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe phone #/products/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/products/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/products/connect",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/products/connect",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/products/connect",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe phone #/products/connect",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/products/connect",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/products/trade",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/products/trade",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/products/trade",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone #/products/trade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/products/trade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/products/procurement",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/products/procurement",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/products/procurement",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone #/products/procurement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/products/procurement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/contact",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/contact",
+  "ok": true,
+  "detail": "21 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone #/contact",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "axe phone #/contact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/contact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/privacy",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/privacy",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe phone #/privacy",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/privacy",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/nowhere",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/nowhere",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe phone #/nowhere",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone #/nowhere",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/products/people",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/products/people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/products/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/products/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/products/connect",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/products/connect",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/products/trade",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/products/trade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/products/procurement",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/products/procurement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/contact",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/contact",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/privacy",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/privacy",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/nowhere",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow #/nowhere",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll 1920 #/",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 1920 #/products/accord",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 1920 #/contact",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 2560 #/",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no horizontal scroll 2560 #/products/accord",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no horizontal scroll 2560 #/contact",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/products/people",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/products/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/products/connect",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/products/trade",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/products/procurement",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/contact",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/privacy",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 #/nowhere",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/products/people",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/products/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/products/connect",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/products/trade",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/products/procurement",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/contact",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/privacy",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 #/nowhere",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "Contact opens with the product topic preselected and visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Back link names the originating product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: focus moves to the error summary",
+  "ok": true,
+  "detail": "errsum"
+ },
+ {
+  "name": "missing details: inline errors beside the empty fields only",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: valid entry retained",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "copy fidelity form: missing details",
+  "ok": true,
+  "detail": "26 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: missing details",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "invalid email gets its own message",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sending: duplicate submit is disabled",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "copy fidelity form: sending",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: sending",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "confirmed: one simulated record after a double click",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "confirmed: message names the product",
+  "ok": true,
+  "detail": "We’ve received your enquiry about Cardinal Procurement. Our team will review your message and reply by email.Cardinal Procurement"
+ },
+ {
+  "name": "copy fidelity form: confirmed",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "confirmed: focus on the confirmation",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state fail: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "Your message wasn’t sent. Your answers are still here. Please try again."
+ },
+ {
+  "name": "copy fidelity form: fail",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: fail",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state uncertain: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "We couldn’t confirm whether your enquiry arrived. Your answers are still here."
+ },
+ {
+  "name": "copy fidelity form: uncertain",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: uncertain",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "uncertain then retry: confirmed with a single record (idempotent)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state offline: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "Your message wasn’t sent. Your answers are still here. Please try again."
+ },
+ {
+  "name": "copy fidelity form: offline",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "general version omits \"about [product]\"",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "every route has a unique title",
+  "ok": true,
+  "detail": "Cardinal · Run with confidence. || Cardinal People · Workforce management and payroll || Cardinal Accord · Financial services software || Cardinal Connect · Payments hub || Cardinal Trade · Commerce and distribution management || Cardinal Procurement · Enterprise procurement and contracting || Talk to Cardinal · Cardinal || How we use your information · Cardinal || Page not found · Cardinal"
+ },
+ {
+  "name": "every route but 404 has a description; canonical set",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "focus lands on the new page heading after a route change",
+  "ok": true,
+  "detail": "=BODY:Skip to content\nProducts; products/people=H1:Make the investment in y; products/accord=H1:From pooled savings to s; products/connect=H1:One place to manage the ; products/trade=H1:Know what you can promis; products/procurement=H1:Keep the award decision ; contact=H1:Talk to Cardinal; privacy=H1:How we use your informat; nowhere=H1:Page not found"
+ },
+ {
+  "name": "reduced motion: no running animations #/",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: no running animations #/products/trade",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: no running animations #/contact",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: every product card carries its own image",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion: product page opens at once",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first Tab stop is the skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "name": "landmarks and a single visible h1 (home)",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":3,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "name": "form is completable and submittable by keyboard alone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the list jumps to the product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the page opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the enquiry has procurement selected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: error recovery keeps the entry and shows the summary",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: returns to the same product page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: Back returns to Home on the same product",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"a\":4}"
+ },
+ {
+  "name": "journey accord: the list jumps to the product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: the page opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: the enquiry has accord selected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: error recovery keeps the entry and shows the summary",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: returns to the same product page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: Back returns to Home on the same product",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"a\":1}"
+ },
+ {
+  "name": "deep link #/products/people",
+  "ok": true,
+  "detail": "Make the investment in your workforce count."
+ },
+ {
+  "name": "deep link #/products/accord",
+  "ok": true,
+  "detail": "From pooled savings to shared financial infrastructure."
+ },
+ {
+  "name": "deep link #/products/connect",
+  "ok": true,
+  "detail": "One place to manage the work behind every payment."
+ },
+ {
+  "name": "deep link #/products/trade",
+  "ok": true,
+  "detail": "Know what you can promise. Deliver what you’ve sold."
+ },
+ {
+  "name": "deep link #/products/procurement",
+  "ok": true,
+  "detail": "Keep the award decision connected to what the supplier delivers."
+ },
+ {
+  "name": "Talk to Cardinal opens Contact with General enquiry",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening: nothing is inert at 250 ms (pointer events on)",
+  "ok": true,
+  "detail": "{\"hdr\":0.573286,\"btn\":0.114626,\"pe\":\"auto,auto,auto\"}"
+ },
+ {
+  "name": "opening: \"Explore products\" works at ~300 ms",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening: header navigation works from the keyboard at ~300 ms",
+  "ok": true,
+  "detail": "contact"
+ },
+ {
+  "name": "opening: Contact works at ~300 ms",
+  "ok": true,
+  "detail": ""
+ }
+]

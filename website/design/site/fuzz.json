@@ -1,0 +1,428 @@
+{
+ "seedStart": 20261218,
+ "sessions": 14,
+ "actions": 800,
+ "failed": 0,
+ "results": [
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 0,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "home",
+    "visible": [
+     "view-home"
+    ],
+    "hash": "#/products",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "footer#0",
+    "scroll 2727",
+    "navProducts#0",
+    "navContact#0",
+    "",
+    "logo#1",
+    "navProducts#0",
+    "list#4"
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 1,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "scroll 1494",
+    "forward",
+    "hash ",
+    "ask#0",
+    "",
+    "navContact#0",
+    "scroll 2888",
+    ""
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 2,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "scroll 888",
+    "back",
+    "footer#4",
+    "back",
+    "",
+    "footer#4",
+    "back",
+    "scroll 333"
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 3,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "home",
+    "visible": [
+     "view-home"
+    ],
+    "hash": "#/company",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "list#2",
+    "back",
+    "footer#2",
+    "logo#1",
+    "scroll 2629",
+    "back",
+    "ask#0 (not clickable)",
+    "selector#4"
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 4,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "product:procurement",
+    "visible": [
+     "view-p-procurement"
+    ],
+    "hash": "#/products/procurement",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "forward",
+    "navProducts#0",
+    "talk#0",
+    "back",
+    "navCompany#0",
+    "hash contact",
+    "hash products/procurement",
+    ""
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": false,
+   "session": 5,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "navCompany#0",
+    "scroll 276",
+    "",
+    "footer#3",
+    "forward",
+    "footer#3",
+    "",
+    ""
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 0,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "navCompany#0",
+    "selector#3",
+    "forward",
+    "navCompany#0",
+    "hash ",
+    "",
+    "list#3 (not clickable)",
+    "ask#0"
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 1,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "scroll 1250",
+    "hash nowhere",
+    "back",
+    "ask#0",
+    "hash nowhere",
+    "",
+    "back#0 (not clickable)",
+    "back"
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 2,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "home",
+    "visible": [
+     "view-home"
+    ],
+    "hash": "#/",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "",
+    "navContact#0",
+    "",
+    "hash products/people",
+    "",
+    "scroll 1721",
+    "hash products/procurement",
+    "logo#0"
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 3,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "product:accord",
+    "visible": [
+     "view-p-accord"
+    ],
+    "hash": "#/products/accord",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "navCompany#0",
+    "",
+    "back",
+    "talk#0",
+    "hash contact",
+    "",
+    "scroll 2722",
+    "hash products/accord"
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 4,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "back",
+    "logo#1",
+    "back",
+    "",
+    "",
+    "back",
+    "navCompany#0",
+    "back"
+   ]
+  },
+  {
+   "w": 390,
+   "rm": false,
+   "session": 5,
+   "actions": 60,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "contact",
+    "visible": [
+     "view-contact"
+    ],
+    "hash": "#/contact",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "navProducts#0",
+    "hash products/people",
+    "forward",
+    "logo#0",
+    "ask#0",
+    "footer#3",
+    "",
+    ""
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": true,
+   "session": 0,
+   "actions": 40,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "product:people",
+    "visible": [
+     "view-p-people"
+    ],
+    "hash": "#/products/people",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "hash products/connect",
+    "",
+    "navContact#0",
+    "scroll 303",
+    "navContact#0",
+    "hash products/people",
+    "forward",
+    ""
+   ]
+  },
+  {
+   "w": 1440,
+   "rm": true,
+   "session": 1,
+   "actions": 40,
+   "ok": true,
+   "st": {
+    "vtOn": false,
+    "fly": 0,
+    "busy": false,
+    "route": "product:trade",
+    "visible": [
+     "view-p-trade"
+    ],
+    "hash": "#/products/trade",
+    "bodyLocked": false,
+    "scrolls": true
+   },
+   "errs": [],
+   "tail": [
+    "",
+    "",
+    "back",
+    "hash products/trade",
+    "back",
+    "forward",
+    "navContact#0",
+    "back"
+   ]
+  }
+ ]
+}
