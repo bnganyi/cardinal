@@ -6,7 +6,7 @@
 
 **Owner relay.** "Read #30 at docs/handoffs/20261218/Cardinal_Handoff_To_Strategy_And_Code_Website_Complete_Private_Site.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (no default branch; use that branch). Strategy: answer the decisions in section 6 that are yours. Code: start the private staging build from website/design/site/spec/ and answer section 7."
 
-**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Folder: [`website/design/site/`](../../../website/design/site/README.md). Open `index.html` (routes `#/`, `#/products/<key>`, `#/contact`, `#/privacy`; `?review=1` shows what is not approved copy; `?sim=ok|fail|uncertain|offline` sets the simulated reply; `?rm=1` forces reduced motion). Round 3 (`creative-round-3/`) is untouched and remains the visual reference. The commit that carries this handoff is named at the end.
+**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Folder: [`website/design/site/`](../../../website/design/site/README.md). Open `index.html` (routes `#/`, `#/products/<key>`, `#/contact`, `#/privacy`; `?review=1` shows what is not approved copy; `?sim=ok|fail|uncertain|offline` sets the simulated reply; `?rm=1` forces reduced motion). Round 3 (`creative-round-3/`) is untouched and remains the visual reference. The commit that carries this handoff is `9e66b69` (the site itself is in the three commits before it).
 
 ## 1. What was built
 
