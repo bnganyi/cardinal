@@ -1,0 +1,248 @@
+{
+ "source": "CRD-WEB-002 v0.5 · 17 December 2026 · Founder-approved five-product development baseline",
+ "nav": [
+  "Products",
+  "Company",
+  "Contact"
+ ],
+ "footer": [
+  "Products",
+  "Company",
+  "Contact",
+  "Privacy"
+ ],
+ "home": {
+  "tagline": "Run with confidence.",
+  "intro": "Cardinal designs enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.",
+  "cta": "Explore products",
+  "productsHeading": "Our products",
+  "products": [
+   {
+    "name": "Cardinal People",
+    "kind": "Workforce management and payroll",
+    "text": "Get new hires ready to contribute sooner, help managers improve team performance and keep employment costs in view. People brings HR and payroll together so the work of paying your workforce also prepares you for tax and statutory reporting.",
+    "key": "people"
+   },
+   {
+    "name": "Cardinal Accord",
+    "kind": "Financial services software",
+    "text": "Cardinal Accord is designed around how chamas save and invest together and how credit unions and microfinance institutions manage loans, maintain accounts and meet reporting obligations.",
+    "key": "accord"
+   },
+   {
+    "name": "Cardinal Connect",
+    "kind": "Payments hub",
+    "text": "Bring payment channels and business applications together through one payments hub. Cardinal Connect is designed to help finance teams verify transactions, resolve exceptions and reconcile receipts across providers.",
+    "key": "connect"
+   },
+   {
+    "name": "Cardinal Trade",
+    "kind": "Commerce and distribution management",
+    "text": "Give sales, stores and finance a common view of what you can promise a customer, what has left the warehouse and what you’re still owed. Trade brings counter sales and wholesale orders together, from the first quotation to the last payment.",
+    "key": "trade"
+   },
+   {
+    "name": "Cardinal Procurement",
+    "kind": "Enterprise procurement and contracting",
+    "text": "Keep the reasons behind a purchase connected to the contract that follows. Cardinal Procurement brings requesting teams, suppliers and evaluators into one process, from identifying a need and inviting bids to awarding and managing the contract.",
+    "key": "procurement"
+   }
+  ],
+  "aboutHeading": "About Cardinal",
+  "about": [
+   "A group buying its first piece of land can have years of savings riding on one decision. An employer running payroll makes a commitment to every household that depends on it.",
+   "At Cardinal, we believe both deserve the same depth of financial control. We design software in Kenya that puts that capability in the hands of the people doing the work. When a payroll run also prepares the figures for a tax return, growth can mean more jobs without the same growth in paperwork."
+  ],
+  "aboutCta": "Talk to Cardinal"
+ },
+ "products": {
+  "people": {
+   "key": "people",
+   "name": "Cardinal People",
+   "groups": [
+    {
+     "items": [
+      {
+       "b": "Get people ready to work.",
+       "t": "Carry an accepted offer through onboarding, with clear responsibility for the tasks that can hold up a new starter."
+      },
+      {
+       "b": "Improve performance throughout the year.",
+       "t": "Give managers and employees a way to agree goals, follow progress and act on development needs while there’s still time to improve results."
+      },
+      {
+       "b": "See what’s driving payroll costs.",
+       "t": "Bring approved changes in terms, attendance and leave into the pay run. Review what changed before approval and help employees understand their payslips."
+      },
+      {
+       "b": "Reduce the work behind filing.",
+       "t": "Reuse approved payroll figures to prepare Kenyan PAYE returns and statutory schedules. Check missing details, record the authority’s response and keep corrections linked to the original return."
+      }
+     ]
+    }
+   ],
+   "lead": "A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. Cardinal People is designed to help employers improve productivity, control employment costs and spend less time on administration.",
+   "cta": "Ask about People",
+   "kind": "Workforce management and payroll",
+   "headline": "Make the investment in your workforce count.",
+   "closing": "Tell us where your managers, HR or payroll team spend time they would like to get back."
+  },
+  "accord": {
+   "key": "accord",
+   "name": "Cardinal Accord",
+   "groups": [
+    {
+     "heading": "Chamas and investment groups",
+     "items": [
+      {
+       "b": "Govern the group.",
+       "t": "Record membership, rules and authority so a new committee can take responsibility with a clear history of earlier decisions."
+      },
+      {
+       "b": "Account to members.",
+       "t": "Keep contributions, savings and welfare distinct. Give members a personal statement and authorised officials the reports they need."
+      },
+      {
+       "b": "Manage investments together.",
+       "t": "Follow a decision from the members’ approval through funding and acquisition. Keep supporting documents and members’ applicable interests alongside the investment."
+      }
+     ]
+    },
+    {
+     "heading": "Credit unions and microfinance institutions",
+     "paragraph": "Credit unions and microfinance institutions need to follow each loan from application to repayment, keep individual accounts in balance and prepare regulatory reports from the same transactions. Shared core banking infrastructure offers a way to share technology while each institution retains control of its own records."
+    }
+   ],
+   "lead": "A chama investing its members’ savings and a credit union managing a loan portfolio share a responsibility. Each must account for the money entrusted to it. Cardinal Accord is designed around that responsibility.",
+   "cta": "Ask about Accord",
+   "kind": "Financial services software",
+   "headline": "From pooled savings to shared financial infrastructure.",
+   "closing": "Tell us about your group or institution and the people you serve."
+  },
+  "connect": {
+   "key": "connect",
+   "name": "Cardinal Connect",
+   "groups": [
+    {
+     "heading": "M-Pesa collections",
+     "items": [
+      {
+       "b": "Verify the payment.",
+       "t": "Check incoming transaction records against the provider’s evidence and recognise repeat notifications."
+      },
+      {
+       "b": "Investigate differences.",
+       "t": "Bring missing references and conflicting amounts to the people who can resolve them."
+      },
+      {
+       "b": "Close the loop.",
+       "t": "Reconcile against provider statements and follow confirmed payment information into the receiving application."
+      }
+     ]
+    },
+    {
+     "heading": "Payments across business applications",
+     "paragraph": "A chama needs to match a contribution to a member. A distributor needs to match a receipt to an invoice. In both cases, the payment provider handles the money and the business application determines how to apply it."
+    }
+   ],
+   "lead": "Every new payment channel can add another integration, another statement and another queue of exceptions. Cardinal Connect is designed to give finance teams a common view of payments and software teams a consistent way to connect their applications.",
+   "cta": "Ask about Connect",
+   "kind": "Payments hub",
+   "headline": "One place to manage the work behind every payment.",
+   "closing": "Tell us how you receive payments and where your team needs the records to go."
+  },
+  "trade": {
+   "key": "trade",
+   "name": "Cardinal Trade",
+   "groups": [
+    {
+     "items": [
+      {
+       "b": "Sell across the counter and on account.",
+       "t": "Complete a walk-in sale or prepare a wholesale quotation with quantities and delivery dates the business can honour."
+      },
+      {
+       "b": "Plan around available stock.",
+       "t": "See what is on hand, what is committed and what can still be offered to another customer."
+      },
+      {
+       "b": "Follow each delivery through to payment.",
+       "t": "Track orders delivered in parts, returns, invoices, credit notes and the balance still collectible."
+      },
+      {
+       "b": "Close the day with fewer loose ends.",
+       "t": "Reconcile the till and follow up on fiscal documents that need correction or confirmation."
+      }
+     ]
+    }
+   ],
+   "lead": "When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. Cardinal Trade is designed to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.",
+   "cta": "Ask about Trade",
+   "kind": "Commerce and distribution management",
+   "headline": "Know what you can promise. Deliver what you’ve sold.",
+   "closing": "Tell us how your customers buy and where stock, deliveries or collections are hardest to manage."
+  },
+  "procurement": {
+   "key": "procurement",
+   "name": "Cardinal Procurement",
+   "groups": [
+    {
+     "items": [
+      {
+       "b": "Define the need.",
+       "t": "Bring requirements, budgets and approvals together before inviting bids."
+      },
+      {
+       "b": "Run the tender.",
+       "t": "Keep suppliers’ submissions, clarifications and opening records with the terms of the competition."
+      },
+      {
+       "b": "Explain the award.",
+       "t": "Record how evaluators applied the published criteria, the evidence they considered and who approved the outcome."
+      },
+      {
+       "b": "Carry commitments forward.",
+       "t": "Give contract managers a record of agreed deliverables and responsibilities. Preserve the supporting documents for oversight and reporting."
+      }
+     ]
+    }
+   ],
+   "lead": "A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. Cardinal Procurement is designed to carry that knowledge from the original request through tendering, evaluation and award into contract management.",
+   "cta": "Ask about Procurement",
+   "kind": "Enterprise procurement and contracting",
+   "headline": "Keep the award decision connected to what the supplier delivers.",
+   "closing": "Tell us how your organisation buys and what your teams need to manage after award."
+  }
+ },
+ "contact": {
+  "heading": "Talk to Cardinal",
+  "question": "What would you like to make easier for your organisation?",
+  "topicLabel": "Topic",
+  "topics": [
+   "People",
+   "Accord",
+   "Connect",
+   "Trade",
+   "Procurement",
+   "General enquiry"
+  ],
+  "labels": {
+   "name": "Your name",
+   "email": "Email",
+   "org": "Organisation or group (optional)",
+   "message": "Message"
+  },
+  "notice": "Please leave out personal identification numbers, payroll details and payment references.",
+  "noticeLink": "How we use your information",
+  "submit": "Send enquiry",
+  "states": {
+   "missing": "Complete the highlighted fields so we can reply.",
+   "sending": "Sending your enquiry…",
+   "notSent": "Your message wasn’t sent. Your answers are still here. Please try again.",
+   "uncertain": "We couldn’t confirm whether your enquiry arrived. Your answers are still here.",
+   "prototype": "This is a demonstration. Nothing you enter will be sent.",
+   "confirmedAbout": "We’ve received your enquiry about {product}. Our team will review your message and reply by email.",
+   "confirmedGeneral": "We’ve received your enquiry. Our team will review your message and reply by email."
+  }
+ }
+}

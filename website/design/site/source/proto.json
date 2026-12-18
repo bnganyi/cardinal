@@ -1,0 +1,19 @@
+{
+ "fieldErrors": {
+  "name": "Enter your name.",
+  "email": "Enter your email address.",
+  "emailBad": "Check the email address.",
+  "message": "Write a short message."
+ },
+ "privacyPlaceholders": [
+  "[Placeholder: who is responsible for the information]",
+  "[Placeholder: what the enquiry form collects]",
+  "[Placeholder: why it is used and how]",
+  "[Placeholder: who receives it and how long it is kept]",
+  "[Placeholder: your rights and how to reach us]"
+ ],
+ "notFound": {
+  "heading": "Page not found",
+  "link": "Go to the home page"
+ }
+}
