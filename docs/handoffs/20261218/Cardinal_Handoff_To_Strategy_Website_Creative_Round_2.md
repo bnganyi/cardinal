@@ -6,7 +6,7 @@
 
 **Owner relay.** "Read #27 at docs/handoffs/20261218/Cardinal_Handoff_To_Strategy_Website_Creative_Round_2.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (no default branch; use that branch). Open website/design/creative-round-2/index.html, add ?opening=b1, b2 or b3. The recordings are in website/design/creative-round-2/evidence/. Strategy: check section 6."
 
-**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. Folder: [`website/design/creative-round-2/`](../../../website/design/creative-round-2/README.md). Open `index.html` (routes `#/`, `#/p/<product>`, `#/company`, `#/accord`). Switches: `?opening=b1|b2|b3`, `?gl=0` (no WebGL), `?rm=1` (reduced motion).
+**Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `8e44f26`. Folder: [`website/design/creative-round-2/`](../../../website/design/creative-round-2/README.md). Open `index.html` (routes `#/`, `#/p/<product>`, `#/company`, `#/accord`). Switches: `?opening=b1|b2|b3`, `?gl=0` (no WebGL), `?rm=1` (reduced motion).
 
 ## 1. How I used the pointers
 
@@ -79,4 +79,4 @@ Contact, Privacy, "Ask about Accord" and "Talk to Cardinal" are plain text in th
 
 ## 9. For the record
 
-`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `COMMIT`. The earlier round-1 folder and handoff #25 are unchanged. Re-run: `tests/check.js` (Playwright and axe-core needed). Rebuild: `python3 source/build.py`. Recordings: `evidence/recording-*` (mp4 and webm).
+`bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`, commit `8e44f26`. The earlier round-1 folder and handoff #25 are unchanged. Re-run: `tests/check.js` (Playwright and axe-core needed). Rebuild: `python3 source/build.py`. Recordings: `evidence/recording-*` (mp4 and webm).
