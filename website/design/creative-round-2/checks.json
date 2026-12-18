@@ -1,0 +1,584 @@
+[
+ {
+  "group": "build",
+  "name": "single file size",
+  "ok": true,
+  "detail": "212 KB"
+ },
+ {
+  "group": "build",
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "build",
+  "name": "script + style weight",
+  "ok": true,
+  "detail": "53 KB source, budget 450 KB"
+ },
+ {
+  "group": "b1",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "group": "b1",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "43 text nodes, all approved"
+ },
+ {
+  "group": "b1",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b1",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b1",
+  "name": "no horizontal scroll desktop #/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "group": "b1",
+  "name": "copy fidelity desktop #/accord",
+  "ok": true,
+  "detail": "24 text nodes, all approved"
+ },
+ {
+  "group": "b1",
+  "name": "all approved copy present desktop #/accord",
+  "ok": true,
+  "detail": "8 passages"
+ },
+ {
+  "group": "b1",
+  "name": "axe desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b1",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b1",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "group": "b1",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "38 text nodes, all approved"
+ },
+ {
+  "group": "b1",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b1",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b1",
+  "name": "no horizontal scroll phone #/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "group": "b1",
+  "name": "copy fidelity phone #/accord",
+  "ok": true,
+  "detail": "24 text nodes, all approved"
+ },
+ {
+  "group": "b1",
+  "name": "all approved copy present phone #/accord",
+  "ok": true,
+  "detail": "8 passages"
+ },
+ {
+  "group": "b1",
+  "name": "axe phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b1",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b2",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "group": "b2",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "43 text nodes, all approved"
+ },
+ {
+  "group": "b2",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b2",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b2",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b2",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "group": "b2",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "38 text nodes, all approved"
+ },
+ {
+  "group": "b2",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b2",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b2",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b3",
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "group": "b3",
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "43 text nodes, all approved"
+ },
+ {
+  "group": "b3",
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b3",
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b3",
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b3",
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "group": "b3",
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "38 text nodes, all approved"
+ },
+ {
+  "group": "b3",
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": "16 passages"
+ },
+ {
+  "group": "b3",
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "b3",
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 320px #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 320px #/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 768px #/",
+  "ok": true,
+  "detail": "768/768"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 768px #/accord",
+  "ok": true,
+  "detail": "768/768"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 1920px #/",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 1920px #/accord",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 2560px #/",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "group": "reflow",
+  "name": "no horizontal scroll 2560px #/accord",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "group": "reflow",
+  "name": "200% text, no horizontal scroll #/",
+  "ok": true,
+  "detail": "640/640"
+ },
+ {
+  "group": "reflow",
+  "name": "200% text, no horizontal scroll #/accord",
+  "ok": true,
+  "detail": "640/640"
+ },
+ {
+  "group": "reflow",
+  "name": "Products menu sits inside the viewport at 320px",
+  "ok": true,
+  "detail": "12/308/320"
+ },
+ {
+  "group": "reflow",
+  "name": "Products menu sits inside the viewport at 390px",
+  "ok": true,
+  "detail": "12/378/390"
+ },
+ {
+  "group": "reflow",
+  "name": "Products menu sits inside the viewport at 1440px",
+  "ok": true,
+  "detail": "863/1133/1440"
+ },
+ {
+  "group": "reduced motion",
+  "name": "static composition: no pinned stage",
+  "ok": true,
+  "detail": "pin position relative"
+ },
+ {
+  "group": "reduced motion",
+  "name": "all five products visible as sections",
+  "ok": true,
+  "detail": "[[\"1\",770],[\"1\",770],[\"1\",770],[\"1\",770],[\"1\",770]]"
+ },
+ {
+  "group": "reduced motion",
+  "name": "no running animations",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "group": "reduced motion",
+  "name": "axe",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "reduced motion",
+  "name": "no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "group": "reduced motion",
+  "name": "no script errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "no WebGL",
+  "name": "composed 2D fallback renders the opening",
+  "ok": true,
+  "detail": "2d"
+ },
+ {
+  "group": "no WebGL",
+  "name": "product choreography still works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "no WebGL",
+  "name": "no script errors",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "group": "keyboard",
+  "name": "first Tab stop is the skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "group": "keyboard",
+  "name": "Products menu opens with Enter and lists five equal links",
+  "ok": true,
+  "detail": "{\"exp\":\"true\",\"hid\":false,\"links\":5}"
+ },
+ {
+  "group": "keyboard",
+  "name": "Escape closes the menu and returns focus to the button",
+  "ok": true,
+  "detail": "{\"exp\":\"false\",\"foc\":\"pbtn\"}"
+ },
+ {
+  "group": "navigation",
+  "name": "Products menu jumps straight to Procurement",
+  "ok": true,
+  "detail": "k=4 hash #/p/procurement"
+ },
+ {
+  "group": "navigation",
+  "name": "index link reaches people",
+  "ok": true,
+  "detail": "[0,\"people\"]"
+ },
+ {
+  "group": "navigation",
+  "name": "index link reaches accord",
+  "ok": true,
+  "detail": "[1,\"accord\"]"
+ },
+ {
+  "group": "navigation",
+  "name": "index link reaches connect",
+  "ok": true,
+  "detail": "[2,\"connect\"]"
+ },
+ {
+  "group": "navigation",
+  "name": "index link reaches trade",
+  "ok": true,
+  "detail": "[3,\"trade\"]"
+ },
+ {
+  "group": "navigation",
+  "name": "index link reaches procurement",
+  "ok": true,
+  "detail": "[4,\"procurement\"]"
+ },
+ {
+  "group": "history",
+  "name": "product link opens the Accord page",
+  "ok": true,
+  "detail": "{\"h\":\"#/accord\",\"v\":\"accord\",\"y\":0}"
+ },
+ {
+  "group": "history",
+  "name": "Back returns to the same place on Home",
+  "ok": true,
+  "detail": "y 1279 -> 1279, k=1"
+ },
+ {
+  "group": "navigation",
+  "name": "direct link to a later product lands on it",
+  "ok": true,
+  "detail": "[4,\"procurement\"]"
+ },
+ {
+  "group": "structure",
+  "name": "landmarks and one visible h1",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":true,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "group": "structure",
+  "name": "no roadmap, status or readiness wording",
+  "ok": true,
+  "detail": "none"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (opening 1440)",
+  "ok": true,
+  "detail": "body worst 14.20:1 (hero__lead); large worst 8.22:1 (hero__title); 5 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (opening b2 1440)",
+  "ok": true,
+  "detail": "body worst 5.59:1 (A); large worst 3.88:1 (hero__title); 5 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (opening b3 1440)",
+  "ok": true,
+  "detail": "body worst 10.49:1 (hero__lead); large worst 8.91:1 (hero__title); 5 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (opening b2 390)",
+  "ok": true,
+  "detail": "body worst 10.02:1 (plain); large worst 18.54:1 (hero__title); 5 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 0 1440)",
+  "ok": true,
+  "detail": "body worst 5.37:1 (ptext); large worst 5.36:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 1 1440)",
+  "ok": true,
+  "detail": "body worst 7.15:1 (A); large worst 7.34:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 2 1440)",
+  "ok": true,
+  "detail": "body worst 7.02:1 (A); large worst 7.02:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 3 1440)",
+  "ok": true,
+  "detail": "body worst 4.90:1 (ptext); large worst 4.83:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 4 1440)",
+  "ok": true,
+  "detail": "body worst 5.14:1 (pkind); large worst 5.00:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 0 390)",
+  "ok": true,
+  "detail": "body worst 5.42:1 (pkind); large worst 5.28:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 1 390)",
+  "ok": true,
+  "detail": "body worst 7.35:1 (pkind); large worst 7.30:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 2 390)",
+  "ok": true,
+  "detail": "body worst 6.90:1 (A); large worst 6.96:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 3 390)",
+  "ok": true,
+  "detail": "body worst 4.78:1 (pkind); large worst 4.76:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 4 390)",
+  "ok": true,
+  "detail": "body worst 4.99:1 (pkind); large worst 4.99:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (product 1 2560)",
+  "ok": true,
+  "detail": "body worst 7.30:1 (pkind); large worst 7.29:1 (pname); 11 boxes sampled"
+ },
+ {
+  "group": "contrast",
+  "name": "body text >= 4.5:1, large text >= 3:1 (Accord page 1440)",
+  "ok": true,
+  "detail": "body worst 5.14:1 (ekind); large worst 6.27:1 (atitle); 8 boxes sampled"
+ },
+ {
+  "group": "performance",
+  "name": "long tasks on load, 1x",
+  "ok": true,
+  "detail": "2 tasks, longest 168 ms, total 226 ms"
+ },
+ {
+  "group": "performance",
+  "name": "long tasks while scrolling, 1x",
+  "ok": true,
+  "detail": "0 tasks, longest 0 ms (software WebGL, indicative only)"
+ },
+ {
+  "group": "performance",
+  "name": "long tasks on load, 4x CPU throttle",
+  "ok": true,
+  "detail": "3 tasks, longest 208 ms, total 420 ms"
+ },
+ {
+  "group": "performance",
+  "name": "long tasks while scrolling, 4x CPU throttle",
+  "ok": true,
+  "detail": "3 tasks, longest 61 ms (software WebGL, indicative only)"
+ }
+]
