@@ -1,0 +1,217 @@
+[
+ {
+  "name": "single file size under 2.5 MB",
+  "ok": true,
+  "detail": "1807 KB"
+ },
+ {
+  "name": "no network references",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/",
+  "ok": true,
+  "detail": "84 text nodes, all approved"
+ },
+ {
+  "name": "all approved copy present desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "axe desktop #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll desktop #/accord",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "name": "all approved copy present desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "axe desktop #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/",
+  "ok": true,
+  "detail": "79 text nodes, all approved"
+ },
+ {
+  "name": "all approved copy present phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "axe phone #/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll phone #/accord",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone #/accord",
+  "ok": true,
+  "detail": "30 text nodes, all approved"
+ },
+ {
+  "name": "all approved copy present phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "axe phone #/accord",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll narrow #/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no horizontal scroll narrow #/accord",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll 1920 #/",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 1920 #/accord",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no script errors 1920",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll 2560 #/",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no horizontal scroll 2560 #/accord",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no script errors 2560",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "200% text, no horizontal scroll (720 px viewport)",
+  "ok": true,
+  "detail": "720/720"
+ },
+ {
+  "name": "reduced motion: no running animations",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: every product card carries its own image",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion: floating index hidden (cards are inline)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion: headline present",
+  "ok": true,
+  "detail": "Run with confidence."
+ },
+ {
+  "name": "reduced motion: Accord route shows at once",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first Tab stop is a skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "name": "landmarks and single visible h1",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":true,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "name": "five equal named product links in the portfolio list and in the index",
+  "ok": true,
+  "detail": "{\"n\":5,\"nn\":5,\"names\":\"Cardinal People|Cardinal Accord|Cardinal Connect|Cardinal Trade|Cardinal Procurement\"}"
+ },
+ {
+  "name": "Procurement is one click from the list",
+  "ok": true,
+  "detail": "{\"active\":4,\"y\":5125,\"top\":0.015625}"
+ },
+ {
+  "name": "actions without a real destination are plain text, not links or buttons",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "index links are focusable",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Accord route opens with its own page",
+  "ok": true,
+  "detail": "#/accord"
+ },
+ {
+  "name": "Back restores scroll position and selected product",
+  "ok": true,
+  "detail": "{\"before\":{\"y\":2425,\"a\":1},\"after\":{\"y\":2425,\"a\":1,\"r\":\"home\"}}"
+ }
+]

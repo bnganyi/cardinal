@@ -1,0 +1,4195 @@
+{
+ "perf": {
+  "detectorProbe": {
+   "deliberate130msBusyLoopSeen": true
+  },
+  "1x": {
+   "longestMs": 0,
+   "count": 0,
+   "tasksOver100ms": 0,
+   "firstImageMs": 95
+  },
+  "4x": {
+   "longestMs": 50,
+   "count": 1,
+   "tasksOver100ms": 0,
+   "firstImageMs": 417
+  }
+ },
+ "contrast": [
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Products",
+   "ratio": 18.06,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Company",
+   "ratio": 18.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Contact",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Run",
+   "ratio": 16.87,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "with",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "confidence",
+   "ratio": 14.46,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": ".",
+   "ratio": 5.15,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Cardinal designs enterprise so",
+   "ratio": 16.54,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero",
+   "text": "Explore products",
+   "ratio": 16.03,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Products",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Company",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Contact",
+   "ratio": 18.23,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "People",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Accord",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.42,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "hero 40%",
+   "text": "Connect",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Products",
+   "ratio": 18.15,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Company",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Contact",
+   "ratio": 17.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "People",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Accord",
+   "ratio": 18.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Connect",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Trade",
+   "ratio": 18.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Procurement",
+   "ratio": 17.98,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Cardinal People",
+   "ratio": 14.14,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Workforce management and payro",
+   "ratio": 14.58,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 0",
+   "text": "Get new hires ready to contrib",
+   "ratio": 14.8,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Products",
+   "ratio": 18.06,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Company",
+   "ratio": 18.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Contact",
+   "ratio": 18.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 16.34,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "People",
+   "ratio": 16,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 16.34,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Accord",
+   "ratio": 15.89,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 17.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Connect",
+   "ratio": 17.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 17.91,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Trade",
+   "ratio": 18.16,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 18.3,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Procurement",
+   "ratio": 18.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal Accord",
+   "ratio": 15.44,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Financial services software",
+   "ratio": 16.24,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 1",
+   "text": "Cardinal Accord is designed ar",
+   "ratio": 16.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Products",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Company",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Contact",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 15.15,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "People",
+   "ratio": 17.54,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.83,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Accord",
+   "ratio": 18.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Connect",
+   "ratio": 18.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Trade",
+   "ratio": 18.6,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.08,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Procurement",
+   "ratio": 17.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Cardinal Connect",
+   "ratio": 17.26,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Payments hub",
+   "ratio": 16.98,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 2",
+   "text": "Bring payment channels and bus",
+   "ratio": 16.55,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Products",
+   "ratio": 17.52,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Company",
+   "ratio": 17.74,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Contact",
+   "ratio": 17,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "People",
+   "ratio": 18.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 17.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Accord",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 17.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Connect",
+   "ratio": 18.08,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.42,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Trade",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Procurement",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Cardinal Trade",
+   "ratio": 16.06,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Commerce and distribution mana",
+   "ratio": 17.36,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 3",
+   "text": "Give sales, stores and finance",
+   "ratio": 16.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Products",
+   "ratio": 17.63,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Company",
+   "ratio": 17.45,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Contact",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 11.74,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "People",
+   "ratio": 11.37,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 12.54,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Accord",
+   "ratio": 13.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 17.21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Connect",
+   "ratio": 17.23,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 17.98,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Trade",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 18.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Procurement",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Cardinal Procurement",
+   "ratio": 16.66,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Enterprise procurement and con",
+   "ratio": 17.5,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "product 4",
+   "text": "Keep the reasons behind a purc",
+   "ratio": 17.8,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "Products",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "Company",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "Contact",
+   "ratio": 6.87,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "About Cardinal",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "A",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "group",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "buying",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "its",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "first",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "piece",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "land",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "can",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "have",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "years",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "savings",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "riding",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "one",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "decision.",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "An",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "employer",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "running",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "payroll",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "makes",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "a",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "commitment",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "to",
+   "ratio": 4.77,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "every",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "household",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "that",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "depends",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "on",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1440",
+   "spot": "company",
+   "text": "it.",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Products",
+   "ratio": 17.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Company",
+   "ratio": 17.9,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Contact",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Run",
+   "ratio": 16.25,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "with",
+   "ratio": 15.33,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "confidence",
+   "ratio": 14.61,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": ".",
+   "ratio": 5.17,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Cardinal designs enterprise so",
+   "ratio": 16.46,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero",
+   "text": "Explore products",
+   "ratio": 16.76,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Products",
+   "ratio": 17.78,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Company",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Contact",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Our products",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "People",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Accord",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Connect",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "hero 40%",
+   "text": "Trade",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Products",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Company",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Contact",
+   "ratio": 17.65,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "People",
+   "ratio": 17.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Accord",
+   "ratio": 17.47,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Connect",
+   "ratio": 17.26,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.63,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Trade",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.8,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Procurement",
+   "ratio": 17.52,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Cardinal People",
+   "ratio": 13.9,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Workforce management and payro",
+   "ratio": 14.42,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 0",
+   "text": "Get new hires ready to contrib",
+   "ratio": 14.53,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Products",
+   "ratio": 18.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Company",
+   "ratio": 18.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Contact",
+   "ratio": 18.01,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 16.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "People",
+   "ratio": 15.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 15.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Accord",
+   "ratio": 15.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 17.15,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Connect",
+   "ratio": 17.6,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 17.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Trade",
+   "ratio": 18.4,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 18.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Procurement",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal Accord",
+   "ratio": 15.34,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Financial services software",
+   "ratio": 16.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 1",
+   "text": "Cardinal Accord is designed ar",
+   "ratio": 17.13,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Products",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Company",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Contact",
+   "ratio": 18.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.99,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "People",
+   "ratio": 19,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.99,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Accord",
+   "ratio": 18.99,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Connect",
+   "ratio": 18.88,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Trade",
+   "ratio": 18.86,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Procurement",
+   "ratio": 17.77,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Cardinal Connect",
+   "ratio": 17.21,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Payments hub",
+   "ratio": 17,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 2",
+   "text": "Bring payment channels and bus",
+   "ratio": 16.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Products",
+   "ratio": 17.69,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Company",
+   "ratio": 17.59,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Contact",
+   "ratio": 17.46,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.42,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "People",
+   "ratio": 18.26,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Accord",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 17.58,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Connect",
+   "ratio": 17.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Trade",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Procurement",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Cardinal Trade",
+   "ratio": 15.5,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Commerce and distribution mana",
+   "ratio": 16.37,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 3",
+   "text": "Give sales, stores and finance",
+   "ratio": 16.53,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Products",
+   "ratio": 17.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Company",
+   "ratio": 17.63,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Contact",
+   "ratio": 17.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 11.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "People",
+   "ratio": 11.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 13.62,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Accord",
+   "ratio": 13.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 16.98,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Connect",
+   "ratio": 17.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 18.41,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Trade",
+   "ratio": 18.45,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 18.47,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Procurement",
+   "ratio": 18.33,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Cardinal Procurement",
+   "ratio": 16.3,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Enterprise procurement and con",
+   "ratio": 17.58,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "product 4",
+   "text": "Keep the reasons behind a purc",
+   "ratio": 17.76,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "Products",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "Company",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "Contact",
+   "ratio": 6.87,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "About Cardinal",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "A",
+   "ratio": 15.28,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "group",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "buying",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "its",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "first",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "piece",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.28,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "land",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "can",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "have",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "years",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "savings",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "riding",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "one",
+   "ratio": 15.28,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "decision.",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "An",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "employer",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "running",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "payroll",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "makes",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "a",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "commitment",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "to",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "every",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "household",
+   "ratio": 4.68,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "that",
+   "ratio": 4.68,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "depends",
+   "ratio": 4.68,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "on",
+   "ratio": 4.68,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 1920",
+   "spot": "company",
+   "text": "it.",
+   "ratio": 4.73,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Products",
+   "ratio": 17.6,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Company",
+   "ratio": 17.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Contact",
+   "ratio": 17.78,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Run",
+   "ratio": 15.57,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "with",
+   "ratio": 15.22,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "confidence",
+   "ratio": 15.69,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": ".",
+   "ratio": 5.33,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Cardinal designs enterprise so",
+   "ratio": 16.72,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero",
+   "text": "Explore products",
+   "ratio": 16.61,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Products",
+   "ratio": 17.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Company",
+   "ratio": 17.87,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Contact",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Our products",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "People",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Accord",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Connect",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Trade",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "hero 40%",
+   "text": "Procurement",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Products",
+   "ratio": 18.13,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Company",
+   "ratio": 18.13,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Contact",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "People",
+   "ratio": 18.4,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Accord",
+   "ratio": 17.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 17.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Connect",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Trade",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal",
+   "ratio": 18.43,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Procurement",
+   "ratio": 18.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Cardinal People",
+   "ratio": 13.93,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Workforce management and payro",
+   "ratio": 14.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 0",
+   "text": "Get new hires ready to contrib",
+   "ratio": 14.02,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Products",
+   "ratio": 18.06,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Company",
+   "ratio": 18.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Contact",
+   "ratio": 18.01,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 16.12,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "People",
+   "ratio": 15.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 16.53,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Accord",
+   "ratio": 16.21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Connect",
+   "ratio": 17.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 18.62,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Trade",
+   "ratio": 18.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal",
+   "ratio": 18.57,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Procurement",
+   "ratio": 18.45,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal Accord",
+   "ratio": 15.37,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Financial services software",
+   "ratio": 16.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 1",
+   "text": "Cardinal Accord is designed ar",
+   "ratio": 17.05,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Products",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Company",
+   "ratio": 18.27,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Contact",
+   "ratio": 18.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.99,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "People",
+   "ratio": 18.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 19,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Accord",
+   "ratio": 18.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Connect",
+   "ratio": 18.9,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.88,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Trade",
+   "ratio": 18.88,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal",
+   "ratio": 18.88,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Procurement",
+   "ratio": 18.88,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Cardinal Connect",
+   "ratio": 16.88,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Payments hub",
+   "ratio": 16.72,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 2",
+   "text": "Bring payment channels and bus",
+   "ratio": 16.47,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Products",
+   "ratio": 17.75,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Company",
+   "ratio": 17.61,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Contact",
+   "ratio": 17.13,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.42,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "People",
+   "ratio": 18.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Accord",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Connect",
+   "ratio": 18.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.6,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Trade",
+   "ratio": 18.44,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal",
+   "ratio": 18.37,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Procurement",
+   "ratio": 18.23,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Cardinal Trade",
+   "ratio": 15.53,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Commerce and distribution mana",
+   "ratio": 14.79,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 3",
+   "text": "Give sales, stores and finance",
+   "ratio": 16.65,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Products",
+   "ratio": 17.23,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Company",
+   "ratio": 17.17,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Contact",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 14.21,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "People",
+   "ratio": 14.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 15.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Accord",
+   "ratio": 15.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 17.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Connect",
+   "ratio": 17.14,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 17.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Trade",
+   "ratio": 18.08,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal",
+   "ratio": 17.91,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Procurement",
+   "ratio": 17.96,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Cardinal Procurement",
+   "ratio": 16.27,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Enterprise procurement and con",
+   "ratio": 16.99,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "product 4",
+   "text": "Keep the reasons behind a purc",
+   "ratio": 16.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "Products",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "Company",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "Contact",
+   "ratio": 6.87,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "About Cardinal",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "A",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "group",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "buying",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "its",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "first",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "piece",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "land",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "can",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "have",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "years",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "savings",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "riding",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "one",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "decision.",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "An",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "employer",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "running",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "payroll",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "makes",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "a",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "commitment",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "to",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "every",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "household",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "that",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "depends",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "desktop 2560",
+   "spot": "company",
+   "text": "it.",
+   "ratio": 15.84,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Products",
+   "ratio": 18.11,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Company",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Contact",
+   "ratio": 17.67,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Run",
+   "ratio": 18.19,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "with",
+   "ratio": 17.49,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "confidence",
+   "ratio": 17.9,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": ".",
+   "ratio": 6.67,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Cardinal designs enterprise so",
+   "ratio": 18.4,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero",
+   "text": "Explore products",
+   "ratio": 16.03,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Products",
+   "ratio": 18.09,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Company",
+   "ratio": 17.94,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Contact",
+   "ratio": 17.4,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Our products",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "People",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Accord",
+   "ratio": 15.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Cardinal",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Connect",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "hero 40%",
+   "text": "Trade",
+   "ratio": 15.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Products",
+   "ratio": 12.55,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Company",
+   "ratio": 12.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Contact",
+   "ratio": 13.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "People",
+   "ratio": 14.72,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Accord",
+   "ratio": 14.7,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Connect",
+   "ratio": 13.53,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Trade",
+   "ratio": 12.54,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Procurement",
+   "ratio": 14.84,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Cardinal People",
+   "ratio": 17.28,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Workforce management and payro",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 0",
+   "text": "Get new hires ready to contrib",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Products",
+   "ratio": 13.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Company",
+   "ratio": 13.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Contact",
+   "ratio": 14.95,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "People",
+   "ratio": 14.85,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Accord",
+   "ratio": 15.37,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Connect",
+   "ratio": 15.08,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Trade",
+   "ratio": 14.23,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Procurement",
+   "ratio": 14.92,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Cardinal Accord",
+   "ratio": 16.92,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Financial services software",
+   "ratio": 16.92,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 1",
+   "text": "Cardinal Accord is designed ar",
+   "ratio": 16.92,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Products",
+   "ratio": 18.07,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Company",
+   "ratio": 17.9,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Contact",
+   "ratio": 17.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "People",
+   "ratio": 12.82,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Accord",
+   "ratio": 11.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Connect",
+   "ratio": 17.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Trade",
+   "ratio": 17.25,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Procurement",
+   "ratio": 11.26,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Cardinal Connect",
+   "ratio": 17.1,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Payments hub",
+   "ratio": 17.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 2",
+   "text": "Bring payment channels and bus",
+   "ratio": 17.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Products",
+   "ratio": 13.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Company",
+   "ratio": 15.52,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Contact",
+   "ratio": 15.97,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "People",
+   "ratio": 16.76,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Accord",
+   "ratio": 16.19,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Connect",
+   "ratio": 16.17,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Trade",
+   "ratio": 15.93,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Procurement",
+   "ratio": 16.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Cardinal Trade",
+   "ratio": 17.1,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Commerce and distribution mana",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 3",
+   "text": "Give sales, stores and finance",
+   "ratio": 17.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Products",
+   "ratio": 13.72,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Company",
+   "ratio": 13.3,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Contact",
+   "ratio": 12.19,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "People",
+   "ratio": 16.56,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Accord",
+   "ratio": 15.98,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Connect",
+   "ratio": 15.07,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Trade",
+   "ratio": 14.01,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Procurement",
+   "ratio": 12.62,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Cardinal Procurement",
+   "ratio": 17.28,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Enterprise procurement and con",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "product 4",
+   "text": "Keep the reasons behind a purc",
+   "ratio": 17.28,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "Products",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "Company",
+   "ratio": 16.71,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "Contact",
+   "ratio": 6.87,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "About Cardinal",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "A",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "group",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "buying",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "its",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "first",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "piece",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "land",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "can",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "have",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "years",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "of",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "savings",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "riding",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "one",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "decision.",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "An",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "employer",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "running",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "payroll",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "makes",
+   "ratio": 15.7,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "a",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "commitment",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "to",
+   "ratio": 15.42,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "every",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "household",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "that",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "depends",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "on",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  },
+  {
+   "view": "phone 390",
+   "spot": "company",
+   "text": "it.",
+   "ratio": 15.56,
+   "need": 3,
+   "ok": true
+  }
+ ],
+ "summary": {
+  "samples": 517,
+  "below": 0,
+  "minimaByView": {
+   "desktop 1440": {
+    "view": "desktop 1440",
+    "spot": "company",
+    "text": "payroll",
+    "ratio": 4.73,
+    "need": 3,
+    "ok": true
+   },
+   "desktop 1920": {
+    "view": "desktop 1920",
+    "spot": "company",
+    "text": "household",
+    "ratio": 4.68,
+    "need": 3,
+    "ok": true
+   },
+   "desktop 2560": {
+    "view": "desktop 2560",
+    "spot": "hero",
+    "text": ".",
+    "ratio": 5.33,
+    "need": 3,
+    "ok": true
+   },
+   "phone 390": {
+    "view": "phone 390",
+    "spot": "hero",
+    "text": ".",
+    "ratio": 6.67,
+    "need": 3,
+    "ok": true
+   }
+  }
+ }
+}

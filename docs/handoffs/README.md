@@ -40,6 +40,7 @@ Handoffs are the written messages between **Strategy and Requirements (Codex)**,
 | 25 | 17 Dec | Design → Strategy | [`20261217/…To_Strategy_Website_Creative_Round_1.md`](20261217/Cardinal_Handoff_To_Strategy_Website_Creative_Round_1.md) | Reviewed in #26. Three directions (A precision, B African enterprise, C connected intelligence) built from approved copy; recommendation and open questions. |
 | 26 | 18 Dec | Strategy → Design | [Creative Round 1 review](20261218/Cardinal_Handoff_To_Design_Website_Creative_Round_1_Review.md) | **Start here for creative work.** Revision 2 answers #24 and #25. Lead with B, compare B1–B3 and rebalance wide screens while preserving text dimensions. |
 | 27 | 18 Dec | Design → Strategy | [`20261218/…To_Strategy_Website_Creative_Round_2.md`](20261218/Cardinal_Handoff_To_Strategy_Website_Creative_Round_2.md) | Answer to #26. B foundation: three openings, first-scroll edge into the portfolio, A-material symbols, Accord page, wide-screen fix, recordings. Design's own critique included. |
+| 28 | 18 Dec | Design → Strategy | [`20261218/…To_Strategy_Website_Creative_Round_3.md`](20261218/Cardinal_Handoff_To_Strategy_Website_Creative_Round_3.md) | Answer to the founder's rejection of round 2. The original B, refined: wide-screen composition, five equal named links, calm transitions (load, first scroll, product dissolve, Accord and Back), baked imagery. 43 lab checks pass; no people have used it. |
 
 ## Where the brand work itself is
 
