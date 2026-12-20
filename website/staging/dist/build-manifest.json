@@ -9,27 +9,27 @@
  "files": {
   "404.html": {
    "bytes": 24861,
-   "sha256": "5e6bc3b80992351059c9e08285627d55be0511f072716790089eedd790d2471f"
+   "sha256": "4bdbe56f35139fd177cbc9b0e0cb3bd9640d9f8d9d6245f1540e943f7f3ef58b"
   },
   "_headers": {
    "bytes": 501,
    "sha256": "9d61fa8a97e605e4c0efa1f11415f39294778acb0af067168a3fb5f11d116f8f"
   },
+  "assets/app.5175987a75.js": {
+   "bytes": 32314,
+   "sha256": "5175987a75807758dbd2087581aed34255197af5a6cd3dfd1bdfb71131816e96"
+  },
   "assets/app.6547c45193.css": {
    "bytes": 23062,
    "sha256": "6547c45193915ee362ced7b71e22c4738aebd082a83bcff29fe19c7b596c5e6b"
   },
-  "assets/app.8c18a19d73.js": {
-   "bytes": 32308,
-   "sha256": "8c18a19d73ba8e72223b3c3a40b9ea86408da9df8b1d55cc4b5bfcecc855a5a3"
+  "assets/fonts/inter.45bc714394.woff2": {
+   "bytes": 40432,
+   "sha256": "45bc7143941e5eb0b168b6e8bb2dee17cfbf87fc50301847c13f9c90fcc4ea1f"
   },
-  "assets/fonts/inter.68bc0134d5.woff2": {
-   "bytes": 40400,
-   "sha256": "68bc0134d51c0a849eae334c7fa00d41a354bf98a9ba7592ebf4eca353b2a936"
-  },
-  "assets/fonts/sora.7438f411d5.woff2": {
-   "bytes": 30076,
-   "sha256": "7438f411d5cabae4a991dbab705d40190542c99afc2fbc34982ad93da7eae1bf"
+  "assets/fonts/sora.c0ed78ce88.woff2": {
+   "bytes": 30100,
+   "sha256": "c0ed78ce889089a77d95250223cfe75da03098226e280b0b386aaee777447c19"
   },
   "assets/grain.562b83f7a5.png": {
    "bytes": 73036,
@@ -693,35 +693,35 @@
   },
   "contact/index.html": {
    "bytes": 29223,
-   "sha256": "9b680ad513dbcfad6f5187f02201d7343936b153c7deb06eddc7507e71ee3282"
+   "sha256": "0052a1957aa3e57a56323aff6a3cf91d3f4645381c47eeb33b42aa3c1a4a5345"
   },
   "index.html": {
    "bytes": 47751,
-   "sha256": "f7ce7f539e6c8a8d977d085d5011fdfae71be3bc3b284e48ef4fcfe64c79122b"
+   "sha256": "8c1bc6aebca38949f43e74751e779c6eabab7580d1a06da51caf7c10f36c62a3"
   },
   "privacy/index.html": {
    "bytes": 26275,
-   "sha256": "6ae5e2745837260940869f35adae53eacb022ca633e2f3d789cc593af067505f"
+   "sha256": "fa1011dcc5311c1eaf48c93e0da6eed2ff7413a6b62db1b595e9bcaeb002d0f9"
   },
   "products/accord/index.html": {
    "bytes": 34393,
-   "sha256": "1130ddb0b4e6173e418c8560e1f0af79cead487694c7fd7ddabbfaf3619c2044"
+   "sha256": "497062f007078cb87aad67c552815d5c3fd7db251b2c3dea9edb525e8f6719e7"
   },
   "products/connect/index.html": {
    "bytes": 33249,
-   "sha256": "122e51b3388dcb3bda8575b7ae9d21d13b97dff695233906da79bd1d0bc5cbdd"
+   "sha256": "5ae640f0faaf34150e661fce105697263e9720205ac332b891beec5c3cce6296"
   },
   "products/people/index.html": {
    "bytes": 33468,
-   "sha256": "965890196596dc566d5d55064373cfd959ba18d850682ece2524db7b8da2066b"
+   "sha256": "8b71c5ef7b4e368e83c7306f10b6169bf3b1da9678e247cdf6f78ef16427fa6e"
   },
   "products/procurement/index.html": {
    "bytes": 33579,
-   "sha256": "724f268a559a989ea4eb890348622d9083f07f525927e16165c1565f653bdd54"
+   "sha256": "79d2c66cfb1855644e7da415599d828a1682cdb4fb2a91c0207599564adfe186"
   },
   "products/trade/index.html": {
    "bytes": 32899,
-   "sha256": "b0d9428c0890220c0dd9e954ddd401b3fb88db46d476a8bbe6f6f56e0ebeafd2"
+   "sha256": "c2e03785a9f83c915f84c23b9b6fee155c9411b49ff0f9e929b2c373bc393847"
   },
   "robots.txt": {
    "bytes": 26,

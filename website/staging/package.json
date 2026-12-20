@@ -1,0 +1,6 @@
+{
+  "name": "cardinal-staging-tests",
+  "private": true,
+  "description": "Test dependencies for tests/check.js (pinned to the versions the recorded run used). The build itself needs only Python.",
+  "devDependencies": { "playwright": "1.63.0", "axe-core": "4.14.1" }
+}

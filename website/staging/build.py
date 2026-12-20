@@ -9,6 +9,8 @@ Every page is an independent, complete HTML file (clean URLs: folder/index.html)
 docs/proposed/CRD-WEB-002_Website_Copy.md by src/parse_copy.py (asserted below, and recorded with its sha256 in dist/build-manifest.json).
 Declared non-approved text is only in src/proto.json. The page pieces are the functions in src/components.py. The output is deterministic."""
 import os, sys, json, io, re, hashlib, shutil, platform
+if os.environ.get('PYTHONHASHSEED') != '0':   # font subsetting iterates sets: a fixed hash seed makes the output byte-for-byte repeatable
+    os.environ['PYTHONHASHSEED'] = '0'; os.execv(sys.executable, [sys.executable] + sys.argv)
 from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -115,7 +117,7 @@ ARIAL_AVG = 0.4895
 def font_file(fam):
     fn, axes, _ = FONT_SPEC[fam]; path = os.path.join(FONTS, fn)
     def make():
-        f = TTFont(path)
+        f = TTFont(path, recalcTimestamp=False)   # without this the saved font carries the build time and the bytes change on every run
         o = subset.Options(); o.flavor = 'woff2'; o.layout_features = ['kern', 'liga', 'calt', 'ccmp', 'locl', 'mark', 'mkmk', 'tnum', 'ss01']; o.notdef_outline = True
         s = subset.Subsetter(o); s.populate(unicodes=UNI); s.subset(f)
         f = instancer.instantiateVariableFont(f, axes)
@@ -231,7 +233,8 @@ def head(route, A):
 
 def page(route, A, view):
     skip = f'<a class="skip" href="#main" data-proposed>{E(PROTO["skip"])}</a>'
-    conf = {'keys': KEYS, 'names': NAME, 'topics': TOPIC, 'contact': K, 'proto': PROTO, 'mode': MODE, 'site': SITE_URL, 'endpoint': ENDPOINT, 'grain': A['grain'],
+    Kc = K if MODE == 'staging' else {**K, 'states': {k: v for k, v in K['states'].items() if k != 'prototype'}}   # production carries no demonstration text at all
+    conf = {'keys': KEYS, 'names': NAME, 'topics': TOPIC, 'contact': Kc, 'proto': PROTO, 'mode': MODE, 'site': SITE_URL, 'endpoint': ENDPOINT, 'grain': A['grain'],
             'routes': {r: {'title': v['title'], 'description': v['description'], 'path': v['path']} for r, v in ROUTES.items()}}
     cj = json.dumps(conf, separators=(',', ':'), ensure_ascii=False).replace('</', '<\\/')
     body = (f'<body data-route="{route}">\n{skip}\n{X.header(ctx, route in LIGHT_FIRST)}\n<main id="main" tabindex="-1">\n{view}\n</main>\n{X.footer(ctx)}\n<div class="grain" aria-hidden="true"></div>\n<div class="vt" aria-hidden="true"></div>\n'

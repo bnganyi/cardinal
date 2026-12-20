@@ -6,10 +6,10 @@ exports.ROOT = ROOT; exports.REPO = path.resolve(ROOT, '..', '..');
 exports.BASE = 'http://127.0.0.1:4173';   // set by the check before any page opens
 exports.ARGS = ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 exports.KEYS = ['people', 'accord', 'connect', 'trade', 'procurement'];
-exports.ROUTES = ['', 'products/people', 'products/accord', 'products/connect', 'products/trade', 'products/procurement', 'contact', 'privacy', 'nowhere'];
+exports.ROUTES = ['', 'products/people/', 'products/accord/', 'products/connect/', 'products/trade/', 'products/procurement/', 'contact/', 'privacy/', 'nowhere/'];
 exports.launch = () => chromium.launch({ args: exports.ARGS });
-exports.open = async (b, { w = 1440, h = 900, path: rp = '', rm = false, qs = '', wait = 1800, touch = false, base } = {}) => {
-  const ctx = await b.newContext({ viewport: { width: w, height: h }, reducedMotion: rm ? 'reduce' : 'no-preference', hasTouch: touch, isMobile: touch });
+exports.open = async (b, { w = 1440, h = 900, path: rp = '', rm = false, qs = '', wait = 1800, touch = false, base, js = true } = {}) => {
+  const ctx = await b.newContext({ javaScriptEnabled: js, viewport: { width: w, height: h }, reducedMotion: rm ? 'reduce' : 'no-preference', hasTouch: touch, isMobile: touch });
   const p = await ctx.newPage(); p.errs = []; p.on('pageerror', e => p.errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
   let url = (base || exports.BASE) + '/' + rp; if (qs) url += (url.includes('?') ? '&' : '?') + qs.replace(/^\?/, ''); p.resp = await p.goto(url); await p.waitForTimeout(wait); p.ctx = ctx; return p;
 };
@@ -33,7 +33,7 @@ exports.corpus = () => {
   names.forEach(n => lines.push('Cardinal ' + n));
   return lines.join(' | ');
 };
-exports.proto = () => { const P = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'proto.json'), 'utf8')); return [...Object.values(P.fieldErrors), ...P.privacyPlaceholders, P.notFound.heading, P.notFound.link, 'Skip to content', 'Cardinal', '.']; };
+exports.proto = () => { const P = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'proto.json'), 'utf8')); return [...Object.values(P.fieldErrors), ...P.privacyPlaceholders, P.notFound.heading, P.notFound.link, 'Skip to content', 'Cardinal', '.', P.noJsFormNote]; };
 exports.visibleText = page => page.evaluate(() => {
   const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (w.nextNode()) {

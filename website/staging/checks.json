@@ -1,0 +1,2307 @@
+[
+ {
+  "name": "manifest records the copy source version and its sha256",
+  "ok": true,
+  "detail": "v0.5 · 17 December 2026 · Founder-approved five-product development baseline df6220aaf704"
+ },
+ {
+  "name": "manifest lists every file with a hash; mode staging",
+  "ok": true,
+  "detail": "181 files"
+ },
+ {
+  "name": "every file in dist/ is in the manifest (except the manifest)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "page file exists and is a complete document /",
+  "ok": true,
+  "detail": "index.html"
+ },
+ {
+  "name": "title and description exactly as the reference /",
+  "ok": true,
+  "detail": "Cardinal · Run with confidence."
+ },
+ {
+  "name": "canonical from SITE_URL /",
+  "ok": true,
+  "detail": "https://staging.example.invalid/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 /",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document products/people/",
+  "ok": true,
+  "detail": "products/people/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference products/people/",
+  "ok": true,
+  "detail": "Cardinal People · Workforce management and payroll"
+ },
+ {
+  "name": "canonical from SITE_URL products/people/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/products/people/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 products/people/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document products/accord/",
+  "ok": true,
+  "detail": "products/accord/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference products/accord/",
+  "ok": true,
+  "detail": "Cardinal Accord · Financial services software"
+ },
+ {
+  "name": "canonical from SITE_URL products/accord/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/products/accord/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 products/accord/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document products/connect/",
+  "ok": true,
+  "detail": "products/connect/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference products/connect/",
+  "ok": true,
+  "detail": "Cardinal Connect · Payments hub"
+ },
+ {
+  "name": "canonical from SITE_URL products/connect/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/products/connect/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 products/connect/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document products/trade/",
+  "ok": true,
+  "detail": "products/trade/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference products/trade/",
+  "ok": true,
+  "detail": "Cardinal Trade · Commerce and distribution management"
+ },
+ {
+  "name": "canonical from SITE_URL products/trade/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/products/trade/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 products/trade/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document products/procurement/",
+  "ok": true,
+  "detail": "products/procurement/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference products/procurement/",
+  "ok": true,
+  "detail": "Cardinal Procurement · Enterprise procurement and contracting"
+ },
+ {
+  "name": "canonical from SITE_URL products/procurement/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/products/procurement/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 products/procurement/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document contact/",
+  "ok": true,
+  "detail": "contact/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference contact/",
+  "ok": true,
+  "detail": "Talk to Cardinal · Cardinal"
+ },
+ {
+  "name": "canonical from SITE_URL contact/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/contact/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 contact/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document privacy/",
+  "ok": true,
+  "detail": "privacy/index.html"
+ },
+ {
+  "name": "title and description exactly as the reference privacy/",
+  "ok": true,
+  "detail": "How we use your information · Cardinal"
+ },
+ {
+  "name": "canonical from SITE_URL privacy/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/privacy/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "open graph and twitter tags; og:image exists at 1200x630 privacy/",
+  "ok": true,
+  "detail": " 1200x630"
+ },
+ {
+  "name": "page file exists and is a complete document nowhere/",
+  "ok": true,
+  "detail": "404.html"
+ },
+ {
+  "name": "title and description exactly as the reference nowhere/",
+  "ok": true,
+  "detail": "Page not found · Cardinal"
+ },
+ {
+  "name": "canonical from SITE_URL nowhere/",
+  "ok": true,
+  "detail": "https://staging.example.invalid/"
+ },
+ {
+  "name": "noindex,nofollow meta (staging) nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "unique titles and descriptions",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "staging: robots.txt disallows all and has no Sitemap line",
+  "ok": true,
+  "detail": "\"User-agent: *\\nDisallow: /\\n\""
+ },
+ {
+  "name": "staging: _headers sets X-Robots-Tag noindex; hashed assets immutable; HTML no-cache",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sitemap.xml lists the eight pages",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "every internal link and asset resolves to a file in dist/",
+  "ok": true,
+  "detail": "413 references"
+ },
+ {
+  "name": "no third-party or external references, no analytics",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "production: pages are indexable (no noindex), canonical from SITE_URL",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "production: robots.txt allows all with a Sitemap line",
+  "ok": true,
+  "detail": "\"User-agent: *\\nAllow: /\\n\\nSitemap: https://www.example.com/sitemap.xml\\n\""
+ },
+ {
+  "name": "production: no demonstration notice, form posts to the endpoint without script",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "production: 404 page stays noindex",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "production build refuses to run without an endpoint (never a simulator)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first load critical (HTML+CSS+JS+fonts+first plate) <= 350 KB, 390px /",
+  "ok": true,
+  "detail": "109 KB over the network (compressed)"
+ },
+ {
+  "name": "first view data <= 700 KB, 390px /",
+  "ok": true,
+  "detail": "208 KB in all, 8 requests; JS 10 KB"
+ },
+ {
+  "name": "plates load by need: 390px / fetches only its first plate(s) before scrolling",
+  "ok": true,
+  "detail": "hero-a-m-640.5b1cfc4a0d.avif hero-b-m-640.da7e3ff626.webp"
+ },
+ {
+  "name": "plate format and width fit the screen, 390px /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no failed requests and none to another origin, 390px /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first load critical (HTML+CSS+JS+fonts+first plate) <= 350 KB, 390px /products/accord/",
+  "ok": true,
+  "detail": "93 KB over the network (compressed)"
+ },
+ {
+  "name": "first view data <= 700 KB, 390px /products/accord/",
+  "ok": true,
+  "detail": "207 KB in all, 8 requests; JS 10 KB"
+ },
+ {
+  "name": "plates load by need: 390px /products/accord/ fetches only its first plate(s) before scrolling",
+  "ok": true,
+  "detail": "accord-m-640.447dd902dd.avif accord-branch-m-420.a7a19360f8.avif"
+ },
+ {
+  "name": "plate format and width fit the screen, 390px /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no failed requests and none to another origin, 390px /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first load critical (HTML+CSS+JS+fonts+first plate) <= 350 KB, 1440px /",
+  "ok": true,
+  "detail": "133 KB over the network (compressed)"
+ },
+ {
+  "name": "first view data <= 700 KB, 1440px /",
+  "ok": true,
+  "detail": "283 KB in all, 8 requests; JS 10 KB"
+ },
+ {
+  "name": "plates load by need: 1440px / fetches only its first plate(s) before scrolling",
+  "ok": true,
+  "detail": "hero-a-d-1920.b100b21359.avif hero-b-d-1920.1571054ff3.webp"
+ },
+ {
+  "name": "plate format and width fit the screen, 1440px /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no failed requests and none to another origin, 1440px /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first load critical (HTML+CSS+JS+fonts+first plate) <= 350 KB, 1440px /products/accord/",
+  "ok": true,
+  "detail": "93 KB over the network (compressed)"
+ },
+ {
+  "name": "first view data <= 700 KB, 1440px /products/accord/",
+  "ok": true,
+  "detail": "282 KB in all, 8 requests; JS 10 KB"
+ },
+ {
+  "name": "plates load by need: 1440px /products/accord/ fetches only its first plate(s) before scrolling",
+  "ok": true,
+  "detail": "accord-d-1920.fce130bb4f.avif accord-branch-d-1440.a8f90305bd.avif"
+ },
+ {
+  "name": "plate format and width fit the screen, 1440px /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no failed requests and none to another origin, 1440px /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /",
+  "ok": true,
+  "detail": "74 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /: all approved copy present",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "JS off desktop /: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "7 images"
+ },
+ {
+  "name": "JS off desktop /: nav and the five product names are real links",
+  "ok": true,
+  "detail": "{\"hdr\":[\"/#products\",\"/#company\",\"/contact/\"],\"cards\":[\"/products/people/\",\"/products/accord/\",\"/products/connect/\",\"/products/trade/\",\"/products/procurement/\"],\"jump\":5}"
+ },
+ {
+  "name": "JS off desktop /: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/people/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /products/people/",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /products/people/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off desktop /products/people/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /products/people/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/people/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off desktop /products/people/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/accord/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /products/accord/",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /products/accord/: all approved copy present",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "JS off desktop /products/accord/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /products/accord/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/accord/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off desktop /products/accord/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/connect/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /products/connect/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /products/connect/: all approved copy present",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "JS off desktop /products/connect/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /products/connect/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/connect/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off desktop /products/connect/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/trade/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /products/trade/",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /products/trade/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off desktop /products/trade/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /products/trade/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/trade/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off desktop /products/trade/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/procurement/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /products/procurement/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /products/procurement/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off desktop /products/procurement/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /products/procurement/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /products/procurement/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off desktop /products/procurement/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /contact/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /contact/",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /contact/: all approved copy present",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "JS off desktop /contact/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /contact/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /contact/: a real labelled form; with no endpoint the button is off and a declared note says why",
+  "ok": true,
+  "detail": "{\"form\":true,\"labels\":true,\"dis\":true,\"note\":true}"
+ },
+ {
+  "name": "JS off desktop /contact/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /privacy/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off desktop /privacy/",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /privacy/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /privacy/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /privacy/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /nowhere/: HTTP status",
+  "ok": true,
+  "detail": 404
+ },
+ {
+  "name": "copy fidelity JS off desktop /nowhere/",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off desktop /nowhere/: no horizontal scroll",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "JS off desktop /nowhere/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off desktop /nowhere/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /",
+  "ok": true,
+  "detail": "74 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /: all approved copy present",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "JS off phone /: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "7 images"
+ },
+ {
+  "name": "JS off phone /: nav and the five product names are real links",
+  "ok": true,
+  "detail": "{\"hdr\":[\"/#products\",\"/#company\",\"/contact/\"],\"cards\":[\"/products/people/\",\"/products/accord/\",\"/products/connect/\",\"/products/trade/\",\"/products/procurement/\"],\"jump\":5}"
+ },
+ {
+  "name": "JS off phone /: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/people/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /products/people/",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /products/people/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off phone /products/people/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /products/people/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/people/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off phone /products/people/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/accord/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /products/accord/",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /products/accord/: all approved copy present",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "JS off phone /products/accord/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /products/accord/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/accord/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off phone /products/accord/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/connect/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /products/connect/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /products/connect/: all approved copy present",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "JS off phone /products/connect/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /products/connect/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/connect/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off phone /products/connect/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/trade/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /products/trade/",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /products/trade/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off phone /products/trade/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /products/trade/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/trade/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off phone /products/trade/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/procurement/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /products/procurement/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /products/procurement/: all approved copy present",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "JS off phone /products/procurement/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /products/procurement/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /products/procurement/: every plate is a real image with alt text and loaded",
+  "ok": true,
+  "detail": "2 images"
+ },
+ {
+  "name": "JS off phone /products/procurement/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /contact/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /contact/",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /contact/: all approved copy present",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "JS off phone /contact/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /contact/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /contact/: a real labelled form; with no endpoint the button is off and a declared note says why",
+  "ok": true,
+  "detail": "{\"form\":true,\"labels\":true,\"dis\":true,\"note\":true}"
+ },
+ {
+  "name": "JS off phone /contact/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /privacy/: HTTP status",
+  "ok": true,
+  "detail": 200
+ },
+ {
+  "name": "copy fidelity JS off phone /privacy/",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /privacy/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /privacy/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /privacy/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /nowhere/: HTTP status",
+  "ok": true,
+  "detail": 404
+ },
+ {
+  "name": "copy fidelity JS off phone /nowhere/",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "JS off phone /nowhere/: no horizontal scroll",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "JS off phone /nowhere/: axe (scripts blocked)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JS off phone /nowhere/: no empty form error row visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ids are unique at load",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "ids are unique while a tile is in flight, with two pages in one document",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "the product page tile keeps its glyph (procurement)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "a link click swaps the page without a full reload; URL, title and canonical follow",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /",
+  "ok": true,
+  "detail": "84 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "axe desktop /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /products/people/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /products/people/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /products/people/",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /products/people/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /products/accord/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /products/accord/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /products/accord/",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /products/accord/",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe desktop /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /products/connect/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /products/connect/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /products/connect/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /products/connect/",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe desktop /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /products/trade/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /products/trade/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /products/trade/",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /products/trade/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /products/procurement/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /products/procurement/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /products/procurement/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /products/procurement/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe desktop /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /contact/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /contact/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /contact/",
+  "ok": true,
+  "detail": "21 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present desktop /contact/",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "axe desktop /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /privacy/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /privacy/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /privacy/",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe desktop /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load desktop /nowhere/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll desktop /nowhere/",
+  "ok": true,
+  "detail": "1440/1440"
+ },
+ {
+  "name": "copy fidelity desktop /nowhere/",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe desktop /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error desktop /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors desktop /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /",
+  "ok": true,
+  "detail": "79 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /",
+  "ok": true,
+  "detail": "21 strings"
+ },
+ {
+  "name": "axe phone /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /products/people/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /products/people/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /products/people/",
+  "ok": true,
+  "detail": "29 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /products/people/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /products/accord/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /products/accord/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /products/accord/",
+  "ok": true,
+  "detail": "30 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /products/accord/",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe phone /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /products/connect/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /products/connect/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /products/connect/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /products/connect/",
+  "ok": true,
+  "detail": "15 strings"
+ },
+ {
+  "name": "axe phone /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /products/trade/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /products/trade/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /products/trade/",
+  "ok": true,
+  "detail": "31 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /products/trade/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /products/procurement/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /products/procurement/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /products/procurement/",
+  "ok": true,
+  "detail": "32 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /products/procurement/",
+  "ok": true,
+  "detail": "14 strings"
+ },
+ {
+  "name": "axe phone /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /contact/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /contact/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /contact/",
+  "ok": true,
+  "detail": "21 text nodes, all approved or declared"
+ },
+ {
+  "name": "all approved copy present phone /contact/",
+  "ok": true,
+  "detail": "11 strings"
+ },
+ {
+  "name": "axe phone /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /privacy/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /privacy/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /privacy/",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe phone /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load phone /nowhere/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll phone /nowhere/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "copy fidelity phone /nowhere/",
+  "ok": true,
+  "detail": "10 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe phone /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row visible before an error phone /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no script errors phone /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /products/people/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /products/people/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /products/people/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /products/accord/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /products/accord/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /products/accord/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /products/connect/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /products/connect/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /products/connect/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /products/trade/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /products/trade/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /products/trade/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /products/procurement/",
+  "ok": true,
+  "detail": "8 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /products/procurement/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /products/procurement/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /contact/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /contact/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /contact/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /privacy/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /privacy/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /privacy/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no network request except same-origin GETs on load narrow /nowhere/",
+  "ok": true,
+  "detail": "6 requests"
+ },
+ {
+  "name": "no horizontal scroll narrow /nowhere/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "no script errors narrow /nowhere/",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no horizontal scroll 1920 /",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 1920 /products/accord/",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 1920 /contact/",
+  "ok": true,
+  "detail": "1920/1920"
+ },
+ {
+  "name": "no horizontal scroll 2560 /",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no horizontal scroll 2560 /products/accord/",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "no horizontal scroll 2560 /contact/",
+  "ok": true,
+  "detail": "2560/2560"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /products/people/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /products/accord/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /products/connect/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /products/trade/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /products/procurement/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /contact/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /privacy/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 390 /nowhere/",
+  "ok": true,
+  "detail": "390/390"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /products/people/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /products/accord/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /products/connect/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /products/trade/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /products/procurement/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /contact/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /privacy/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "200% text, no horizontal scroll 320 /nowhere/",
+  "ok": true,
+  "detail": "320/320"
+ },
+ {
+  "name": "Contact opens with the product topic preselected and visible",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "the demonstration notice is shown (staging, simulator)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "Back link names the originating product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "no empty form error row before an error",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: focus moves to the error summary",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: inline errors beside the empty fields only",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: exactly the empty fields show an error row",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "missing details: valid entry retained",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "copy fidelity form: missing details",
+  "ok": true,
+  "detail": "26 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: missing details",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "invalid email gets its own message",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "fixing a field hides its error row again (no empty row left visible)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "sending: duplicate submit is disabled",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "copy fidelity form: sending",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: sending",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "confirmed: one simulated record after a double click",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "simulator makes no network request (no POST, nothing but page assets)",
+  "ok": true,
+  "detail": "2 requests after load"
+ },
+ {
+  "name": "confirmed: message names the product",
+  "ok": true,
+  "detail": "We’ve received your enquiry about Cardinal Procurement. Our team will review your message and reply by email.Cardinal Procurement"
+ },
+ {
+  "name": "copy fidelity form: confirmed",
+  "ok": true,
+  "detail": "14 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "confirmed: focus on the confirmation",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state fail: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "Your message wasn’t sent. Your answers are still here. Please try again."
+ },
+ {
+  "name": "copy fidelity form: fail",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: fail",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state uncertain: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "We couldn’t confirm whether your enquiry arrived. Your answers are still here."
+ },
+ {
+  "name": "copy fidelity form: uncertain",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: uncertain",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "uncertain then retry: confirmed with a single record (idempotent)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "state offline: approved message, answers retained, retry available",
+  "ok": true,
+  "detail": "Your message wasn’t sent. Your answers are still here. Please try again."
+ },
+ {
+  "name": "copy fidelity form: offline",
+  "ok": true,
+  "detail": "22 text nodes, all approved or declared"
+ },
+ {
+  "name": "axe form: offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "general version omits \"about [product]\"",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint build: no demonstration notice, because the form really sends",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: confirmed is NOT shown while the request is pending; the button is locked",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: exactly one request for a double click; Idempotency-Key header equals the body key; JSON; no cookies sent",
+  "ok": true,
+  "detail": "1 request(s)"
+ },
+ {
+  "name": "endpoint: confirmed only after the service said accepted:true (201)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: payload carries topic, topicKey, intent, source and an ISO timestamp",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: a 503 after storing shows \"delivery uncertain\", never confirmed; answers kept",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: retry reuses the same idempotency key; the service holds one record; then confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: a 200 that is not {\"accepted\":true} (e.g. a proxy page) is uncertain, not confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: a 4xx refusal shows \"not sent\" with answers kept and retry available",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint: a dropped connection is uncertain, never confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "endpoint build without script: the form posts natively to the endpoint, button enabled",
+  "ok": true,
+  "detail": "{\"m\":\"post\",\"a\":\"http://127.0.0.1:4174/enquiry\",\"dis\":false,\"names\":\"topic,name,email,org,message,website\"}"
+ },
+ {
+  "name": "JS navigation: titles and descriptions follow every route and equal the static pages",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "focus lands on the new page heading after every route change",
+  "ok": true,
+  "detail": "products/people/=H1; products/accord/=H1; products/connect/=H1; products/trade/=H1; products/procurement/=H1; contact/=H1; privacy/=H1"
+ },
+ {
+  "name": "\"Company\" from a product page lands on About Cardinal on Home, heading focused",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"y\":6025,\"top\":0.015625,\"f\":\"H2:About Cardinal\"}"
+ },
+ {
+  "name": "\"Products\" from another page lands on Our products on Home",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"top\":0}"
+ },
+ {
+  "name": "Back restores the product page and its scroll position",
+  "ok": true,
+  "detail": "{\"r\":\"product:trade\",\"y\":700}"
+ },
+ {
+  "name": "Forward returns to Home at Our products",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "unknown address: the server answers 404 and the page shows \"Page not found\"",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "a path without its trailing slash is redirected by the host to the folder",
+  "ok": true,
+  "detail": "http://127.0.0.1:4173/contact/"
+ },
+ {
+  "name": "an internal link to an unknown address is not intercepted (real navigation, real 404)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion: no running animations /",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: no running animations /products/trade/",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: no running animations /contact/",
+  "ok": true,
+  "detail": "0 running"
+ },
+ {
+  "name": "reduced motion: every product card carries its own image",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "reduced motion: product page opens at once",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "first Tab stop is the skip link",
+  "ok": true,
+  "detail": "Skip to content"
+ },
+ {
+  "name": "the skip link moves focus to the main content",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "landmarks and a single visible h1 (home)",
+  "ok": true,
+  "detail": "{\"main\":true,\"nav\":3,\"footer\":true,\"h1\":1}"
+ },
+ {
+  "name": "form is completable and submittable by keyboard alone",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the list jumps to the product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the page opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: the enquiry has procurement selected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: error recovery keeps the entry and shows the summary",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: returns to the same product page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey procurement: Back returns to Home on the same product",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"a\":4}"
+ },
+ {
+  "name": "journey accord: the list jumps to the product",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: the page opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: the enquiry has accord selected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: error recovery keeps the entry and shows the summary",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: confirmed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: returns to the same product page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "journey accord: Back returns to Home on the same product",
+  "ok": true,
+  "detail": "{\"r\":\"home\",\"a\":1}"
+ },
+ {
+  "name": "direct landing on a product page: Ask opens Contact with the product selected and a way back",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "direct landing: Back returns to the product page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "deep link /products/people/",
+  "ok": true,
+  "detail": "Make the investment in your workforce count."
+ },
+ {
+  "name": "deep link /products/accord/",
+  "ok": true,
+  "detail": "From pooled savings to shared financial infrastructure."
+ },
+ {
+  "name": "deep link /products/connect/",
+  "ok": true,
+  "detail": "One place to manage the work behind every payment."
+ },
+ {
+  "name": "deep link /products/trade/",
+  "ok": true,
+  "detail": "Know what you can promise. Deliver what you’ve sold."
+ },
+ {
+  "name": "deep link /products/procurement/",
+  "ok": true,
+  "detail": "Keep the award decision connected to what the supplier delivers."
+ },
+ {
+  "name": "Talk to Cardinal opens Contact with General enquiry",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening: nothing is inert at 250 ms (pointer events on)",
+  "ok": true,
+  "detail": "{\"pe\":\"auto,auto,auto\"}"
+ },
+ {
+  "name": "opening: \"Explore products\" works at ~300 ms",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "opening: header navigation works from the keyboard at ~300 ms",
+  "ok": true,
+  "detail": "contact"
+ }
+]

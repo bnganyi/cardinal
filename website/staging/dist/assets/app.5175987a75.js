@@ -337,7 +337,7 @@
   function openContact(r, st) {
     if (!(st && FS.draft)) resetForm();
     form.elements.topic.value = r.topic || 'general';
-    var href = r.from ? '/products/' + r.from : '/', txt = r.from ? NAMES[r.from] : 'Cardinal';
+    var href = r.from ? '/products/' + r.from + '/' : '/', txt = r.from ? NAMES[r.from] : 'Cardinal';
     [$('#backlink'), $('#backlink2')].forEach(function (b) { b.setAttribute('href', href); $('span', b).textContent = txt; b.setAttribute('aria-label', 'Back to ' + txt); });
     FS.draft = true;
   }
