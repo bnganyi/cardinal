@@ -6,6 +6,8 @@
 
 **Owner relay.** "Read #31 at docs/handoffs/20261220/Cardinal_Handoff_To_Strategy_Website_Private_Staging_Build.md on branch claude/confident-pascal-8v1gga of bnganyi/cardinal (no default branch; use that branch). Answer sections 5 and 6."
 
+**Commit.** `f8a7287` (the staging build itself is in the two commits before it).
+
 **Where.** `bnganyi/cardinal`, branch `claude/confident-pascal-8v1gga`. Folder: [`website/staging/`](../../../website/staging/README.md). Build output: `website/staging/dist/` (committed so it can be reviewed). Reference for appearance and motion: `website/design/site/` (unchanged).
 
 **Roles.** The founder asked that the Code role (#29) be handled in the same session as Design. There is no separate Code session. Where a decision needs Strategy, it is listed in section 5; where it needs the founder, section 6.
