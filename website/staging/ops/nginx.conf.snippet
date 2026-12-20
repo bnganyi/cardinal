@@ -1,0 +1,35 @@
+# Cardinal staging: nginx server block fragment. Root is the contents of dist/. Not tested against a live nginx in this lab (nginx is not installed here);
+# the same rules are implemented and tested in tests/server.js.
+server {
+    listen 80;
+    server_name staging.example.invalid;          # placeholder
+    root /var/www/cardinal-staging;                # the contents of website/staging/dist
+    index index.html;
+
+    # private staging: never indexed (the pages also carry <meta name="robots" content="noindex, nofollow">)
+    add_header X-Robots-Tag "noindex, nofollow" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    gzip on; gzip_vary on; gzip_types text/css application/javascript application/json image/svg+xml;   # brotli is better where the module exists
+
+    # nginx drops server-level add_header lines in a location that sets its own, so each location below repeats them.
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        add_header X-Robots-Tag "noindex, nofollow" always;
+        add_header X-Content-Type-Options "nosniff" always;
+        try_files $uri =404;
+    }
+
+    # the known routes are answered by the one HTML shell (HTTP 200); the app reads the path
+    location = / { add_header Cache-Control "no-cache"; add_header X-Robots-Tag "noindex, nofollow" always; try_files /index.html =404; }
+    location ~ ^/(products/(people|accord|connect|trade|procurement)|contact|privacy)/?$ {
+        add_header Cache-Control "no-cache"; add_header X-Robots-Tag "noindex, nofollow" always;
+        try_files /index.html =404;
+    }
+
+    # everything else is a real 404 that shows the "Page not found" view
+    error_page 404 /404.html;
+    location = /404.html { internal; add_header Cache-Control "no-cache"; add_header X-Robots-Tag "noindex, nofollow" always; }
+    location / { try_files $uri =404; }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://staging.example.invalid/</loc></url>
+  <url><loc>https://staging.example.invalid/products/people/</loc></url>
+  <url><loc>https://staging.example.invalid/products/accord/</loc></url>
+  <url><loc>https://staging.example.invalid/products/connect/</loc></url>
+  <url><loc>https://staging.example.invalid/products/trade/</loc></url>
+  <url><loc>https://staging.example.invalid/products/procurement/</loc></url>
+  <url><loc>https://staging.example.invalid/contact/</loc></url>
+  <url><loc>https://staging.example.invalid/privacy/</loc></url>
+</urlset>

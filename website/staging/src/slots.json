@@ -1,0 +1,285 @@
+{
+ "hero-a": {
+  "scene": "city",
+  "o": {
+   "split": true
+  },
+  "fd": [
+   0.55,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "dusk",
+  "alt": "A city skyline at dusk, reflected in a wet plaza, with a tower crane against the evening sky"
+ },
+ "hero-b": {
+  "scene": "facade",
+  "o": {
+   "seed": 3
+  },
+  "fd": [
+   0.45,
+   0.5
+  ],
+  "fm": [
+   0.45,
+   0.5
+  ],
+  "tone": "morning",
+  "alt": "Looking up the glass and concrete facade of an office tower in morning light"
+ },
+ "people": {
+  "scene": "office",
+  "o": {},
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "morning",
+  "alt": "A bright office with a wall of windows and two people standing in the light"
+ },
+ "accord": {
+  "scene": "plot",
+  "o": {},
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.55,
+   0.5
+  ],
+  "tone": "golden hour",
+  "alt": "A plot of land at golden hour marked out with string lines and flags, with a small group standing at its edge"
+ },
+ "connect": {
+  "scene": "interchange",
+  "o": {},
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "dusk",
+  "alt": "An elevated road interchange at dusk with long streaks of vehicle light"
+ },
+ "trade": {
+  "scene": "hall",
+  "o": {},
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "alt": "A long covered warehouse aisle between racking, with daylight from the roof"
+ },
+ "procurement": {
+  "scene": "facade",
+  "o": {
+   "mode": "green",
+   "seed": 9
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "alt": "A building facade with planted terraces in daylight"
+ },
+ "about": {
+  "scene": "city",
+  "o": {
+   "mode": "morning",
+   "seed": 12
+  },
+  "fd": [
+   0.5,
+   0.62
+  ],
+  "fm": [
+   0.5,
+   0.4
+  ],
+  "tone": "morning mist",
+  "alt": "A city skyline in morning mist with a tower crane"
+ },
+ "accord-hero": {
+  "scene": "plot",
+  "o": {},
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.55,
+   0.5
+  ],
+  "tone": "golden hour",
+  "alt": "A plot of land at golden hour marked out with string lines and flags, with a small group standing at its edge",
+  "same": "accord"
+ },
+ "accord-branch": {
+  "scene": "office",
+  "o": {
+   "mode": "dusk",
+   "seed": 8
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "dusk",
+  "alt": "An office at dusk with the lamps on"
+ },
+ "people-hero": {
+  "scene": "office",
+  "same": "people",
+  "alt": "A bright office with a wall of windows and two people standing in the light",
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "morning",
+  "o": {}
+ },
+ "connect-hero": {
+  "same": "connect",
+  "scene": "interchange",
+  "alt": "An elevated road interchange at dusk with long streaks of vehicle light",
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "dusk",
+  "o": {}
+ },
+ "trade-hero": {
+  "same": "trade",
+  "scene": "hall",
+  "alt": "A long covered warehouse aisle between racking, with daylight from the roof",
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "o": {}
+ },
+ "procurement-hero": {
+  "same": "procurement",
+  "scene": "facade",
+  "alt": "A building facade with planted terraces in daylight",
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "o": {
+   "mode": "green",
+   "seed": 9
+  }
+ },
+ "people-2": {
+  "scene": "office",
+  "o": {
+   "mode": "dusk",
+   "seed": 5
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "dusk",
+  "alt": "An office floor at dusk with the lights coming on"
+ },
+ "connect-2": {
+  "scene": "facade",
+  "o": {
+   "seed": 17
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "morning",
+  "alt": "The glass facade of an office building in early light"
+ },
+ "trade-2": {
+  "scene": "hall",
+  "o": {
+   "seed": 7
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "alt": "A warehouse aisle lined with racking and stock"
+ },
+ "procurement-2": {
+  "scene": "facade",
+  "o": {
+   "mode": "green",
+   "seed": 21
+  },
+  "fd": [
+   0.5,
+   0.5
+  ],
+  "fm": [
+   0.5,
+   0.5
+  ],
+  "tone": "daylight",
+  "alt": "A green-toned building facade in daylight"
+ }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="rm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<title>How we use your information · Cardinal</title>
+<meta name="description" content="How we use your information.">
+<link rel="canonical" href="https://staging.example.invalid/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cardinal">
+<meta property="og:title" content="How we use your information · Cardinal">
+<meta property="og:description" content="How we use your information.">
+<meta property="og:url" content="https://staging.example.invalid/privacy/">
+<meta property="og:image" content="https://staging.example.invalid/assets/og/about.1716e1a76b.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A city skyline in morning mist with a tower crane">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How we use your information · Cardinal">
+<meta name="twitter:description" content="How we use your information.">
+<meta name="twitter:image" content="https://staging.example.invalid/assets/og/about.1716e1a76b.jpg">
+<meta name="twitter:image:alt" content="A city skyline in morning mist with a tower crane">
+<link rel="icon" href="data:,">
+<link rel="preload" href="/assets/fonts/sora.7438f411d5.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.68bc0134d5.woff2" as="font" type="font/woff2" crossorigin>
+<script>!function(r){var c='js';if(matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]rm=1/.test(location.search))c+=' rm';r.className=c}(document.documentElement)</script>
+<style>@font-face{font-family:'Sora';font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fonts/sora.7438f411d5.woff2) format('woff2')}
+@font-face{font-family:'Sora Fallback';src:local('Arial'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:84.77%;ascent-override:114.42%;descent-override:34.21%;line-gap-override:0%}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/inter.68bc0134d5.woff2) format('woff2')}
+@font-face{font-family:'Inter Fallback';src:local('Arial'),local('Helvetica Neue'),local('Liberation Sans');size-adjust:91.27%;ascent-override:106.14%;descent-override:26.43%;line-gap-override:0%}
+/* Cardinal identity tokens 1.0.0. Generated from palette/cardinal-palette.json. */
+:root {
+  /* corporate identity */
+  --cardinal-midnight-navy: #0B1628;
+  --cardinal-signature-crimson: #B51232;
+  --cardinal-crimson-on-midnight: #BE2E4B;
+  --cardinal-crimson-on-midnight-small: #CD5E74;
+  --cardinal-mist: #F3F6FA;
+  --cardinal-white: #FFFFFF;
+  /* product accents: on light surfaces, then lifted for Midnight */
+  --cardinal-people: #0B7285;
+  --cardinal-people-on-midnight: #3C8E9D;
+  --cardinal-accord: #8E2B70;
+  --cardinal-accord-on-midnight: #B26F9E;
+  --cardinal-connect: #4F3FC9;
+  --cardinal-connect-on-midnight: #8075D8;
+  --cardinal-trade: #8B6A00;
+  --cardinal-trade-on-midnight: #997C1F;
+  --cardinal-procurement: #3C7A2A;
+  --cardinal-procurement-on-midnight: #5B8F4C;
+  /* operational status: icon, background, text */
+  --status-error: #D92D20;
+  --status-error-bg: #FEF3F2;
+  --status-error-text: #B42318;
+  --status-warning: #DC6803;
+  --status-warning-bg: #FFFAEB;
+  --status-warning-text: #93370D;
+  --status-success: #079455;
+  --status-success-bg: #ECFDF3;
+  --status-success-text: #067647;
+  --status-info: #1570EF;
+  --status-info-bg: #EFF8FF;
+  --status-info-text: #175CD3;
+  /* supporting neutrals (provisional) */
+  --cardinal-muted-text: #475467;
+  --cardinal-hairline: #D0D5DD;
+}
+
+/* Cardinal · refined Direction B.
+   Motion language: calm and long, no bounce, nothing flashes. Durations and easings are tokens, used everywhere.
+     --e-out  decelerating arrival (things settle)      --e-io  symmetrical, for dissolves and wipes      --e-soft  very gentle, for light and exposure
+     --d1 .45s  micro (hover, focus)   --d2 .9s  reveal   --d3 1.4s  transition   --d4 2.2s  dissolve   --d5 3s  exposure */
+:root{--mid:#0B1628;--mist:#F3F6FA;--crim:#B51232;--crimL:#BE2E4B;--ink:#0B1628;--mut:#3b4757;
+--e-out:cubic-bezier(.16,.84,.24,1);--e-io:cubic-bezier(.7,0,.2,1);--e-soft:cubic-bezier(.4,0,.2,1);
+--d1:.45s;--d2:.9s;--d3:1.4s;--d4:2.2s;--d5:3s;
+--pad:clamp(20px,5vw,76px);--hh:76px;--cwmax:1380px;--cx:max(var(--pad),calc((100vw - var(--cwmax))/2 + var(--pad)));
+--sx:1;--acc:#B26F9E;--acc-l:#B26F9E}
+@property --acc-l{syntax:'<color>';inherits:true;initial-value:#B26F9E}
+@property --m{syntax:'<percentage>';inherits:false;initial-value:0%}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:0}
+body{font:400 1rem/1.55 Inter,"Inter Fallback",system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--mid);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+svg{display:block}
+img{display:block}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:#fff;color:var(--mid);padding:.7em 1.1em;border-radius:8px;font:600 .95rem Sora,"Sora Fallback",sans-serif;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+[data-theme=light] :focus-visible,.btn--dark:focus-visible,.hdr.is-light :focus-visible{outline-color:var(--mid)}
+.wrap{width:100%;max-width:var(--cwmax);margin:0 auto;padding:0 var(--pad)}
+.view[hidden]{display:none}
+.view>section{position:relative;z-index:1}
+.view>.hero{position:sticky;top:0;z-index:0}
+.plain{cursor:default}
+/* ---------- header ---------- */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:100;height:var(--hh);display:flex;align-items:center;justify-content:space-between;padding:0 var(--cx);color:#fff;transition:background var(--d2) var(--e-soft),color var(--d2) var(--e-soft),box-shadow var(--d2)}
+.hdr::before{content:"";position:absolute;inset:0 0 -26px 0;background:linear-gradient(to bottom,rgba(11,22,40,.88) 0,rgba(11,22,40,.74) 58%,rgba(11,22,40,0));pointer-events:none;transition:opacity var(--d2)}
+.hdr>*{position:relative}
+.js .hdr{animation:hin .7s var(--e-soft) both}
+@keyframes hin{from{opacity:0}to{opacity:1}}
+.hdr.is-light{background:rgba(243,246,250,.97);color:var(--ink);box-shadow:0 1px 0 rgba(11,22,40,.1)}
+.hdr.is-light::before{opacity:0}
+.brand{display:block;line-height:0;border-radius:4px}
+.brand .wm{height:clamp(15px,1.55vw,20px);width:auto}
+.hdr .wm--light{display:none}.hdr.is-light .wm--light{display:block}.hdr.is-light .wm--dark{display:none}
+.hdr nav{display:flex;gap:clamp(14px,2.6vw,44px)}
+.hdr nav a,.hdr nav .plain{font:500 clamp(.8rem,1.1vw,.95rem) Inter,"Inter Fallback",sans-serif;text-decoration:none;letter-spacing:.01em;padding:.6em .1em;position:relative}
+.hdr nav .plain{color:rgba(255,255,255,.74)}
+.hdr.is-light nav .plain{color:#4a5667}
+.hdr nav a::after{content:"";position:absolute;left:0;right:0;bottom:.3em;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform var(--d2) var(--e-out)}
+.hdr nav a:hover::after{transform:scaleX(1)}
+/* ---------- action and plain-text action ---------- */
+.btn{display:inline-flex;align-items:center;gap:.7em;font:600 .98rem/1 Sora,"Sora Fallback",sans-serif;padding:1.05em 1.55em;border-radius:999px;text-decoration:none;position:relative;transition:transform var(--d2) var(--e-out),box-shadow var(--d2),background .3s}
+.btn .arr{width:1.15em;height:1.15em;transition:transform var(--d2) var(--e-out)}
+.btn:hover .arr{transform:translateX(5px)}
+.btn--light{background:#fff;color:var(--mid)}
+.btn--light .arr{color:var(--crim)}
+.btn--light:hover{box-shadow:0 10px 40px -8px rgba(255,214,160,.5);transform:translateY(-2px)}
+.plain--on-dark,.plain--on-light{display:inline-block;font:500 1.02rem/1.2 Sora,"Sora Fallback",sans-serif;letter-spacing:.005em;padding-top:.95em;border-top:1px solid rgba(255,255,255,.34);color:rgba(255,255,255,.88);min-width:11.5em}
+.plain--on-light{border-top-color:rgba(11,22,40,.3);color:var(--mut)}
+/* ---------- image slots (plates are baked to WebP at build time and mounted as images) ---------- */
+.slot{position:absolute;inset:0;overflow:hidden;background:#0a1224;margin:0}
+.slot__media{position:absolute;inset:0;opacity:0;transition:opacity var(--d4) var(--e-soft)}
+.slot.is-ready .slot__media{opacity:1}
+.slot__media{--fx:var(--fxd,50%);--fy:var(--fyd,50%)}
+@media(max-width:760px){.slot__media{--fx:var(--fxm,50%);--fy:var(--fym,50%)}}
+html:not(.js) .slot__media{opacity:1}
+html:not(.js) .hdr{position:absolute}
+.js:not(.rm) .pcard .slot--stage,.slot--stage.defer{display:none}
+.slot img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%)}
+.slot--stage img,.slot--band img,.slot--cu img{inset:0;width:100%;height:100%}
+/* ---------- grain ---------- */
+.grain{position:fixed;left:-50%;top:-50%;width:200%;height:200%;z-index:90;pointer-events:none;opacity:.05;background-size:160px 160px;animation:grain .9s steps(6) infinite}
+@keyframes grain{0%{transform:translate3d(0,0,0)}20%{transform:translate3d(-4%,3%,0)}40%{transform:translate3d(3%,-5%,0)}60%{transform:translate3d(-5%,-2%,0)}80%{transform:translate3d(4%,4%,0)}100%{transform:translate3d(0,0,0)}}
+/* ---------- hero: the page lowers behind a curtain as the first section rises over it ---------- */
+.hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:flex-end;color:#fff;background:var(--mid);overflow:hidden;isolation:isolate}
+.hero__plates{position:absolute;inset:0;z-index:-3;transform:translate3d(var(--px,0px),calc(var(--hp,0)*-7svh),0) scale(calc(1.02 + var(--hp,0)*.07));will-change:transform}
+.hero__exp{position:absolute;inset:0}
+.js .hero__exp{filter:brightness(.14);transform:scale(1.1)}
+.js .hero.is-in .hero__exp{filter:brightness(1);transform:scale(1);transition:filter var(--d5) var(--e-soft) .15s,transform 4.2s var(--e-out)}
+.js .hero.is-lit .hero__exp{filter:none}
+.hero .slot--hero{opacity:0;transition:opacity 2.6s var(--e-soft)}
+.hero .slot--hero.is-on{opacity:1}
+.hero .slot--hero.is-on .slot__media{animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.08) translate3d(-1.1%,-.7%,0)}}
+.hero__leak{position:absolute;inset:0;z-index:-2;pointer-events:none;mix-blend-mode:screen;opacity:0;background:radial-gradient(60% 70% at 70% 60%,rgba(255,190,120,.5),rgba(255,120,110,.16) 45%,rgba(255,120,110,0) 70%),linear-gradient(100deg,rgba(255,200,140,0) 30%,rgba(255,210,160,.34) 50%,rgba(255,200,140,0) 70%);animation:leak 16s ease-in-out infinite}
+@keyframes leak{0%,100%{opacity:.04;transform:translateX(-5%)}50%{opacity:.2;transform:translateX(6%)}}
+.hero__scrim{position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(ellipse 820px 86% at calc(var(--cx) + 380px) 66%,rgba(7,13,25,.82),rgba(7,13,25,.7) 46%,rgba(7,13,25,.3) 78%,rgba(7,13,25,0) 100%),
+  linear-gradient(0deg,rgba(7,13,25,.8) 0,rgba(7,13,25,.5) 28%,rgba(7,13,25,0) 60%),
+  linear-gradient(90deg,rgba(7,13,25,.4) 0,rgba(7,13,25,0) 40%)}
+.hero__dim{position:absolute;inset:0;z-index:-1;background:#070d19;opacity:calc(var(--hp,0)*.6);pointer-events:none}
+.hero__inner{width:100%;max-width:var(--cwmax);margin:0 auto;padding:calc(var(--hh) + 40px) var(--pad) clamp(72px,11vh,132px);transform:translate3d(0,calc(var(--hp,0)*-8svh),0);opacity:calc(1 - var(--hp,0)*1.25)}
+.hero__title{font:300 clamp(2.4rem,11.4vw,8.7rem)/.94 Sora,"Sora Fallback",sans-serif;letter-spacing:-.045em;max-width:9.5em;margin-bottom:clamp(20px,3.2vw,40px)}
+@media(min-width:761px){.hero__title{font-size:clamp(4.6rem,9.2vw,8.7rem)}.hero__title--p{font-size:clamp(3rem,6.2vw,6rem);max-width:12em;line-height:1}}
+.hero__title--p{font-size:clamp(2rem,9vw,3.2rem);line-height:1.02;letter-spacing:-.035em;max-width:13em}
+.hero__title .dot{color:#ff6f8a}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.w>span{display:inline-block}
+.js .hero__title .w>span{transform:translateY(108%)}
+.js .hero.is-in .hero__title .w>span{transform:none;transition:transform 1.05s var(--e-out);transition-delay:calc(var(--i)*55ms + .04s)}
+.hero__lead{font:400 clamp(1.06rem,1.45vw,1.4rem)/1.5 Inter,"Inter Fallback",sans-serif;color:rgba(255,255,255,.9);max-width:35em;margin-bottom:clamp(26px,3.2vw,40px)}
+.js .hero__lead,.js .hero .btn,.js .hero .plain,.js .hero .eyebrow{opacity:0;transform:translateY(16px)}
+.js .hero.is-in .hero__lead,.js .hero.is-in .eyebrow{opacity:1;transform:none;transition:opacity .55s var(--e-soft),transform .8s var(--e-out);transition-delay:.06s}
+.js .hero.is-in .btn,.js .hero.is-in .plain{opacity:1;transform:none;transition:opacity .55s var(--e-soft),transform .8s var(--e-out),box-shadow var(--d2),background .3s;transition-delay:.08s,.08s,0s,0s}
+.js .hero--p.is-in .eyebrow{transition-delay:.1s}
+.hero.fly-wait .eyebrow .pcard__tile{visibility:hidden}
+.eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:clamp(20px,3vw,34px)}
+.eyebrow .pcard__tile{width:52px;height:52px;margin:0}
+.ename{font:600 1.05rem Sora,"Sora Fallback",sans-serif}.ekind{font:400 .95rem Inter,"Inter Fallback",sans-serif;color:rgba(255,255,255,.78)}
+.cue{position:absolute;right:var(--pad);bottom:clamp(36px,6vh,64px);width:1px;height:84px;background:rgba(255,255,255,.2);overflow:hidden}
+.cue i{position:absolute;left:0;top:-30px;width:1px;height:30px;background:linear-gradient(#fff,rgba(255,255,255,0));animation:cue 2.6s var(--e-io) infinite}
+@keyframes cue{0%{transform:translateY(0)}100%{transform:translateY(130px)}}</style>
+<link rel="stylesheet" href="/assets/app.6547c45193.css">
+</head>
+<body data-route="privacy">
+<a class="skip" href="#main" data-proposed>Skip to content</a>
+<header class="hdr is-light" id="hdr"><a class="brand" href="/" aria-label="Cardinal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662.92 73" aria-hidden="true" focusable="false" class="wm wm--dark"><path d="M36.9 74.8Q26.9 74.8 19.85 71.35Q12.8 67.9 8.45 62.25Q4.1 56.6 2.05 50.05Q0 43.5 0 37.4V35.2Q0 28.5 2.1 21.9Q4.2 15.3 8.55 9.9Q12.9 4.5 19.85 1.2Q26.8 -2.1 36.3 -2.1Q46.2 -2.1 53.4 1.4Q60.6 4.9 64.85 11.15Q69.1 17.4 69.9 25.9H57.8Q57 20.3 54.05 16.55Q51.1 12.8 46.55 10.9Q42 9 36.3 9Q30.4 9 25.85 11.1Q21.3 13.2 18.3 16.9Q15.3 20.6 13.75 25.55Q12.2 30.5 12.2 36.4Q12.2 42 13.75 46.95Q15.3 51.9 18.4 55.7Q21.5 59.5 26.15 61.6Q30.8 63.7 36.9 63.7Q45.7 63.7 51.7 59.35Q57.7 55 59 46.9H71.2Q70.2 54.6 66 60.95Q61.8 67.3 54.5 71.05Q47.2 74.8 36.9 74.8Z M188.2 73V-0.5H200.2V73ZM233 73 209.8 40.9H223.4L247.3 73ZM196.3 47.6V37.5H215.3Q219.6 37.5 222.7 35.75Q225.8 34 227.45 30.9Q229.1 27.8 229.1 23.7Q229.1 19.7 227.45 16.6Q225.8 13.5 222.7 11.7Q219.6 9.9 215.3 9.9H196.3V-0.5H213.7Q222.1 -0.5 228.3 2.05Q234.5 4.6 237.9 9.7Q241.3 14.8 241.3 22.8V24.4Q241.3 32.4 237.85 37.5Q234.4 42.6 228.25 45.1Q222.1 47.6 213.7 47.6Z M287.56 73.4V62.3H304.26Q310.36 62.3 315.16 60.35Q319.96 58.4 323.36 54.9Q326.76 51.4 328.51 46.65Q330.26 41.9 330.26 36.4Q330.26 30.5 328.51 25.8Q326.76 21.1 323.36 17.7Q319.96 14.3 315.16 12.45Q310.36 10.6 304.26 10.6H287.56V-0.5H303.26Q313.16 -0.5 320.51 2.5Q327.86 5.5 332.76 10.6Q337.66 15.7 340.06 22.1Q342.46 28.5 342.46 35.3V37.5Q342.46 43.9 340.06 50.35Q337.66 56.8 332.76 61.95Q327.86 67.1 320.51 70.25Q313.16 73.4 303.26 73.4ZM277.56 73.4V-0.5H289.56V73.4Z M376.04 73V0H388.04V73Z M428.01 73V0H447.61L481.51 62.7H484.81L482.81 64.5V0H494.21V73H474.41L440.51 10.3H437.21L439.21 8.5V73Z M522.81 73 L536.39 73 L564.52 0 L550.12 0 Z M578.26 73 L591.84 73 L564.52 0 L550.12 0 Z M620.42 73V0H632.42V73ZM630.42 73V62.3H662.92V73Z" fill="#FFFFFF"/><path d="M90.6 73 L104.18 73 L132.31 0 L117.91 0 Z M146.04 73 L159.62 73 L132.31 0 L117.91 0 Z" fill="#BE2E4B"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662.92 73" aria-hidden="true" focusable="false" class="wm wm--light"><path d="M36.9 74.8Q26.9 74.8 19.85 71.35Q12.8 67.9 8.45 62.25Q4.1 56.6 2.05 50.05Q0 43.5 0 37.4V35.2Q0 28.5 2.1 21.9Q4.2 15.3 8.55 9.9Q12.9 4.5 19.85 1.2Q26.8 -2.1 36.3 -2.1Q46.2 -2.1 53.4 1.4Q60.6 4.9 64.85 11.15Q69.1 17.4 69.9 25.9H57.8Q57 20.3 54.05 16.55Q51.1 12.8 46.55 10.9Q42 9 36.3 9Q30.4 9 25.85 11.1Q21.3 13.2 18.3 16.9Q15.3 20.6 13.75 25.55Q12.2 30.5 12.2 36.4Q12.2 42 13.75 46.95Q15.3 51.9 18.4 55.7Q21.5 59.5 26.15 61.6Q30.8 63.7 36.9 63.7Q45.7 63.7 51.7 59.35Q57.7 55 59 46.9H71.2Q70.2 54.6 66 60.95Q61.8 67.3 54.5 71.05Q47.2 74.8 36.9 74.8Z M188.2 73V-0.5H200.2V73ZM233 73 209.8 40.9H223.4L247.3 73ZM196.3 47.6V37.5H215.3Q219.6 37.5 222.7 35.75Q225.8 34 227.45 30.9Q229.1 27.8 229.1 23.7Q229.1 19.7 227.45 16.6Q225.8 13.5 222.7 11.7Q219.6 9.9 215.3 9.9H196.3V-0.5H213.7Q222.1 -0.5 228.3 2.05Q234.5 4.6 237.9 9.7Q241.3 14.8 241.3 22.8V24.4Q241.3 32.4 237.85 37.5Q234.4 42.6 228.25 45.1Q222.1 47.6 213.7 47.6Z M287.56 73.4V62.3H304.26Q310.36 62.3 315.16 60.35Q319.96 58.4 323.36 54.9Q326.76 51.4 328.51 46.65Q330.26 41.9 330.26 36.4Q330.26 30.5 328.51 25.8Q326.76 21.1 323.36 17.7Q319.96 14.3 315.16 12.45Q310.36 10.6 304.26 10.6H287.56V-0.5H303.26Q313.16 -0.5 320.51 2.5Q327.86 5.5 332.76 10.6Q337.66 15.7 340.06 22.1Q342.46 28.5 342.46 35.3V37.5Q342.46 43.9 340.06 50.35Q337.66 56.8 332.76 61.95Q327.86 67.1 320.51 70.25Q313.16 73.4 303.26 73.4ZM277.56 73.4V-0.5H289.56V73.4Z M376.04 73V0H388.04V73Z M428.01 73V0H447.61L481.51 62.7H484.81L482.81 64.5V0H494.21V73H474.41L440.51 10.3H437.21L439.21 8.5V73Z M522.81 73 L536.39 73 L564.52 0 L550.12 0 Z M578.26 73 L591.84 73 L564.52 0 L550.12 0 Z M620.42 73V0H632.42V73ZM630.42 73V62.3H662.92V73Z" fill="#0B1628"/><path d="M90.6 73 L104.18 73 L132.31 0 L117.91 0 Z M146.04 73 L159.62 73 L132.31 0 L117.91 0 Z" fill="#B51232"/></svg></a><nav aria-label="Primary"><a href="/#products">Products</a><a href="/#company">Company</a><a href="/contact/" data-contact>Contact</a></nav></header>
+<main id="main" tabindex="-1">
+<div class="view" id="view-privacy" data-view="privacy"><section class="page page--privacy" data-theme="light"><div class="wrap page__in"><h1 class="display display--m page__h" tabindex="-1">How we use your information</h1><div class="phs"><p class="ph" data-proposed>[Placeholder: who is responsible for the information]</p><p class="ph" data-proposed>[Placeholder: what the enquiry form collects]</p><p class="ph" data-proposed>[Placeholder: why it is used and how]</p><p class="ph" data-proposed>[Placeholder: who receives it and how long it is kept]</p><p class="ph" data-proposed>[Placeholder: your rights and how to reach us]</p></div></div></section></div>
+</main>
+<footer class="ftr" data-theme="dark"><div class="wrap ftr__in"><a class="brand" href="/" aria-label="Cardinal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662.92 73" aria-hidden="true" focusable="false" class="wm"><path d="M36.9 74.8Q26.9 74.8 19.85 71.35Q12.8 67.9 8.45 62.25Q4.1 56.6 2.05 50.05Q0 43.5 0 37.4V35.2Q0 28.5 2.1 21.9Q4.2 15.3 8.55 9.9Q12.9 4.5 19.85 1.2Q26.8 -2.1 36.3 -2.1Q46.2 -2.1 53.4 1.4Q60.6 4.9 64.85 11.15Q69.1 17.4 69.9 25.9H57.8Q57 20.3 54.05 16.55Q51.1 12.8 46.55 10.9Q42 9 36.3 9Q30.4 9 25.85 11.1Q21.3 13.2 18.3 16.9Q15.3 20.6 13.75 25.55Q12.2 30.5 12.2 36.4Q12.2 42 13.75 46.95Q15.3 51.9 18.4 55.7Q21.5 59.5 26.15 61.6Q30.8 63.7 36.9 63.7Q45.7 63.7 51.7 59.35Q57.7 55 59 46.9H71.2Q70.2 54.6 66 60.95Q61.8 67.3 54.5 71.05Q47.2 74.8 36.9 74.8Z M188.2 73V-0.5H200.2V73ZM233 73 209.8 40.9H223.4L247.3 73ZM196.3 47.6V37.5H215.3Q219.6 37.5 222.7 35.75Q225.8 34 227.45 30.9Q229.1 27.8 229.1 23.7Q229.1 19.7 227.45 16.6Q225.8 13.5 222.7 11.7Q219.6 9.9 215.3 9.9H196.3V-0.5H213.7Q222.1 -0.5 228.3 2.05Q234.5 4.6 237.9 9.7Q241.3 14.8 241.3 22.8V24.4Q241.3 32.4 237.85 37.5Q234.4 42.6 228.25 45.1Q222.1 47.6 213.7 47.6Z M287.56 73.4V62.3H304.26Q310.36 62.3 315.16 60.35Q319.96 58.4 323.36 54.9Q326.76 51.4 328.51 46.65Q330.26 41.9 330.26 36.4Q330.26 30.5 328.51 25.8Q326.76 21.1 323.36 17.7Q319.96 14.3 315.16 12.45Q310.36 10.6 304.26 10.6H287.56V-0.5H303.26Q313.16 -0.5 320.51 2.5Q327.86 5.5 332.76 10.6Q337.66 15.7 340.06 22.1Q342.46 28.5 342.46 35.3V37.5Q342.46 43.9 340.06 50.35Q337.66 56.8 332.76 61.95Q327.86 67.1 320.51 70.25Q313.16 73.4 303.26 73.4ZM277.56 73.4V-0.5H289.56V73.4Z M376.04 73V0H388.04V73Z M428.01 73V0H447.61L481.51 62.7H484.81L482.81 64.5V0H494.21V73H474.41L440.51 10.3H437.21L439.21 8.5V73Z M522.81 73 L536.39 73 L564.52 0 L550.12 0 Z M578.26 73 L591.84 73 L564.52 0 L550.12 0 Z M620.42 73V0H632.42V73ZM630.42 73V62.3H662.92V73Z" fill="#FFFFFF"/><path d="M90.6 73 L104.18 73 L132.31 0 L117.91 0 Z M146.04 73 L159.62 73 L132.31 0 L117.91 0 Z" fill="#BE2E4B"/></svg></a><nav aria-label="Footer"><a href="/#products">Products</a><a href="/#company">Company</a><a href="/contact/" data-contact>Contact</a><a href="/privacy/">Privacy</a></nav></div><div class="ftr__a" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="22.58,79 33.37,79 55.72,21 44.28,21" fill="#B51232"/><polygon points="66.63,79 77.42,79 55.72,21 44.28,21" fill="#B51232"/></svg></div></footer>
+<div class="grain" aria-hidden="true"></div>
+<div class="vt" aria-hidden="true"></div>
+<script type="application/json" id="conf">{"keys":["people","accord","connect","trade","procurement"],"names":{"people":"Cardinal People","accord":"Cardinal Accord","connect":"Cardinal Connect","trade":"Cardinal Trade","procurement":"Cardinal Procurement"},"topics":{"people":"People","accord":"Accord","connect":"Connect","trade":"Trade","procurement":"Procurement"},"contact":{"heading":"Talk to Cardinal","question":"What would you like to make easier for your organisation?","topicLabel":"Topic","topics":["People","Accord","Connect","Trade","Procurement","General enquiry"],"labels":{"name":"Your name","email":"Email","org":"Organisation or group (optional)","message":"Message"},"notice":"Please leave out personal identification numbers, payroll details and payment references.","noticeLink":"How we use your information","submit":"Send enquiry","states":{"missing":"Complete the highlighted fields so we can reply.","sending":"Sending your enquiry…","notSent":"Your message wasn’t sent. Your answers are still here. Please try again.","uncertain":"We couldn’t confirm whether your enquiry arrived. Your answers are still here.","prototype":"This is a demonstration. Nothing you enter will be sent.","confirmedAbout":"We’ve received your enquiry about {product}. Our team will review your message and reply by email.","confirmedGeneral":"We’ve received your enquiry. Our team will review your message and reply by email."}},"proto":{"fieldErrors":{"name":"Enter your name.","email":"Enter your email address.","emailBad":"Check the email address.","message":"Write a short message."},"privacyPlaceholders":["[Placeholder: who is responsible for the information]","[Placeholder: what the enquiry form collects]","[Placeholder: why it is used and how]","[Placeholder: who receives it and how long it is kept]","[Placeholder: your rights and how to reach us]"],"notFound":{"heading":"Page not found","link":"Go to the home page"},"skip":"Skip to content","labels":{"brand":"Cardinal","navPrimary":"Primary","navFooter":"Footer","navProducts":"Products"},"siteName":"Cardinal","noJsFormNote":"Sending needs JavaScript in this demonstration, so nothing can be sent from this page without it."},"mode":"staging","site":"https://staging.example.invalid","endpoint":"","grain":"/assets/grain.562b83f7a5.png","routes":{"home":{"title":"Cardinal · Run with confidence.","description":"Cardinal designs enterprise software for Africa. We believe the size of your organisation should never limit the quality of the systems you can rely on.","path":"/"},"product:people":{"title":"Cardinal People · Workforce management and payroll","description":"A vacancy costs you capacity. A delayed start costs you time. A payroll mistake costs you both time and trust. Cardinal People is designed to help employers improve productivity, control employment costs and spend less time on administration.","path":"/products/people/"},"product:accord":{"title":"Cardinal Accord · Financial services software","description":"A chama investing its members’ savings and a credit union managing a loan portfolio share a responsibility. Each must account for the money entrusted to it. Cardinal Accord is designed around that responsibility.","path":"/products/accord/"},"product:connect":{"title":"Cardinal Connect · Payments hub","description":"Every new payment channel can add another integration, another statement and another queue of exceptions. Cardinal Connect is designed to give finance teams a common view of payments and software teams a consistent way to connect their applications.","path":"/products/connect/"},"product:trade":{"title":"Cardinal Trade · Commerce and distribution management","description":"When the shop and the wholesale desk sell from the same stock, the last item on the shelf may already belong to an order. Cardinal Trade is designed to help retailers and distributors make reliable delivery commitments, protect cash flow and keep control as sales grow.","path":"/products/trade/"},"product:procurement":{"title":"Cardinal Procurement · Enterprise procurement and contracting","description":"A procurement team needs to explain why a supplier was chosen. The people managing the contract need to know exactly what was promised. Cardinal Procurement is designed to carry that knowledge from the original request through tendering, evaluation and award into contract management.","path":"/products/procurement/"},"contact":{"title":"Talk to Cardinal · Cardinal","description":"What would you like to make easier for your organisation?","path":"/contact/"},"privacy":{"title":"How we use your information · Cardinal","description":"How we use your information.","path":"/privacy/"},"notfound":{"title":"Page not found · Cardinal","description":"","path":"/404.html"}}}</script>
+<script src="/assets/app.8c18a19d73.js" defer></script>
+</body>
+</html>
