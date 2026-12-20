@@ -635,6 +635,11 @@
   "detail": "{\"form\":true,\"labels\":true,\"dis\":true,\"note\":true}"
  },
  {
+  "name": "JS off desktop /contact/: with no preselected product the Topic defaults to General enquiry (not the first product)",
+  "ok": true,
+  "detail": "general"
+ },
+ {
   "name": "JS off desktop /contact/: no empty form error row visible",
   "ok": true,
   "detail": ""
@@ -933,6 +938,11 @@
   "name": "JS off phone /contact/: a real labelled form; with no endpoint the button is off and a declared note says why",
   "ok": true,
   "detail": "{\"form\":true,\"labels\":true,\"dis\":true,\"note\":true}"
+ },
+ {
+  "name": "JS off phone /contact/: with no preselected product the Topic defaults to General enquiry (not the first product)",
+  "ok": true,
+  "detail": "general"
  },
  {
   "name": "JS off phone /contact/: no empty form error row visible",

@@ -145,7 +145,7 @@ def product_view(ctx, key):
 def field(ctx, fid, label, kind='input', extra=''):
     err = f'<p class="ferr" id="{fid}-err" hidden></p>'
     if kind == 'select':
-        opts = ''.join(f'<option value="{k}">{E(t)}</option>' for k, t in [(k, ctx.TOPIC[k]) for k in ctx.KEYS] + [('general', 'General enquiry')])
+        opts = ''.join(f'<option value="{k}"{" selected" if k == "general" else ""}>{E(t)}</option>' for k, t in [(k, ctx.TOPIC[k]) for k in ctx.KEYS] + [('general', 'General enquiry')])
         ctl = f'<select id="{fid}" name="{fid}" aria-describedby="{fid}-err">{opts}</select>'
     elif kind == 'textarea':
         ctl = f'<textarea id="{fid}" name="{fid}" rows="6" aria-describedby="{fid}-err" required></textarea>'

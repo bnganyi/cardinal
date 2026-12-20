@@ -1,6 +1,6 @@
 # Cardinal staging site: lab checks
 
-461 pass, 0 fail. Headless Chromium, software rendered; no people, no assistive technology, no other browsers.
+463 pass, 0 fail. Headless Chromium, software rendered; no people, no assistive technology, no other browsers.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -131,6 +131,7 @@
 | JS off desktop /contact/: no horizontal scroll | pass | 1440/1440 |
 | JS off desktop /contact/: axe (scripts blocked) | pass |  |
 | JS off desktop /contact/: a real labelled form; with no endpoint the button is off and a declared note says why | pass | {"form":true,"labels":true,"dis":true,"note":true} |
+| JS off desktop /contact/: with no preselected product the Topic defaults to General enquiry (not the first product) | pass | general |
 | JS off desktop /contact/: no empty form error row visible | pass |  |
 | JS off desktop /privacy/: HTTP status | pass | 200 |
 | copy fidelity JS off desktop /privacy/ | pass | 14 text nodes, all approved or declared |
@@ -191,6 +192,7 @@
 | JS off phone /contact/: no horizontal scroll | pass | 390/390 |
 | JS off phone /contact/: axe (scripts blocked) | pass |  |
 | JS off phone /contact/: a real labelled form; with no endpoint the button is off and a declared note says why | pass | {"form":true,"labels":true,"dis":true,"note":true} |
+| JS off phone /contact/: with no preselected product the Topic defaults to General enquiry (not the first product) | pass | general |
 | JS off phone /contact/: no empty form error row visible | pass |  |
 | JS off phone /privacy/: HTTP status | pass | 200 |
 | copy fidelity JS off phone /privacy/ | pass | 14 text nodes, all approved or declared |

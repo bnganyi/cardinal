@@ -119,6 +119,8 @@ const weigh = async (b, path_, w, h, touch) => {
     if (r === 'contact/') {
       const f = await p.evaluate(() => ({ form: !!document.querySelector('form#enq'), labels: [...document.querySelectorAll('#enq .field')].every(f => document.querySelector(`label[for="${f.dataset.field}"]`)), dis: document.getElementById('send').disabled, note: !!document.querySelector('.nojs') && getComputedStyle(document.querySelector('.nojs')).display !== 'none' }));
       log(`${tag}: a real labelled form; with no endpoint the button is off and a declared note says why`, f.form && f.labels && f.dis && f.note, JSON.stringify(f));
+      const dflt = await p.evaluate(() => { const s = document.getElementById('topic'); return s ? s.options[s.selectedIndex].value : ''; });
+      log(`${tag}: with no preselected product the Topic defaults to General enquiry (not the first product)`, dflt === 'general', dflt);
     }
     log(`${tag}: no empty form error row visible`, (await emptyErrVisible(p)) === 0, ''); await p.ctx.close();
   }
